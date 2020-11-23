@@ -66,4 +66,5 @@ Fill in the wiki form with an order based on methodologies
   - [paired t-test](https://github.com/ailever/ailever/wiki/Statistics#paired-t-test)
 - [hypothesis test] z-test
 - [hypothesis test] Normality
+  - [shapiro test](https://github.com/ailever/ailever/wiki/Statistics#shapiro)
 - [stochastic processes] Hidden Markov model
