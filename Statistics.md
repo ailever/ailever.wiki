@@ -1,15 +1,12 @@
 
 # [correlation]
 
-***
 
 # [time series]
 
-***
 
 # [regression]
 
-***
 
 # [hypothesis test]
 
@@ -112,7 +109,5 @@ plt.show()
 
 </details>
 
-
-***
 
 # [stochastic processes]
