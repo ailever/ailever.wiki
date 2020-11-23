@@ -85,6 +85,7 @@ Fill in the wiki form with an order based on methodologies
   - PP(Phillips–Perron) test
   - KPSS(Kwiatkowski Phillips Schmidt Shin) test
 - [regression] Linear Regression
+- [regression] Residual Analysis
 - [hypothesis test] ANOVA
 - [hypothesis test] variance-test
 - [hypothesis test] t-test
