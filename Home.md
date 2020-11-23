@@ -84,5 +84,8 @@ Fill in the wiki form with an order based on methodologies
 
 ## [Numerical Method for Differential Equations](https://github.com/ailever/ailever/wiki/Numerical-Method)
 [FEniCS](https://fenicsproject.org/)|
-- [ODE]()
-- [PDE]()
+- [ODE] Euler method
+- [ODE] Runge–Kutta
+- [PDE] Finite difference method
+- [PDE] Finite element method
+- [PDE] Finite volume method
