@@ -6,7 +6,13 @@ Fill in the wiki form with an order based on methodologies
 ## [Deep Learning](https://github.com/ailever/ailever/wiki/Deep-Learning)
 - [multi-layer perceptron]
 - [convolutional]
-- [recurrent] 
+- [recurrent] Vanilla RNN
+- [recurrent] LSTM
+- [recurrent] GRU
+- [recurrent] Attention
+- [recurrent] Transformer
+- [generative] Vanilla GAN
+
 
 ## [Machine Learning](https://github.com/ailever/ailever/wiki/Machine-Learning)
 - [clustering]
