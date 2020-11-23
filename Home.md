@@ -11,6 +11,7 @@ Fill in the wiki form with an order based on methodologies
 
 ## [Deep Learning](https://github.com/ailever/ailever/wiki/Deep-Learning)
 [pytorch](https://pytorch.org/docs/stable/index.html)|
+[geotorch](https://github.com/Lezcano/geotorch)|
 [transformers](https://huggingface.co/transformers/index.html)|
 [open-mmlab](https://github.com/open-mmlab)|
 - [computational] Directed Acyclic Graph
