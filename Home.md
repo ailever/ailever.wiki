@@ -28,8 +28,9 @@ Fill in the wiki form with an order based on methodologies
 
 
 ## [Machine Learning](https://github.com/ailever/ailever/wiki/Machine-Learning)
+- [classifier]
 - [clustering]
-- [dimensional reduction]
+- [manifold]
 
 
 ## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)
