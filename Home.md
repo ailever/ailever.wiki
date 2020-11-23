@@ -20,6 +20,7 @@ Fill in the wiki form with an order based on methodologies
 - [methodology] Batch Normalization
 - [methodology] Skip connection
 - [methodology] Dropout
+- [methodology] Initialization
 - [methodology] Optimizer
 - [multi-layer perceptron] Linear Regression
 - [multi-layer perceptron] Logistics Regression
