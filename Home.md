@@ -55,6 +55,8 @@ Fill in the wiki form with an order based on methodologies
 [numpy](https://numpy.org/doc/stable/contents.html)|
 [scipy](https://docs.scipy.org/doc/scipy/reference/)|
 [statsmodels](https://www.statsmodels.org/devel/api.html)|
+[arch](https://arch.readthedocs.io/en/latest/api.html)|
+[quantecon](https://quantecon.org/)|
 - [correlation] Pearson’s Correlation
 - [time series] GARCH
 - [time series] SARIMAX
