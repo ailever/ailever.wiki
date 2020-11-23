@@ -9,4 +9,4 @@ Welcome to the ailever wiki!
 ## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)
 - [correlation]
 - [time series]
-- [hypothesis test] t-test
+- *[hypothesis test]* t-test
