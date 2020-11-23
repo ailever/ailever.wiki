@@ -1,4 +1,5 @@
 Welcome to the ailever wiki!
+Fill in the wiki form with an order based on methodologies
 
 ## [Reinforcement Learning](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
 
