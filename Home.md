@@ -1,3 +1,9 @@
 Welcome to the ailever wiki!
 
-## 1
+## Reinforcement Learning
+
+## Deep Learning
+
+## Machine Learning
+
+## Statistics
