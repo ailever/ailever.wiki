@@ -9,8 +9,18 @@ Fill in the wiki form with an order based on methodologies or topics
 - [stock market] Momentum investing
 - [stock market] Bollinger Bands
 
+
+
+
+
+
 ## [Reinforcement Learning](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
 [gym](https://github.com/openai/gym)|[rlcard](http://rlcard.org/)
+
+
+
+
+
 
 ## [Deep Learning](https://github.com/ailever/ailever/wiki/Deep-Learning)
 [pytorch](https://pytorch.org/docs/stable/index.html)|
@@ -65,6 +75,11 @@ Fill in the wiki form with an order based on methodologies or topics
 - [feature selection] Principal Component Analysis
 
 
+
+
+
+
+
 ## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)
 [numpy](https://numpy.org/doc/stable/contents.html)|
 [scipy](https://docs.scipy.org/doc/scipy/reference/)|
@@ -114,6 +129,11 @@ Fill in the wiki form with an order based on methodologies or topics
   - Pearson's chi-squared test
   - D'Agostino's K-squared test
 - [stochastic processes] Hidden Markov model
+
+
+
+
+
 
 ## [Numerical Method for Differential Equations](https://github.com/ailever/ailever/wiki/Numerical-Method)
 [FEniCS](https://fenicsproject.org/)|
