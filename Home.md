@@ -72,7 +72,11 @@ Fill in the wiki form with an order based on methodologies
 - [correlation] Pearson’s Correlation
 - [time series] GARCH
 - [time series] SARIMAX
-- [time series] ARMA
+  - MA
+  - AR
+  - ARMA
+  - ARIMA
+  - SARIMA
 - [time series] Decompose
 - [time series] Autocorrelation
   - Ljung–Box test
