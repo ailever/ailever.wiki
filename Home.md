@@ -53,6 +53,11 @@ Fill in the wiki form with an order based on methodologies or topics
 - [recurrent] GPT
 - [generative] Vanilla GAN
 - [bayesian] Hyperparameters Optimization
+- [adversarial] Adversarial Attack
+
+
+
+
 
 ## [Machine Learning](https://github.com/ailever/ailever/wiki/Machine-Learning)
 [scikit-learn](https://scikit-learn.org/stable/modules/classes.html)|
