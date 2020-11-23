@@ -46,6 +46,8 @@ Fill in the wiki form with an order based on methodologies or topics
 - [convolutional] Inception-v3
 - [convolutional] ResNet
 - [convolutional] DenseNet
+- [convolutional] SqueezeNet
+- [convolutional] MobileNet
 - [convolutional] ShuffleNet
 - [recurrent] Vanilla RNN
 - [recurrent] LSTM
