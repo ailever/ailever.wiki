@@ -33,6 +33,7 @@ Fill in the wiki form with an order based on methodologies
 
 
 ## [Machine Learning](https://github.com/ailever/ailever/wiki/Machine-Learning)
+[scikit-learn](https://scikit-learn.org/stable/modules/classes.html)|
 - [classifier] Decision Tree
 - [classifier] Random Forest
 - [classifier] Gaussian Naive Bayes
