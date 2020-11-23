@@ -31,7 +31,10 @@ Fill in the wiki form with an order based on methodologies or topics
 [gan](https://github.com/eriklindernoren/PyTorch-GAN/tree/master/implementations)|
 - [computational resource] Directed Acyclic Graph
 - [computational resource] Information for Network Structure
-- [methodology] Batch Normalization
+- [methodology] Normalization
+  - Batch Normalization
+  - Layer Normalization
+  - Instance Normalization
 - [methodology] Skip connection
 - [methodology] Dropout
 - [methodology] Initialization
