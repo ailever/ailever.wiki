@@ -1,4 +1,47 @@
 # Statistics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+wef
+
+
+
 ## t-test
 ```python
 import numpy as np
