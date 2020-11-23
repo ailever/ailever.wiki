@@ -35,6 +35,10 @@ Fill in the wiki form with an order based on methodologies or topics
 - [methodology] Dropout
 - [methodology] Initialization
 - [methodology] Optimizer
+- [lightweight] Pruning
+- [lightweight] Quantization
+- [lightweight] Knowledge Distillation
+- [lightweight] Compact Network Design
 - [multi-layer perceptron] Linear Regression
 - [multi-layer perceptron] Logistics Regression
 - [convolutional] LeNet-5
