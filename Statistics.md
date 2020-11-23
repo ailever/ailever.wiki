@@ -69,6 +69,8 @@ else:
 
 
 ## shapiro
+<details><summary>Implementation</summary>
+
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
@@ -95,3 +97,5 @@ axes[0].grid(True)
 axes[1].grid(True)
 plt.show()
 ```
+
+</details>
