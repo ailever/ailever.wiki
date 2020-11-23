@@ -44,6 +44,7 @@ Fill in the wiki form with an order based on methodologies or topics
 - [lightweight] Knowledge Distillation
 - [multi-layer perceptron] Linear Regression
 - [multi-layer perceptron] Logistics Regression
+- [multi-layer perceptron] Support Vector Machine
 - [convolutional] LeNet-5
 - [convolutional] VGG
 - [convolutional] Inception-v3
