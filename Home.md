@@ -39,7 +39,6 @@ Fill in the wiki form with an order based on methodologies or topics
 - [lightweight] Pruning
 - [lightweight] Quantization
 - [lightweight] Knowledge Distillation
-- [lightweight] Compact Network Design
 - [multi-layer perceptron] Linear Regression
 - [multi-layer perceptron] Logistics Regression
 - [convolutional] LeNet-5
