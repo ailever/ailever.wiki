@@ -143,7 +143,8 @@ Fill in the wiki form with an order based on methodologies or topics
   - Pearson's chi-squared test
   - D'Agostino's K-squared test
 - [stochastic processes] Hidden Markov model
-
+- [stochastic processes] Markov process
+- [stochastic processes] Gaussian process
 
 
 
