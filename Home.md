@@ -65,6 +65,7 @@ Fill in the wiki form with an order based on methodologies
 [statsmodels](https://www.statsmodels.org/devel/api.html)|
 [arch](https://arch.readthedocs.io/en/latest/api.html)|
 [quantecon](https://quantecon.org/)|
+[hmmlearn](https://hmmlearn.readthedocs.io/en/latest/tutorial.html)|
 - [correlation] Pearson’s Correlation
 - [time series] GARCH
 - [time series] SARIMAX
