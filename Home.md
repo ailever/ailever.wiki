@@ -46,6 +46,7 @@ Fill in the wiki form with an order based on methodologies
 - [manifold] Multidimensional scaling
 - [manifold] t-distributed Stochastic Neighbor Embedding
 - [manifold] Locally Linear Embedding
+- [feature selection] Principal Component Analysis
 
 
 ## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)
