@@ -72,11 +72,12 @@ Fill in the wiki form with an order based on methodologies
 - [correlation] Pearson’s Correlation
 - [time series] GARCH
 - [time series] SARIMAX
-  - MA
-  - AR
-  - ARMA
-  - ARIMA
-  - SARIMA
+  - MA(Moving Average)
+  - AR(AutoRegressive)
+  - ARMA(AutoRegressive Moving Average)
+  - ARIMA(AutoRegressive Integrated Moving Average)
+  - SARIMA(Seasonal ARIMA)
+  - SARIMAX(SARIMA with exogenous variables)
 - [time series] Decompose
 - [time series] Autocorrelation
   - Ljung–Box test
