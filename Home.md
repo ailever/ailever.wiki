@@ -88,7 +88,13 @@ Fill in the wiki form with an order based on methodologies
   - [paired t-test](https://github.com/ailever/ailever/wiki/Statistics#paired-t-test)
 - [hypothesis test] z-test
 - [hypothesis test] Normality
-  - [shapiro test](https://github.com/ailever/ailever/wiki/Statistics#shapiro)
+  - [Shapiro–Wilk test](https://github.com/ailever/ailever/wiki/Statistics#shapiro)
+  - Kolmogorov–Smirnov test
+  - Lilliefors test
+  - Anderson–Darling test
+  - Jarque–Bera test
+  - Pearson's chi-squared test
+  - D'Agostino's K-squared test
 - [stochastic processes] Hidden Markov model
 
 ## [Numerical Method for Differential Equations](https://github.com/ailever/ailever/wiki/Numerical-Method)
