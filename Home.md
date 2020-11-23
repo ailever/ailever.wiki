@@ -35,7 +35,11 @@ Fill in the wiki form with an order based on methodologies
 - [clustering] K-Means 
 - [clustering] Affinity Propagation
 - [clustering] DBSCAN 
-- [manifold]
+- [manifold] Isomap Embedding
+- [manifold] Locally Linear Embedding
+- [manifold] Multidimensional scaling
+- [manifold] t-distributed Stochastic Neighbor Embedding
+- [manifold] Locally Linear Embedding
 
 
 ## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)
