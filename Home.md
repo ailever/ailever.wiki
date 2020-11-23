@@ -74,4 +74,4 @@ Fill in the wiki form with an order based on methodologies
   - [shapiro test](https://github.com/ailever/ailever/wiki/Statistics#shapiro)
 - [stochastic processes] Hidden Markov model
 
-## Numerical Method for Differential Equations
+## [Numerical Method for Differential Equations](https://github.com/ailever/ailever/wiki/Numerical-Method)
