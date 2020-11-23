@@ -1,6 +1,8 @@
 Welcome to the ailever wiki!  
 Fill in the wiki form with an order based on methodologies
 
+## [Finance Engineering](https://github.com/ailever/ailever/wiki/Finance-Engineering)
+
 ## [Reinforcement Learning](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
 
 ## [Deep Learning](https://github.com/ailever/ailever/wiki/Deep-Learning)
