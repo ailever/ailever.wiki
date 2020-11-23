@@ -42,7 +42,7 @@ Fill in the wiki form with an order based on methodologies or topics
 - [recurrent] BERT
 - [recurrent] GPT
 - [generative] Vanilla GAN
-
+- [bayesian] Hyperparameters Optimization
 
 ## [Machine Learning](https://github.com/ailever/ailever/wiki/Machine-Learning)
 [scikit-learn](https://scikit-learn.org/stable/modules/classes.html)|
