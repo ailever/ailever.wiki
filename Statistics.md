@@ -7,7 +7,7 @@ from scipy.stats import ttest_ind
 # seed the random number generator
 np.random.seed(1)
 
-# generate two dependent samples
+# generate two independent samples
 data1 = 5 * np.random.randn(100) + 50
 data2 = 5 * np.random.randn(100) + 51
 
@@ -31,7 +31,7 @@ from scipy.stats import ttest_rel
 # seed the random number generator
 np.random.seed(1)
 
-# generate two independent samples
+# generate two dependent samples
 data1 = 5 * np.random.randn(100) + 50
 data2 = data1 + np.random.normal(0.01, 0.1, size=100)
 
