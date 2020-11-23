@@ -1,4 +1,3 @@
-# Statistics
 
 ## t-test
 ```python
