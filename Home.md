@@ -1,9 +1,9 @@
 Welcome to the ailever wiki!
 
-## Reinforcement Learning
+## [Reinforcement Learning](https://github.com/ailever/ailever/wiki/)
 
-## Deep Learning
+## [Deep Learning](https://github.com/ailever/ailever/wiki/)
 
-## Machine Learning
+## [Machine Learning](https://github.com/ailever/ailever/wiki/)
 
-## Statistics
+## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)
