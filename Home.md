@@ -6,8 +6,10 @@ Fill in the wiki form with an order based on methodologies
 - [stock market] Bollinger Bands
 
 ## [Reinforcement Learning](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
+[gym](https://github.com/openai/gym)|
 
 ## [Deep Learning](https://github.com/ailever/ailever/wiki/Deep-Learning)
+[pytorch](https://pytorch.org/docs/stable/index.html)|
 - [computational] Directed Acyclic Graph
 - [methodology] Batch Normalization
 - [methodology] Skip connection
