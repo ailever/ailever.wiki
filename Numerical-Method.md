@@ -1,7 +1,7 @@
 ## Euler Method
 
 <details><summary>Implementation</summary>
-[Euler method](https://en.wikipedia.org/wiki/Euler_method)
+<a href="https://en.wikipedia.org/wiki/Euler_method" target="_blank">Euler method</a>
 
 ```python
 import numpy as np
