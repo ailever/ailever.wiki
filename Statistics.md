@@ -1,4 +1,7 @@
 
+
+
+
 ## independent t-test
 ```python
 import numpy as np
@@ -23,6 +26,11 @@ else:
     print('Different distributions (reject H0)')
 ```
 
+
+
+
+
+
 ## paired t-test
 ```python
 import numpy as np
@@ -46,6 +54,11 @@ if p > alpha:
 else:
     print('Different distributions (reject H0)')
 ```
+
+
+
+
+
 
 ## shapiro
 ```python
