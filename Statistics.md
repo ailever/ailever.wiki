@@ -1,11 +1,18 @@
 
 # [correlation]
 
+***
+
 # [time series]
+
+***
 
 # [regression]
 
+***
+
 # [hypothesis test]
+
 ## independent t-test
 <details><summary>Implementation</summary>
 
@@ -105,5 +112,7 @@ plt.show()
 
 </details>
 
+
+***
 
 # [stochastic processes]
