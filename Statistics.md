@@ -1,8 +1,8 @@
 
 
-<details><summary>CLICK ME</summary></details>
 
 ## independent t-test
+<details><summary>Implementation</summary>
 ```python
 import numpy as np
 from scipy.stats import ttest_ind
@@ -25,6 +25,9 @@ if p > alpha:
 else:
     print('Different distributions (reject H0)')
 ```
+</details>
+
+
 
 
 
