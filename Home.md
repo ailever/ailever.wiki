@@ -52,6 +52,7 @@ Fill in the wiki form with an order based on methodologies or topics
 - [convolutional] SqueezeNet
 - [convolutional] MobileNet
 - [convolutional] ShuffleNet
+- [recurrent] Hopfield Network
 - [recurrent] Vanilla RNN
 - [recurrent] LSTM
 - [recurrent] bi-LSTM
@@ -60,6 +61,7 @@ Fill in the wiki form with an order based on methodologies or topics
 - [recurrent] Transformer
 - [recurrent] BERT
 - [recurrent] GPT
+- [generative] Restricted Boltzmann Machine
 - [generative] Vanilla GAN
 - [bayesian] Hyperparameters Optimization
 - [adversarial] Adversarial Attack
