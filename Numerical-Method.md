@@ -1,7 +1,6 @@
-## Euler Method
+## [Euler Method](https://en.wikipedia.org/wiki/Euler_method)
 
 <details><summary>Implementation</summary>
-<a href="https://en.wikipedia.org/wiki/Euler_method" target="_blank">Euler method</a>
 
 ```python
 import numpy as np
@@ -24,7 +23,7 @@ plt.show()
 
 </details>
 
-## Runge–Kutta
+## [Runge–Kutta](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods)
 <details><summary>Implementation</summary>
 
 ```python
