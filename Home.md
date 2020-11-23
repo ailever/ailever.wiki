@@ -51,7 +51,7 @@ Fill in the wiki form with an order based on methodologies
 - [feature selection] Principal Component Analysis
 
 
-## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)
+## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)|[scipy](https://docs.scipy.org/doc/scipy/reference/)
 - [correlation] Pearson’s Correlation
 - [time series] GARCH
 - [time series] SARIMAX
