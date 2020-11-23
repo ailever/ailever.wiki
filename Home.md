@@ -71,6 +71,9 @@ Fill in the wiki form with an order based on methodologies
 - [time series] ARMA
 - [time series] Decompose
 - [time series] Homoscedasticity/Heteroscedasticity
+  - Goldfeld–Quandt test
+  - Breusch–Pagan test
+  - Bartlett's test
 - [time series] Stationary
 - [regression] Linear Regression
 - [hypothesis test] ANOVA
