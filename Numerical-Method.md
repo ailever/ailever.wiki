@@ -23,7 +23,7 @@ plt.show()
 
 </details>
 
-## 
+## Runge–Kutta
 <details><summary>Implementation</summary>
 
 ```python
