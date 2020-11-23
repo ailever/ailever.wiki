@@ -2,6 +2,7 @@ Welcome to the ailever wiki!
 Fill in the wiki form with an order based on methodologies
 
 ## [Finance Engineering](https://github.com/ailever/ailever/wiki/Finance-Engineering)
+- [stock market] Momentum investing
 
 ## [Reinforcement Learning](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
 
