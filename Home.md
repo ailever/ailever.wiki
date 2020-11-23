@@ -3,6 +3,7 @@ Fill in the wiki form with an order based on methodologies
 
 ## [Finance Engineering](https://github.com/ailever/ailever/wiki/Finance-Engineering)
 - [stock market] Momentum investing
+- [stock market] Bollinger Bands
 
 ## [Reinforcement Learning](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
 
