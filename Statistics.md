@@ -1,5 +1,6 @@
 # Statistics
 
+```python
 import numpy as np
 from scipy.stats import ttest_ind
 
@@ -20,3 +21,4 @@ if p > alpha:
     print('Same distributions (fail to reject H0)')
 else:
     print('Different distributions (reject H0)')
+```
