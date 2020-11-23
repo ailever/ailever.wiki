@@ -37,9 +37,10 @@ Fill in the wiki form with an order based on methodologies
 - [classifier] Logistic Regression
 - [classifier] Linear Discriminant Analysis
 - [classifier] Support Vector Machines
+- [classifier] K-Nearest Neighbors
 - [clustering] K-Means 
 - [clustering] Affinity Propagation
-- [clustering] DBSCAN 
+- [clustering] DBSCAN
 - [manifold] Isomap Embedding
 - [manifold] Locally Linear Embedding
 - [manifold] Multidimensional scaling
