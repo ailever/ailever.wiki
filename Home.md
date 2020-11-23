@@ -11,7 +11,10 @@ Fill in the wiki form with an order based on methodologies
 - [methodology] Optimizer
 - [multi-layer perceptron] Linear Regression
 - [multi-layer perceptron] Logistics Regression
-- [convolutional] CNN
+- [convolutional] LeNet-5
+- [convolutional] VGG
+- [convolutional] Inception
+- [convolutional] ResNet
 - [recurrent] Vanilla RNN
 - [recurrent] LSTM
 - [recurrent] bi-LSTM
