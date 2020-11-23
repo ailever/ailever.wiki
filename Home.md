@@ -15,6 +15,7 @@ Fill in the wiki form with an order based on methodologies
 - [convolutional] VGG
 - [convolutional] Inception-v3
 - [convolutional] ResNet
+- [convolutional] DenseNet
 - [recurrent] Vanilla RNN
 - [recurrent] LSTM
 - [recurrent] bi-LSTM
