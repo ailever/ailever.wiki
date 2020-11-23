@@ -80,6 +80,10 @@ Fill in the wiki form with an order based on methodologies
   - Breusch–Pagan test
   - Bartlett's test
 - [time series] Stationary
+  - ADF(Augmented Dickey-Fuller) test
+  - ADF-GLS test
+  - PP(Phillips–Perron) test
+  - KPSS(Kwiatkowski Phillips Schmidt Shin) test
 - [regression] Linear Regression
 - [hypothesis test] ANOVA
 - [hypothesis test] variance-test
