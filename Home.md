@@ -54,6 +54,7 @@ Fill in the wiki form with an order based on methodologies
 ## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)
 - [correlation] Pearson’s Correlation
 - [time series] GARCH
+- [time series] SARIMAX
 - [time series] ARMA
 - [time series] Decompose
 - [time series] Stationary
