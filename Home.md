@@ -32,7 +32,9 @@ Fill in the wiki form with an order based on methodologies
 
 ## [Machine Learning](https://github.com/ailever/ailever/wiki/Machine-Learning)
 - [classifier]
-- [clustering]
+- [clustering] K-Means 
+- [clustering] Affinity Propagation
+- [clustering] DBSCAN 
 - [manifold]
 
 
