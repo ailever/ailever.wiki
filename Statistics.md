@@ -37,6 +37,7 @@ else:
 
 
 ## paired t-test
+<details><summary>Implementation</summary>
 ```python
 import numpy as np
 from scipy.stats import ttest_rel
@@ -60,6 +61,7 @@ else:
     print('Different distributions (reject H0)')
 ```
 
+</details>
 
 
 
