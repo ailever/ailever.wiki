@@ -7,3 +7,6 @@ Welcome to the ailever wiki!
 ## [Machine Learning](https://github.com/ailever/ailever/wiki/Machine-Learning)
 
 ## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)
+- [correlation]
+- [time series]
+- [hypothesis test]
