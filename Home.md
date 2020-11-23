@@ -2,6 +2,7 @@ Welcome to the ailever wiki!
 Fill in the wiki form with an order based on methodologies
 
 ## [Finance Engineering](https://github.com/ailever/ailever/wiki/Finance-Engineering)
+[pandas-datareader](https://pydata.github.io/pandas-datareader/index.html)|
 - [stock market] Momentum investing
 - [stock market] Bollinger Bands
 
