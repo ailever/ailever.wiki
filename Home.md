@@ -7,7 +7,11 @@ Welcome to the ailever wiki!
 ## [Machine Learning](https://github.com/ailever/ailever/wiki/Machine-Learning)
 
 ## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)
-- [correlation]
-- [time series]
+- [correlation] Pearson’s Correlation
+- [time series] GARCH
+- [time series] ARMA
+- [time series] Stationary
+- [hypothesis test] ANOVA
+- [hypothesis test] variance-test
 - [hypothesis test] t-test
 - [hypothesis test] z-test
