@@ -15,7 +15,8 @@ Fill in the wiki form with an order based on methodologies
 [transformers](https://huggingface.co/transformers/index.html)|
 [open-mmlab](https://github.com/open-mmlab)|
 [gan](https://github.com/eriklindernoren/PyTorch-GAN/tree/master/implementations)|
-- [computational] Directed Acyclic Graph
+- [computational resource] Directed Acyclic Graph
+- [computational resource] Information for Network Structure
 - [methodology] Batch Normalization
 - [methodology] Skip connection
 - [methodology] Dropout
