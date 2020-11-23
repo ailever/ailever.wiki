@@ -14,6 +14,7 @@ Fill in the wiki form with an order based on methodologies
 [geotorch](https://github.com/Lezcano/geotorch)|
 [transformers](https://huggingface.co/transformers/index.html)|
 [open-mmlab](https://github.com/open-mmlab)|
+[gan](https://github.com/eriklindernoren/PyTorch-GAN/tree/master/implementations)|
 - [computational] Directed Acyclic Graph
 - [methodology] Batch Normalization
 - [methodology] Skip connection
