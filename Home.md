@@ -87,6 +87,7 @@ Fill in the wiki form with an order based on methodologies
   - KPSS(Kwiatkowski Phillips Schmidt Shin) test
 - [regression] Linear Regression
 - [regression] Residual Analysis
+- [regression] Multicollinearity
 - [hypothesis test] ANOVA
 - [hypothesis test] variance-test
 - [hypothesis test] t-test
