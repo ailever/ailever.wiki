@@ -71,6 +71,10 @@ Fill in the wiki form with an order based on methodologies
 - [time series] ARMA
 - [time series] Decompose
 - [time series] Autocorrelation
+  - Ljung–Box test
+  - Portmanteau test
+  - Breusch–Godfrey test
+  - Durbin–Watson test
 - [time series] Homoscedasticity/Heteroscedasticity
   - Goldfeld–Quandt test
   - Breusch–Pagan test
