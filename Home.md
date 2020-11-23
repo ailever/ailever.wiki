@@ -31,7 +31,12 @@ Fill in the wiki form with an order based on methodologies
 
 
 ## [Machine Learning](https://github.com/ailever/ailever/wiki/Machine-Learning)
-- [classifier]
+- [classifier] Decision Tree
+- [classifier] Random Forest
+- [classifier] Gaussian Naive Bayes
+- [classifier] Logistic Regression
+- [classifier] Linear Discriminant Analysis
+- [classifier] Support Vector Machines
 - [clustering] K-Means 
 - [clustering] Affinity Propagation
 - [clustering] DBSCAN 
