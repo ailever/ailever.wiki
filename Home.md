@@ -42,7 +42,7 @@ Fill in the wiki form with an order based on methodologies
 - [hypothesis test] ANOVA
 - [hypothesis test] variance-test
 - [hypothesis test] t-test
-  - independent
-  - paired
+  - [independent t-test](https://github.com/ailever/ailever/wiki/Statistics#independent-t-test)
+  - [paired t-test](https://github.com/ailever/ailever/wiki/Statistics#paired-t-test)
 - [hypothesis test] z-test
 - [hypothesis test] Normality
