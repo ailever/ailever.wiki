@@ -70,6 +70,7 @@ Fill in the wiki form with an order based on methodologies
 - [time series] SARIMAX
 - [time series] ARMA
 - [time series] Decompose
+- [time series] Heteroscedasticity
 - [time series] Stationary
 - [regression] Linear Regression
 - [hypothesis test] ANOVA
