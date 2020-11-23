@@ -1,1 +1,5 @@
 Statistics
+
+```python
+123
+```
