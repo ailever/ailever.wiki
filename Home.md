@@ -6,7 +6,7 @@ Fill in the wiki form with an order based on methodologies
 - [stock market] Bollinger Bands
 
 ## [Reinforcement Learning](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
-[gym](https://github.com/openai/gym)|
+[gym](https://github.com/openai/gym)|[rlcard](http://rlcard.org/)
 
 ## [Deep Learning](https://github.com/ailever/ailever/wiki/Deep-Learning)
 [pytorch](https://pytorch.org/docs/stable/index.html)|
