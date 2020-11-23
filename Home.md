@@ -13,7 +13,7 @@ Fill in the wiki form with an order based on methodologies
 - [multi-layer perceptron] Logistics Regression
 - [convolutional] LeNet-5
 - [convolutional] VGG
-- [convolutional] Inception
+- [convolutional] Inception-v3
 - [convolutional] ResNet
 - [recurrent] Vanilla RNN
 - [recurrent] LSTM
