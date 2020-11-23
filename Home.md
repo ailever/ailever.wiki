@@ -52,6 +52,7 @@ Fill in the wiki form with an order based on methodologies
 
 
 ## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)
+[numpy](https://numpy.org/doc/stable/contents.html)|
 [scipy](https://docs.scipy.org/doc/scipy/reference/)|
 [statsmodels](https://www.statsmodels.org/devel/api.html)|
 - [correlation] Pearson’s Correlation
