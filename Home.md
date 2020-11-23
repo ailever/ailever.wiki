@@ -17,6 +17,7 @@ Fill in the wiki form with an order based on methodologies
 - [correlation] Pearson’s Correlation
 - [time series] GARCH
 - [time series] ARMA
+- [time series] Decompose
 - [time series] Stationary
 - [regression] Linear Regression
 - [hypothesis test] ANOVA
