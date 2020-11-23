@@ -4,14 +4,21 @@ Fill in the wiki form with an order based on methodologies
 ## [Reinforcement Learning](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
 
 ## [Deep Learning](https://github.com/ailever/ailever/wiki/Deep-Learning)
+- [multi-layer perceptron]
+- [convolutional]
+- [recurrent] 
 
 ## [Machine Learning](https://github.com/ailever/ailever/wiki/Machine-Learning)
+- [clustering]
+- [dimensional reduction]
+
 
 ## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)
 - [correlation] Pearson’s Correlation
 - [time series] GARCH
 - [time series] ARMA
 - [time series] Stationary
+- [regression] Linear Regression
 - [hypothesis test] ANOVA
 - [hypothesis test] variance-test
 - [hypothesis test] t-test
