@@ -16,3 +16,4 @@ Fill in the wiki form with an order based on methodologies
 - [hypothesis test] variance-test
 - [hypothesis test] t-test
 - [hypothesis test] z-test
+- [hypothesis test] Normality
