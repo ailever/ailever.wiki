@@ -4,13 +4,22 @@ Fill in the wiki form with an order based on methodologies
 ## [Reinforcement Learning](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
 
 ## [Deep Learning](https://github.com/ailever/ailever/wiki/Deep-Learning)
-- [multi-layer perceptron]
-- [convolutional]
+- [computational] Directed Acyclic Graph
+- [methodology] Batch Normalization
+- [methodology] Skip connection
+- [methodology] Dropout
+- [methodology] Optimizer
+- [multi-layer perceptron] Linear Regression
+- [multi-layer perceptron] Logistics Regression
+- [convolutional] CNN
 - [recurrent] Vanilla RNN
 - [recurrent] LSTM
+- [recurrent] bi-LSTM
 - [recurrent] GRU
 - [recurrent] Attention
 - [recurrent] Transformer
+- [recurrent] BERT
+- [recurrent] GPT
 - [generative] Vanilla GAN
 
 
