@@ -39,6 +39,7 @@ Fill in the wiki form with an order based on methodologies or topics
 - [methodology] Dropout
 - [methodology] Initialization
 - [methodology] Optimizer
+- [methodology] Checkpoints
 - [lightweight] Pruning
 - [lightweight] Quantization
 - [lightweight] Knowledge Distillation
