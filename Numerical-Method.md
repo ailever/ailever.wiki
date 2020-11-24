@@ -1,3 +1,11 @@
+<details><summary>TITLE</summary>
+
+```python
+```
+
+</details>
+
+
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [Numerical Methods for Ordinary Differential Equations]
 
