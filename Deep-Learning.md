@@ -39,6 +39,9 @@ make_dot(y, params=dict(model.named_parameters()))
 
 <details><summary>Information for Network Structure</summary>
 
+```bash
+$ pip install torch-summary
+```
 ```python
 import torch
 import torch.nn as nn
