@@ -1,6 +1,6 @@
-## [Euler Method](https://en.wikipedia.org/wiki/Euler_method)
+# Numerical Methods for Ordinary Differential Equations
 
-<details><summary>Implementation</summary>
+<details><summary>Euler Method</summary>
 
 ```python
 import numpy as np
@@ -23,8 +23,11 @@ plt.show()
 
 </details>
 
-## [Runge–Kutta](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods)
-<details><summary>Implementation</summary>
+
+
+
+
+<details><summary>Runge–Kutta</summary>
 
 ```python
 import numpy as np
@@ -47,3 +50,5 @@ plt.show()
 ```
 
 </details>
+
+# Numerical Methods for Partial Differential Equations
