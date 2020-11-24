@@ -11,6 +11,10 @@
 
 <details><summary>Directed Acyclic Graph</summary>
 
+```bash
+$ apt install graphviz
+$ pip install torchviz
+```
 ```python
 import torch
 import torch.nn as nn
