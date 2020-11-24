@@ -134,8 +134,8 @@ Fill in the wiki form with an order based on methodologies or topics
 - [hypothesis test] ANOVA
 - [hypothesis test] variance-test
 - [hypothesis test] t-test
-  - [independent t-test](https://github.com/ailever/ailever/wiki/Statistics#independent-t-test)
-  - [paired t-test](https://github.com/ailever/ailever/wiki/Statistics#paired-t-test)
+  - [independent t-test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
+  - [paired t-test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
 - [hypothesis test] z-test
 - [hypothesis test] Normality
   - [Shapiro–Wilk test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
