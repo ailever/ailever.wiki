@@ -1,5 +1,5 @@
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
-# Numerical Methods for Ordinary Differential Equations
+# [Numerical Methods for Ordinary Differential Equations]
 
 <details><summary>Euler Method</summary>
 
@@ -56,8 +56,10 @@ plt.show()
 
 ***
 
+
+
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
-# Numerical Methods for Partial Differential Equations
+# [Numerical Methods for Partial Differential Equations]
 
 <br><br><br>
 
