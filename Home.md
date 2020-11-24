@@ -132,7 +132,7 @@ Fill in the wiki form with an order based on methodologies or topics
 - [regression] Residual Analysis
 - [regression] Multicollinearity
 - [hypothesis test] ANOVA
-  - one-way
+  - [one-way](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
   - two-way
   - three-way
   - higher multivariate
