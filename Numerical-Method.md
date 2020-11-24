@@ -1,4 +1,4 @@
-<details><summary>Reinforcement Learning</summary>
+<details><summary>Numerical Method</summary>
 
 ```python
 ```
