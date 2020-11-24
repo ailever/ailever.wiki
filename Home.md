@@ -33,12 +33,13 @@ Fill in the wiki form with an order based on methodologies or topics
 - [computational resource] [Information for Network Structure](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [computational resource] [Checkpoints](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [methodology] Normalization
-  - Batch Normalization
+  - [Batch Normalization](https://github.com/ailever/ailever/wiki/Deep-Learning#methodology)
   - Layer Normalization
   - Instance Normalization
 - [methodology] Skip connection
-- [methodology] Dropout
-- [methodology] Initialization
+- [methodology] [Activation](https://github.com/ailever/ailever/wiki/Deep-Learning#methodology)
+- [methodology] [Dropout](https://github.com/ailever/ailever/wiki/Deep-Learning#methodology)
+- [methodology] [Initialization](https://github.com/ailever/ailever/wiki/Deep-Learning#methodology)
 - [methodology] Optimizer
 - [lightweight] Pruning
 - [lightweight] Quantization
