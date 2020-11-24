@@ -106,7 +106,7 @@ optimizer.load_state_dict(checkpoint['optimizer_state_dict'])
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [methodology]
 
-<details><summary>Dropout, BatchNorm, Initialization</summary>
+<details><summary>Activation, Dropout, BatchNorm, Initialization</summary>
 
 ```python
 import torch
