@@ -29,8 +29,9 @@ Fill in the wiki form with an order based on methodologies or topics
 [transformers](https://huggingface.co/transformers/index.html)|
 [open-mmlab](https://github.com/open-mmlab)|
 [gan](https://github.com/eriklindernoren/PyTorch-GAN/tree/master/implementations)|
-- [computational resource] Directed Acyclic Graph
-- [computational resource] Information for Network Structure
+- [computational resource] [Directed Acyclic Graph](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
+- [computational resource] [Information for Network Structure](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
+- [computational resource] [Checkpoints](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [methodology] Normalization
   - Batch Normalization
   - Layer Normalization
@@ -39,7 +40,6 @@ Fill in the wiki form with an order based on methodologies or topics
 - [methodology] Dropout
 - [methodology] Initialization
 - [methodology] Optimizer
-- [methodology] Checkpoints
 - [lightweight] Pruning
 - [lightweight] Quantization
 - [lightweight] Knowledge Distillation
@@ -56,10 +56,10 @@ Fill in the wiki form with an order based on methodologies or topics
 - [convolutional] ShuffleNet
 - [recurrent] Hopfield Network
 - [recurrent] Vanilla RNN
-- [recurrent] LSTM
+- [recurrent] [LSTM](https://github.com/ailever/ailever/wiki/Deep-Learning#recurrent)
 - [recurrent] bi-LSTM
 - [recurrent] GRU
-- [recurrent] Attention
+- [recurrent] [Attention](https://github.com/ailever/ailever/wiki/Deep-Learning#recurrent)
 - [recurrent] Transformer
 - [recurrent] BERT
 - [recurrent] GPT
