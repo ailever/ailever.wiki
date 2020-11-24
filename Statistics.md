@@ -19,8 +19,7 @@
 
 # [hypothesis test]
 
-## independent t-test
-<details><summary>Implementation</summary>
+<details><summary>independent t-test</summary>
 
 ```python
 import numpy as np
@@ -53,8 +52,7 @@ else:
 
 
 
-## paired t-test
-<details><summary>Implementation</summary>
+<details><summary>paired t-test</summary>
 
 ```python
 import numpy as np
@@ -85,8 +83,7 @@ else:
 
 
 
-## shapiro
-<details><summary>Implementation</summary>
+<details><summary>shapiro</summary>
 
 ```python
 import numpy as np
