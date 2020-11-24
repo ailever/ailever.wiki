@@ -51,4 +51,12 @@ plt.show()
 
 </details>
 
+<br><br><br>
+
+***
+
 # Numerical Methods for Partial Differential Equations
+
+<br><br><br>
+
+***
