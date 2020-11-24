@@ -1,11 +1,9 @@
-<details><summary>TITLE</summary>
+<details><summary>Finance Engineering</summary>
 
 ```python
 ```
 
 </details>
 
-
-Finance Engineering
 
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
