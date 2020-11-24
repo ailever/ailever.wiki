@@ -83,7 +83,7 @@ else:
 
 
 
-<details><summary>shapiro</summary>
+<details><summary>Shapiro–Wilk test</summary>
 
 ```python
 import numpy as np
