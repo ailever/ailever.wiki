@@ -138,7 +138,7 @@ Fill in the wiki form with an order based on methodologies or topics
   - [paired t-test](https://github.com/ailever/ailever/wiki/Statistics#paired-t-test)
 - [hypothesis test] z-test
 - [hypothesis test] Normality
-  - [Shapiro–Wilk test](https://github.com/ailever/ailever/wiki/Statistics#shapiro)
+  - [Shapiro–Wilk test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
   - Kolmogorov–Smirnov test
   - Lilliefors test
   - Anderson–Darling test
