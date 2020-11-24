@@ -115,7 +115,7 @@ plt.show()
 </details>
 
 
-<details><summary></summary>
+<details><summary>ANOVA : one-way</summary>
 
 ```python
 import numpy as np
