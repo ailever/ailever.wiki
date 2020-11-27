@@ -72,7 +72,7 @@ def cohend(data1, data2):
 
     n1, n2 = len(data1), len(data2)
     s1, s2 = np.var(data1, ddof=1), np.var(data2, ddof=1)
-    s = np.sqrt(((n1 - 1) * s1 + (n2 - 1) * s2) / (n1 + n2 - 2))
+    s = np.sqrt(((n1 - 1) * s1 + (n2 - 1) * s2) / (n1 + n2 - 2))  # the pooled standard deviation
 
     return (u1 - u2) / s
 
