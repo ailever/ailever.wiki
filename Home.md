@@ -144,8 +144,9 @@ Fill in the wiki form with an order based on methodologies or topics
   - [independent t-test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
   - [paired t-test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
 - [hypothesis test] z-test
-- [hypothesis test] Normality
-  - [Shapiro–Wilk test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
+- [theory] [Cohen's measure](https://github.com/ailever/ailever/wiki/Statistics#theory)
+- [theory] Normality
+  - [Shapiro–Wilk test](https://github.com/ailever/ailever/wiki/Statistics#theory)
   - Kolmogorov–Smirnov test
   - Lilliefors test
   - Anderson–Darling test
