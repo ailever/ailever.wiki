@@ -108,7 +108,6 @@ Fill in the wiki form with an order based on methodologies or topics
 [quantecon](https://quantecon.org/)|
 [hmmlearn](https://hmmlearn.readthedocs.io/en/latest/tutorial.html)|
 - [correlation] [Pearson’s Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
-- [correlation] [Cohen's measure](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [time series] GARCH
 - [time series] SARIMAX
   - MA(Moving Average)
@@ -145,6 +144,7 @@ Fill in the wiki form with an order based on methodologies or topics
   - [independent t-test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
   - [paired t-test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
 - [hypothesis test] z-test
+- [hypothesis test] [Cohen's measure](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [theory] Normality
   - [Shapiro–Wilk test](https://github.com/ailever/ailever/wiki/Statistics#theory)
   - Kolmogorov–Smirnov test
