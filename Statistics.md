@@ -67,7 +67,7 @@ else:
 ```python
 import numpy as np
 
-def cohend(data1, data2):
+def cohen_d(data1, data2):
     u1, u2 = np.mean(data1), np.mean(data2)
 
     n1, n2 = len(data1), len(data2)
@@ -80,7 +80,7 @@ data1 = 11 + 10 * np.random.randn(10000)
 data2 = 10 + 10 * np.random.randn(10000)
 
 # calculate cohen's d
-d = cohend(data1, data2)
+d = cohen_d(data1, data2)
 print('Cohens d : %.3f' % d)
 
 """
