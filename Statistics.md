@@ -62,6 +62,21 @@ else:
 
 </details>
 
+<details><summary>Cohen's measure</summary>
+
+```python
+"""
+0.01 : very small
+0.20 : Small	 
+0.50 : Medium
+0.80 : Large	 
+1.20 : Very large
+2.0	: Huge
+"""
+```
+
+</details>
+
 <br><br><br>
 
 ***
@@ -185,12 +200,6 @@ else:
 # [theory]
 
 
-<details><summary>Cohen's measure</summary>
-
-```python
-```
-
-</details>
 
 <details><summary>Shapiro–Wilk test</summary>
 
