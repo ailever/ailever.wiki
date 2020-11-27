@@ -40,6 +40,8 @@ print('Pearsons correlation: %.3f' % corr)
 
 # interpret the significance
 alpha = 0.05
+
+# Null hypothesis : Pearsons correlation=0
 if p > alpha:
     print('No correlation (fail to reject H0)')
 else:
