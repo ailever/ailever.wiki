@@ -16,18 +16,6 @@ import numpy as np
 import matplotlib.pyplot as plt
 from scipy.stats import pearsonr
 
-"""
-> -1.0: Perfect negative relationship.
-> -0.7: Strong negative relationship
-> -0.5: Moderate negative relationship
-> -0.3: Weak negative relationship
-> 0.0: No relationship.
-> 0.3: Weak positive relationship
-> 0.5: Moderate positive relationship
-> 0.7: Strong positive relationship
-> 1.0: Perfect positive relationship
-"""
-
 # seed random number generator
 np.random.seed(1)
 
@@ -38,7 +26,6 @@ data2 = (data1-5)*(data1)*(data1+1) + 10*np.random.randn(1000)
 # calculate covariance matrix
 covariance = np.cov(data1, data2)
 corr = covariance[0,1]/(np.sqrt(covariance[0,0])*np.sqrt(covariance[1,1]))
-
 
 # summarize
 print('data1: mean=%.3f stdv=%.3f' % (np.mean(data1), np.std(data1)))
@@ -55,6 +42,18 @@ if p > alpha:
     print('No correlation (fail to reject H0)')
 else:
     print('Some correlation (reject H0)')
+
+"""
+> -1.0: Perfect negative relationship.
+> -0.7: Strong negative relationship
+> -0.5: Moderate negative relationship
+> -0.3: Weak negative relationship
+> 0.0: No relationship.
+> 0.3: Weak positive relationship
+> 0.5: Moderate positive relationship
+> 0.7: Strong positive relationship
+> 1.0: Perfect positive relationship
+"""
 ```
 
 </details>
