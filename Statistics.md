@@ -13,11 +13,6 @@
 
 ```python
 import numpy as np
-import matplotlib.pyplot as plt
-from scipy.stats import pearsonr
-
-# seed random number generator
-np.random.seed(1)
 
 # prepare data
 data1 = 3*np.random.randn(1000)
@@ -33,6 +28,13 @@ print('data2: mean=%.3f stdv=%.3f' % (np.mean(data2), np.std(data2)))
 print('Pearsons correlation: %.3f' % corr)
 ```
 ```python
+import numpy as np
+from scipy.stats import pearsonr
+
+# prepare data
+data1 = 3*np.random.randn(1000)
+data2 = (data1-5)*(data1)*(data1+1) + 10*np.random.randn(1000)
+
 corr, p = pearsonr(data1, data2)
 print('Pearsons correlation: %.3f' % corr)
 
