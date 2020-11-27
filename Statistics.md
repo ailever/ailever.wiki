@@ -15,8 +15,8 @@
 import numpy as np
 
 # prepare data
-data1 = 3*np.random.randn(1000)
-data2 = (data1-5)*(data1)*(data1+1) + 10*np.random.randn(1000)
+data1 = np.random.randn(1000)
+data2 = 3*(data1+1) + 10*np.random.randn(1000)
 
 # calculate covariance matrix
 covariance = np.cov(data1, data2)
@@ -32,8 +32,8 @@ import numpy as np
 from scipy.stats import pearsonr
 
 # prepare data
-data1 = 3*np.random.randn(1000)
-data2 = (data1-5)*(data1)*(data1+1) + 10*np.random.randn(1000)
+data1 = np.random.randn(1000)
+data2 = 3*(data1+1) + 10*np.random.randn(1000)
 
 corr, p = pearsonr(data1, data2)
 print('Pearsons correlation: %.3f' % corr)
