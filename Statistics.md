@@ -118,7 +118,7 @@ print('Cohens d : %.3f' % d)
 </details>
 
 
-<details><summary>independent t-test</summary>
+<details><summary>Independent t-test</summary>
 
 ```python
 import numpy as np
@@ -151,7 +151,7 @@ else:
 
 
 
-<details><summary>paired t-test</summary>
+<details><summary>Paired t-test</summary>
 
 ```python
 import numpy as np
