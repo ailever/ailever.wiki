@@ -12,8 +12,6 @@
 <details><summary>Pearson’s Correlation</summary>
 
 ```python
-#%% visualization
-# generate related variables
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.stats import pearsonr
@@ -37,26 +35,17 @@ np.random.seed(1)
 data1 = 3*np.random.randn(1000)
 data2 = (data1-5)*(data1)*(data1+1) + 10*np.random.randn(1000)
 
-# summarize
-print('data1: mean=%.3f stdv=%.3f' % (np.mean(data1), np.std(data1)))
-print('data2: mean=%.3f stdv=%.3f' % (np.mean(data2), np.std(data2)))
-
 # calculate covariance matrix
 covariance = np.cov(data1, data2)
 corr = covariance[0,1]/(np.sqrt(covariance[0,0])*np.sqrt(covariance[1,1]))
+
+
+# summarize
+print('data1: mean=%.3f stdv=%.3f' % (np.mean(data1), np.std(data1)))
+print('data2: mean=%.3f stdv=%.3f' % (np.mean(data2), np.std(data2)))
 print('Pearsons correlation: %.3f' % corr)
-
-# plot
-_, axes = plt.subplots(3,1, figsize=(12,10))
-axes[0].plot(data1)
-axes[1].plot(data2)
-axes[2].scatter(data1, data2)
-axes[0].grid(True)
-axes[1].grid(True)
-axes[2].grid(True)
-plt.show()
-
-#%% calculate Pearson's correlation
+```
+```python
 corr, p = pearsonr(data1, data2)
 print('Pearsons correlation: %.3f' % corr)
 
