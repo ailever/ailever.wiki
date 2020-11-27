@@ -65,6 +65,24 @@ else:
 <details><summary>Cohen's measure</summary>
 
 ```python
+import numpy as np
+
+def cohend(data1, data2):
+    u1, u2 = np.mean(data1), np.mean(data2)
+
+    n1, n2 = len(data1), len(data2)
+    s1, s2 = np.var(data1, ddof=1), np.var(data2, ddof=1)
+    s = np.sqrt(((n1 - 1) * s1 + (n2 - 1) * s2) / (n1 + n2 - 2))
+
+    return (u1 - u2) / s
+
+data1 = 11 + 10 * np.random.randn(10000)
+data2 = 10 + 10 * np.random.randn(10000)
+
+# calculate cohen's d
+d = cohend(data1, data2)
+print('Cohens d : %.3f' % d)
+
 """
 0.01 : very small
 0.20 : Small	 
