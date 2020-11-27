@@ -29,13 +29,13 @@ print('Pearsons correlation: %.3f' % corr)
 ```
 ```python
 import numpy as np
-from scipy.stats import pearsonr
+from scipy import stats
 
 # prepare data
 data1 = np.random.randn(1000)
 data2 = 3*(data1+1) + 10*np.random.randn(1000)
 
-corr, p = pearsonr(data1, data2)
+corr, p = stats.pearsonr(data1, data2)
 print('Pearsons correlation: %.3f' % corr)
 
 # interpret the significance
