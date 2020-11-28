@@ -287,7 +287,7 @@ from scipy import stats
 # generate univariate observations
 data = 50 + 5 * np.random.randn(100)
 
-# normality test : the anderson-darling test
+# normality test : the D'Agostino's K-squared test
 stat, p = stats.normaltest(data)
 print('Statistics=%.3f, p=%.3f' % (stat, p))
 
