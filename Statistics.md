@@ -252,7 +252,29 @@ plt.show()
 
 </details>
 
+<details><summary>Tolerance Interval</summary>
 
+```python
+```
+
+</details>
+
+
+<details><summary>Confidence Interval</summary>
+
+```python
+```
+
+</details>
+
+
+
+<details><summary>Prediction Interval</summary>
+
+```python
+```
+
+</details>
 
 
 <br><br><br>
