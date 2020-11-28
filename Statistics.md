@@ -484,12 +484,13 @@ for i in range(len(result.critical_values)):
 
 ```python
 import numpy as np
-from scipy import stats 
+import matplotlib.pyplot as plt
+from scipy import stats
+import statsmodels.api as sm
 
-# generate univariate observations
-data = 50 + 5 * np.random.randn(100)
+data = 5 * np.random.normal(size=100) + 50
 
-# normality test : the D'Agostino's K-squared test
+# normality test
 stat, p = stats.normaltest(data)
 print('Statistics=%.3f, p=%.3f' % (stat, p))
 
@@ -499,6 +500,13 @@ if p > alpha:
     print('Sample looks Gaussian (fail to reject H0)')
 else:
     print('Sample does not look Gaussian (reject H0)')
+
+_, axes = plt.subplots(2,1)
+axes[0].hist(data, bins=30)
+sm.graphics.qqplot(data, ax=axes[1])
+axes[0].grid(True)
+axes[1].grid(True)
+plt.show()
 ```
 
 </details>
