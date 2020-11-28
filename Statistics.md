@@ -305,7 +305,7 @@ import numpy as np
 from scipy import stats
 
 #define sample data
-data = [12, 12, 13, 13, 15, 16, 17, 22, 23, 25, 26, 27, 28, 28, 29]
+data = np.array([12, 12, 13, 13, 15, 16, 17, 22, 23, 25, 26, 27, 28, 28, 29])
 
 intervals = {}
 #create 95% confidence interval for population mean weight
