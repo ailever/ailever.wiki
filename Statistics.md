@@ -147,12 +147,12 @@ plt.show()
 <details><summary>Cohen's measure</summary>
 
 > <a href="https://en.wikipedia.org/wiki/Effect_size" target="_blank">Cohen's d</a><br>
-> 0.01 : very small <br>
-> 0.20 : Small  <br>
-> 0.50 : Medium <br>
-> 0.80 : Large	  <br>
-> 1.20 : Very large <br>
-> 2.0	: Huge <br>
+>> 0.01 : very small <br>
+>> 0.20 : Small  <br>
+>> 0.50 : Medium <br>
+>> 0.80 : Large	  <br>
+>> 1.20 : Very large <br>
+>> 2.0	: Huge <br>
 
 
 ```python
