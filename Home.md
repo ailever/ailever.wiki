@@ -136,20 +136,20 @@ Fill in the wiki form with an order based on methodologies or topics
 - [regression] Multicollinearity
 - [hypothesis test] ANOVA
   - [one-way(independent)](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
-  - one-way : repeated measure(paired)
+  - one-way(paired) : repeated measure
   - two-way(independent)
-  - two-way : repeated measure(paired)
+  - two-way(paired) : repeated measure
   - three-way(independent)
-  - three-way : repeated measure(paired)
+  - three-way(paired) : repeated measure
   - higher multivariate(independent)
-  - higher multivariate : repeated measure(paired)
+  - higher multivariate(paired) : repeated measure
 - [hypothesis test] variance-test
 - [hypothesis test] t-test
   - [independent t-test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
   - [paired t-test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
 - [hypothesis test] z-test
 - [hypothesis test] [Cohen's measure](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
-- [hypothesis test] nonparametric
+- [hypothesis test] Nonparametric
   - Mann-Whitney U Test : nonparametric statistical significance test for determining whether two independent samples were drawn from a population with the same distribution
   - Wilcoxon Signed-Rank Test : nonparametric version of the paired Student’s t-test
   - Kruskal-Wallis H Test : nonparametric version of the one-way analysis of variance test or ANOVA
