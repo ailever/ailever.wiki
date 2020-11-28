@@ -108,6 +108,8 @@ Fill in the wiki form with an order based on methodologies or topics
 [quantecon](https://quantecon.org/)|
 [hmmlearn](https://hmmlearn.readthedocs.io/en/latest/tutorial.html)|
 - [correlation] [Pearson’s Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
+- [correlation] [Spearman’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
+- [correlation] [Kendall’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [time series] GARCH
 - [time series] SARIMAX
   - MA(Moving Average)
