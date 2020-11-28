@@ -150,10 +150,10 @@ Fill in the wiki form with an order based on methodologies or topics
 - [hypothesis test] z-test
 - [hypothesis test] [Cohen's measure](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
 - [hypothesis test] nonparametric
-  - Mann-Whitney U Test
-  - Wilcoxon Signed-Rank Test
-  - Kruskal-Wallis H Test
-  - Friedman Test
+  - Mann-Whitney U Test : nonparametric statistical significance test for determining whether two independent samples were drawn from a population with the same distribution
+  - Wilcoxon Signed-Rank Test : nonparametric version of the paired Student’s t-test
+  - Kruskal-Wallis H Test : nonparametric version of the one-way analysis of variance test or ANOVA
+  - Friedman Test : nonparametric version of the repeated measures analysis of variance test, or repeated measures ANOVA
 - [theory] Normality
   - [Shapiro–Wilk test](https://github.com/ailever/ailever/wiki/Statistics#theory)
   - Kolmogorov–Smirnov test
