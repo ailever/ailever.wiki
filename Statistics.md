@@ -208,6 +208,53 @@ else:
 
 </details>
 
+
+<details><summary>Mann-Whitney U Test</summary>
+
+```python
+import numpy as np
+from scipy import stats 
+
+# generate two independent samples
+data1 = 50 + (np.random.rand(100) * 10)
+data2 = 51 + (np.random.rand(100) * 10)
+
+# compare samples
+stat, p = stats.mannwhitneyu(data1, data2)
+print('Statistics=%.3f, p=%.3f' % (stat, p))
+
+# interpret
+alpha = 0.05
+if p > alpha:
+    print('Same distribution (fail to reject H0)')
+else:
+    print('Different distribution (reject H0)')
+```
+
+</details>
+
+
+<details><summary>Wilcoxon Signed-Rank Test</summary>
+
+```python
+```
+
+</details>
+
+<details><summary>Kruskal-Wallis H Test</summary>
+
+```python
+```
+
+</details>
+
+<details><summary>Friedman Test</summary>
+
+```python
+```
+
+</details>
+
 <br><br><br>
 
 ***
