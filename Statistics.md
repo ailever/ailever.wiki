@@ -146,7 +146,7 @@ plt.show()
 
 <details><summary>Cohen's measure</summary>
 
-<a href="https://en.wikipedia.org/wiki/Effect_size" target="_blank">Cohen's d</a><br>
+> <a href="https://en.wikipedia.org/wiki/Effect_size" target="_blank">Cohen's d</a><br>
 > 0.01 : very small <br>
 > 0.20 : Small  <br>
 > 0.50 : Medium <br>
@@ -173,15 +173,6 @@ data2 = 10 + 10 * np.random.randn(10000)
 # calculate cohen's d
 d = cohen_d(data1, data2)
 print('Cohens d : %.3f' % d)
-
-"""
-0.01 : very small
-0.20 : Small	 
-0.50 : Medium
-0.80 : Large	 
-1.20 : Very large
-2.0	: Huge
-"""
 ```
 
 </details>
