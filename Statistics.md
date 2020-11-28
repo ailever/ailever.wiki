@@ -258,7 +258,37 @@ plt.show()
 <a href="https://www.itl.nist.gov/div898/handbook/prc/section2/prc263.htm" target="_blank">Tolerance Interval1</a>,
 <a href="https://ncss-wpengine.netdna-ssl.com/wp-content/themes/ncss/pdf/Procedures/NCSS/Tolerance_Intervals.pdf" target="_blank">Tolerance Interval2</a>
 ```python
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy import stats
 
+for n in range(5,15):
+    # generate dataset
+    data = 50 + 5 * np.random.randn(n)
+    # calculate degrees of freedom
+    dof = n - 1
+
+    # specify data coverage
+    prop_coverage = 0.95
+    prop_coverage_inv = (1.0 - prop_coverage) / 2.0  # two-sided
+    gauss_critical = stats.norm.ppf(prop_coverage_inv)
+
+    # specify confidence
+    prob_confidence = 0.99
+    prop_confidence_inv = 1.0 - prob_confidence
+    chi_critical = stats.chi2.ppf(prop_confidence_inv, dof)
+
+    # tolerance
+    u = gauss_critical*np.sqrt( 1+(1/n) )
+    v = np.sqrt( dof/chi_critical )
+    w = np.sqrt( 1 + ((n-3-chi_critical)/(2*(n+1)**2)) )
+    s = np.std(data, ddof=1)
+    tolerance = u*v*w*s
+
+    # data
+    plt.scatter([n]*n, data, c='gray')
+    # mean + interver
+    plt.errorbar(n, 50, yerr=tolerance, color='blue', fmt='o')
 ```
 
 </details>
