@@ -149,10 +149,10 @@ Fill in the wiki form with an order based on methodologies or topics
   - [Shapiro–Wilk test](https://github.com/ailever/ailever/wiki/Statistics#theory)
   - Kolmogorov–Smirnov test
   - Lilliefors test
-  - Anderson–Darling test
+  - [Anderson–Darling test](https://github.com/ailever/ailever/wiki/Statistics#theory)
   - Jarque–Bera test
   - Pearson's chi-squared test
-  - D'Agostino's K-squared test
+  - [D'Agostino's K-squared test](https://github.com/ailever/ailever/wiki/Statistics#theory)
 - [theory] Estimation Intervals
   - [Tolerance intervals](https://github.com/ailever/ailever/wiki/Statistics#theory)
   - [Confidence intervals](https://github.com/ailever/ailever/wiki/Statistics#theory)
