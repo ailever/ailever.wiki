@@ -85,6 +85,7 @@ else:
 # [hypothesis test]
 
 <details><summary>Cohen's measure</summary>
+
 <a href="https://en.wikipedia.org/wiki/Effect_size" target="_blank">Cohen's d</a>
 ```python
 import numpy as np
