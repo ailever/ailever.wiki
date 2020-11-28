@@ -253,7 +253,7 @@ plt.show()
 
 </details>
 
-<details><summary>Tolerance Interval</summary>
+<details><summary>Tolerance Interval : Coverage(proportion) + Confidence</summary>
 
 <a href="https://www.itl.nist.gov/div898/handbook/prc/section2/prc263.htm" target="_blank">Tolerance Interval1</a>,
 <a href="https://ncss-wpengine.netdna-ssl.com/wp-content/themes/ncss/pdf/Procedures/NCSS/Tolerance_Intervals.pdf" target="_blank">Tolerance Interval2</a>
@@ -264,7 +264,7 @@ plt.show()
 </details>
 
 
-<details><summary>Confidence Interval</summary>
+<details><summary>Confidence Interval : Confidence</summary>
 
 ```python
 ```
