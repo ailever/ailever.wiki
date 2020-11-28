@@ -153,10 +153,10 @@ Fill in the wiki form with an order based on methodologies or topics
   - Jarque–Bera test
   - Pearson's chi-squared test
   - D'Agostino's K-squared test
-- [theory] Intervals
-  - [Tolerance interval](https://github.com/ailever/ailever/wiki/Statistics#theory)
-  - [Confidence interval](https://github.com/ailever/ailever/wiki/Statistics#theory)
-  - [Prediction interval](https://github.com/ailever/ailever/wiki/Statistics#theory)
+- [theory] Estimation Intervals
+  - [Tolerance intervals](https://github.com/ailever/ailever/wiki/Statistics#theory)
+  - [Confidence intervals](https://github.com/ailever/ailever/wiki/Statistics#theory)
+  - [Prediction intervals](https://github.com/ailever/ailever/wiki/Statistics#theory)
 - [stochastic processes] Hidden Markov model
 - [stochastic processes] Markov process
 - [stochastic processes] Gaussian process
