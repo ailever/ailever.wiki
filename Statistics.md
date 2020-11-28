@@ -359,6 +359,27 @@ pd.DataFrame(data).describe()
 <details><summary>Prediction Interval</summary>
 
 ```python
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy import stats
+
+# prepare data
+x = 100 + 20 * np.random.randn(1000)
+y = x + (10 * randn(1000) + 50)
+plt.scatter(x, y)
+
+# make predictions
+b1, b0, r_value, p_value, std_err = stats.linregress(x, y)
+yhat = b0 + b1 * x
+plt.plot(x, yhat, color='red')
+
+# estimate stdev of yhat
+conf = 0.95
+z_stat = abs(stats.norm.ppf((1 - conf)*0.5))
+stdev = np.sqrt(1/(len(y)-2) * np.sum((y - yhat)**2))
+
+interval = z_stat * stdev
+plt.errorbar(x[0], yhat[0], yerr=interval, color='black', fmt='o')
 ```
 
 </details>
