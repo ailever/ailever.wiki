@@ -149,10 +149,11 @@ Fill in the wiki form with an order based on methodologies or topics
   - [paired t-test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
 - [hypothesis test] z-test
 - [hypothesis test] [Cohen's measure](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
-- [hypothesis test : nonparametric] Mann-Whitney U Test
-- [hypothesis test : nonparametric] Wilcoxon Signed-Rank Test
-- [hypothesis test : nonparametric] Kruskal-Wallis H Test
-- [hypothesis test : nonparametric] Friedman Test
+- [hypothesis test] nonparametric
+  - Mann-Whitney U Test
+  - Wilcoxon Signed-Rank Test
+  - Kruskal-Wallis H Test
+  - Friedman Test
 - [theory] Normality
   - [Shapiro–Wilk test](https://github.com/ailever/ailever/wiki/Statistics#theory)
   - Kolmogorov–Smirnov test
