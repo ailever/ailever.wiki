@@ -316,6 +316,19 @@ intervals['99'] = stats.t.interval(alpha=0.99, df=len(data)-1, loc=np.mean(data)
 for interval in intervals.items():
     print(interval)
 ```
+```python
+import numpy as np
+from scipy import stats
+
+data = np.array([12, 12, 13, 13, 15, 16, 17, 22, 23, 25, 26, 27, 28, 28, 29])
+
+confs = [0.90, 0.95, 0.99]
+for conf in confs:
+    t_stat = abs(stats.t.ppf((1 - conf)*0.5, len(data)-1))
+    left_side = data.mean() - t_stat*data.std(ddof=1)/np.sqrt(len(data))
+    right_side = data.mean() + t_stat*data.std(ddof=1)/np.sqrt(len(data))
+    print(f'{conf}% ]', left_side, right_side)
+```
 `Non-Parametric`
 ```python
 
