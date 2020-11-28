@@ -331,7 +331,25 @@ for conf in confs:
 ```
 `Non-Parametric`
 ```python
+import numpy as np
+import pandas as pd
 
+data = np.array([12, 12, 13, 13, 15, 16, 17, 22, 23, 25, 26, 27, 28, 28, 29])
+
+# confidence intervals (100 - alpha)
+alpha = 5.0
+lower_p = alpha / 2.0
+upper_p = 100 - lower_p
+
+# retrieve observation
+lower = np.percentile(data, lower_p)
+upper = np.percentile(data, upper_p)
+median = np.median(data)
+
+print(f'{lower_p}% percentile = {lower}')
+print(f'50% percentile (median) = {median}')
+print(f'{upper_p}% percentile = {upper}')
+pd.DataFrame(data).describe()
 ```
 
 </details>
