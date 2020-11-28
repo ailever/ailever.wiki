@@ -287,7 +287,7 @@ for n in range(5,15):
 
     # data
     plt.scatter([n]*n, data, c='gray')
-    # mean + interver
+    # mean + interval
     plt.errorbar(n, 50, yerr=tolerance, color='blue', fmt='o')
 ```
 
