@@ -183,25 +183,27 @@ print('Cohens d : %.3f' % d)
 
 ```python
 import numpy as np
-from scipy.stats import ttest_ind
+import matplotlib.pyplot as plt
+from scipy import stats
 
-# seed the random number generator
-np.random.seed(1)
+data1 = 5 * np.random.normal(size=100) + 50
+data2 = 5 * np.random.normal(size=100) + 51
 
-# generate two independent samples
-data1 = 5 * np.random.randn(100) + 50
-data2 = 5 * np.random.randn(100) + 51
-
-# compare samples
-stat, p = ttest_ind(data1, data2)
+stat, p = stats.ttest_ind(data1, data2)
 print('Statistics=%.3f, p=%.3f' % (stat, p))
 
-# interpret
 alpha = 0.05
 if p > alpha:
     print('Same distributions (fail to reject H0)')
 else:
     print('Different distributions (reject H0)')
+
+_, axes = plt.subplots(2,1)
+axes[0].hist(data1, bins=30)
+axes[1].hist(data2, bins=30)
+axes[0].grid(True)
+axes[1].grid(True)
+plt.show()
 ```
 
 </details>
@@ -216,25 +218,27 @@ else:
 
 ```python
 import numpy as np
-from scipy.stats import ttest_rel
+import matplotlib.pyplot as plt
+from scipy import stats
 
-# seed the random number generator
-np.random.seed(1)
+data1 = 5 * np.random.normal(size=100) + 50
+data2 = data1 + np.random.normal(1, 1, size=100)
 
-# generate two dependent samples
-data1 = 5 * np.random.randn(100) + 50
-data2 = data1 + np.random.normal(0.01, 0.1, size=100)
-
-# compare samples
-stat, p = ttest_rel(data1, data2)
+stat, p = stats.ttest_rel(data1, data2)
 print('Statistics=%.3f, p=%.3f' % (stat, p))
 
-# interpret
 alpha = 0.05
 if p > alpha:
     print('Same distributions (fail to reject H0)')
 else:
     print('Different distributions (reject H0)')
+
+_, axes = plt.subplots(2,1)
+axes[0].hist(data1, bins=30)
+axes[1].hist(data2, bins=30)
+axes[0].grid(True)
+axes[1].grid(True)
+plt.show()
 ```
 
 </details>
@@ -243,19 +247,16 @@ else:
 
 ```python
 import numpy as np
-from scipy.stats import f_oneway
-
-#%%  the ANOVA test
-# seed the random number generator
-np.random.seed(1)
+import matplotlib.pyplot as plt
+from scipy import stats
 
 # generate three independent samples
-data1 = 5 * np.random.randn(100) + 50
-data2 = 5 * np.random.randn(100) + 50
-data3 = 5 * np.random.randn(100) + 50
+data1 = 5 * np.random.normal(size=100) + 50
+data2 = 5 * np.random.normal(size=100) + 50
+data3 = 5 * np.random.normal(size=100) + 52
 
 # compare samples
-stat, p = f_oneway(data1, data2, data3)
+stat, p = stats.f_oneway(data1, data2, data3)
 print('Statistics=%.3f, p=%.3f' % (stat, p))
 
 # interpret
@@ -264,6 +265,15 @@ if p > alpha:
     print('Same distributions (fail to reject H0)')
 else:
     print('Different distributions (reject H0)')
+
+_, axes = plt.subplots(3,1)
+axes[0].hist(data1, bins=30)
+axes[1].hist(data2, bins=30)
+axes[2].hist(data3, bins=30)
+axes[0].grid(True)
+axes[1].grid(True)
+axes[2].grid(True)
+plt.show()
 ```
 
 </details>
