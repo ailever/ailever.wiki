@@ -301,7 +301,20 @@ for n in range(5,15):
 
 `Gaussian`
 ```python
+import numpy as np
+from scipy import stats
 
+#define sample data
+data = [12, 12, 13, 13, 15, 16, 17, 22, 23, 25, 26, 27, 28, 28, 29]
+
+intervals = {}
+#create 95% confidence interval for population mean weight
+intervals['90'] = stats.t.interval(alpha=0.90, df=len(data)-1, loc=np.mean(data), scale=stats.sem(data)) 
+intervals['95'] = stats.t.interval(alpha=0.95, df=len(data)-1, loc=np.mean(data), scale=stats.sem(data)) 
+intervals['99'] = stats.t.interval(alpha=0.99, df=len(data)-1, loc=np.mean(data), scale=stats.sem(data)) 
+
+for interval in intervals.items():
+    print(interval)
 ```
 `Non-Parametric`
 ```python
