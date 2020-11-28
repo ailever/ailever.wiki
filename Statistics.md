@@ -255,7 +255,8 @@ plt.show()
 
 <details><summary>Tolerance Interval</summary>
 
-<a href="https://www.itl.nist.gov/div898/handbook/prc/section2/prc263.htm" target="_blank">Tolerance Interval</a>
+<a href="https://www.itl.nist.gov/div898/handbook/prc/section2/prc263.htm" target="_blank">Tolerance Interval1</a>,
+<a href="https://ncss-wpengine.netdna-ssl.com/wp-content/themes/ncss/pdf/Procedures/NCSS/Tolerance_Intervals.pdf" target="_blank">Tolerance Interval2</a>
 ```python
 
 ```
