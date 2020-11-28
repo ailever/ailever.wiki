@@ -253,6 +253,42 @@ plt.show()
 
 </details>
 
+
+<details><summary>Anderson–Darling test</summary>
+
+```python
+import numpy as np
+from scipy import stats 
+
+# generate univariate observations
+data = 50 + 5 * np.random.randn(100)
+
+# normality test : the anderson-darling test
+result = stats.anderson(data)
+print('Statistic: %.3f' % result.statistic)
+
+for i in range(len(result.critical_values)):
+    sl, cv = result.significance_level[i], result.critical_values[i]
+    if result.statistic < result.critical_values[i]:
+        print('%.3f: %.3f, data looks normal (fail to reject H0)' % (sl, cv))
+    else:
+        print('%.3f: %.3f, data does not look normal (reject H0)' % (sl, cv))
+```
+
+</details>
+
+
+<details><summary>D'Agostino's K-squared test</summary>
+
+```python
+
+```
+
+</details>
+
+
+
+
 <details><summary>Tolerance Interval : Confidence + Coverage(proportion)</summary>
 
 <a href="https://www.itl.nist.gov/div898/handbook/prc/section2/prc263.htm" target="_blank">Tolerance Interval1</a>,
