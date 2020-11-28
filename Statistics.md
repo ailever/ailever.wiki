@@ -213,9 +213,9 @@ else:
 
 ```python
 import numpy as np
-from scipy import stats 
+import matplotlib.pyplot as plt
+from scipy import stats
 
-# generate two independent samples
 data1 = 50 + (np.random.rand(100) * 10)
 data2 = 51 + (np.random.rand(100) * 10)
 
@@ -229,6 +229,13 @@ if p > alpha:
     print('Same distribution (fail to reject H0)')
 else:
     print('Different distribution (reject H0)')
+
+_, axes = plt.subplots(2,1)
+axes[0].hist(data1, bins=30)
+axes[1].hist(data2, bins=30)
+axes[0].grid(True)
+axes[1].grid(True)
+plt.show()
 ```
 
 </details>
@@ -237,6 +244,30 @@ else:
 <details><summary>Wilcoxon Signed-Rank Test</summary>
 
 ```python
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy import stats
+
+data1 = 50 + (np.random.rand(100) * 10)
+data2 = 51 + (np.random.rand(100) * 10)
+
+# compare samples
+stat, p = stats.wilcoxon(data1, data2)
+print('Statistics=%.3f, p=%.3f' % (stat, p))
+
+# interpret
+alpha = 0.05
+if p > alpha:
+    print('Same distribution (fail to reject H0)')
+else:
+    print('Different distribution (reject H0)')
+
+_, axes = plt.subplots(2,1)
+axes[0].hist(data1, bins=30)
+axes[1].hist(data2, bins=30)
+axes[0].grid(True)
+axes[1].grid(True)
+plt.show()
 ```
 
 </details>
@@ -244,6 +275,33 @@ else:
 <details><summary>Kruskal-Wallis H Test</summary>
 
 ```python
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy import stats
+
+data1 = 50 + (np.random.rand(100) * 10)
+data2 = 51 + (np.random.rand(100) * 10)
+data3 = 52 + (np.random.rand(100) * 10)
+
+# compare samples
+stat, p = stats.kruskal(data1, data2, data3)
+print('Statistics=%.3f, p=%.3f' % (stat, p))
+
+# interpret
+alpha = 0.05
+if p > alpha:
+    print('Same distribution (fail to reject H0)')
+else:
+    print('Different distribution (reject H0)')
+
+_, axes = plt.subplots(3,1)
+axes[0].hist(data1, bins=30)
+axes[1].hist(data2, bins=30)
+axes[2].hist(data3, bins=30)
+axes[0].grid(True)
+axes[1].grid(True)
+axes[2].grid(True)
+plt.show()
 ```
 
 </details>
@@ -251,6 +309,33 @@ else:
 <details><summary>Friedman Test</summary>
 
 ```python
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy import stats
+
+data1 = 50 + (np.random.rand(100) * 10)
+data2 = data1 + np.random.normal(size=100)
+data3 = data2 + np.random.normal(size=100)
+
+# compare samples
+stat, p = stats.friedmanchisquare(data1, data2, data3)
+print('Statistics=%.3f, p=%.3f' % (stat, p))
+
+# interpret
+alpha = 0.05
+if p > alpha:
+    print('Same distribution (fail to reject H0)')
+else:
+    print('Different distribution (reject H0)')
+
+_, axes = plt.subplots(3,1)
+axes[0].hist(data1, bins=30)
+axes[1].hist(data2, bins=30)
+axes[2].hist(data3, bins=30)
+axes[0].grid(True)
+axes[1].grid(True)
+axes[2].grid(True)
+plt.show()
 ```
 
 </details>
