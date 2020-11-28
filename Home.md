@@ -136,13 +136,13 @@ Fill in the wiki form with an order based on methodologies or topics
 - [regression] Multicollinearity
 - [hypothesis test] ANOVA
   - [one-way](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
-  - one-way : repeated measure
+  - one-way : repeated measure(paired)
   - two-way
-  - two-way : repeated measure
+  - two-way : repeated measure(paired)
   - three-way
-  - three-way : repeated measure
+  - three-way : repeated measure(paired)
   - higher multivariate
-  - higher multivariate : repeated measure
+  - higher multivariate : repeated measure(paired)
 - [hypothesis test] variance-test
 - [hypothesis test] t-test
   - [independent t-test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
