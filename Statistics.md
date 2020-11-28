@@ -460,7 +460,9 @@ plt.show()
 
 ```python
 import numpy as np
-from scipy import stats 
+import matplotlib.pyplot as plt
+from scipy import stats
+import statsmodels.api as sm
 
 # generate univariate observations
 data = 50 + 5 * np.random.randn(100)
@@ -475,6 +477,13 @@ for i in range(len(result.critical_values)):
         print('%.3f: %.3f, data looks normal (fail to reject H0)' % (sl, cv))
     else:
         print('%.3f: %.3f, data does not look normal (reject H0)' % (sl, cv))
+
+_, axes = plt.subplots(2,1)
+axes[0].hist(data, bins=30)
+sm.graphics.qqplot(data, ax=axes[1])
+axes[0].grid(True)
+axes[1].grid(True)
+plt.show()
 ```
 
 </details>
