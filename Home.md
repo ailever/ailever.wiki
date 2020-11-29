@@ -19,6 +19,9 @@ Fill in the wiki form with an order based on methodologies or topics
 
 ## [Reinforcement Learning](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
 [gym](https://github.com/openai/gym)|[rlcard](http://rlcard.org/)|
+[Softlearning](https://github.com/rail-berkeley/softlearning)|
+[stable-baselines](https://github.com/hill-a/stable-baselines)|
+[rl-baselines-zoo](https://github.com/araffin/rl-baselines-zoo)|
 [policy gradient](https://lilianweng.github.io/lil-log/2018/04/08/policy-gradient-algorithms.html)|
 [openai spinningup](https://spinningup.openai.com/en/latest/index.html)|
 
