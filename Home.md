@@ -68,7 +68,14 @@ Fill in the wiki form with an order based on methodologies or topics
 - [recurrent] BERT
 - [recurrent] GPT
 - [generative] Restricted Boltzmann Machine
+- [generative] Denoising AE
+- [generative] Stochastic Contractive AE
+- [generative] Variational AE
+- [generative] Adversarial AE
+- [generative] Conditional AAE
 - [generative] Vanilla GAN
+- [generative] Deep Convolutional GAN
+- [generative] Conditional GAN
 - [bayesian] Hyperparameters Optimization
 - [adversarial] Adversarial Attack
 
