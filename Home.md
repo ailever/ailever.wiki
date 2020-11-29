@@ -18,7 +18,8 @@ Fill in the wiki form with an order based on methodologies or topics
 
 
 ## [Reinforcement Learning](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
-[gym](https://github.com/openai/gym)|[rlcard](http://rlcard.org/)
+[gym](https://github.com/openai/gym)|[rlcard](http://rlcard.org/)|
+[openai spinningup](https://spinningup.openai.com/en/latest/index.html)|
 
 
 
