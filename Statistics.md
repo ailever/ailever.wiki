@@ -625,7 +625,7 @@ pd.DataFrame(data).describe()
 
 
 
-<details><summary>Prediction Interval</summary>
+<details><summary>Prediction Interval : Confidence</summary>
 
 ```python
 import numpy as np
