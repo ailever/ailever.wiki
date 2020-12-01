@@ -147,8 +147,8 @@ Fill in the wiki form with an order based on methodologies or topics
   - KPSS(Kwiatkowski Phillips Schmidt Shin) test
 - [regression] Linear Regression
   - [Analytic solution](https://github.com/ailever/ailever/wiki/Statistics#regression)
-  - [Solution via QR Decomposition(https://github.com/ailever/ailever/wiki/Statistics#regression)
-  - [Solution via SVD(https://github.com/ailever/ailever/wiki/Statistics#regression)
+  - [Solution via QR Decomposition](https://github.com/ailever/ailever/wiki/Statistics#regression)
+  - [Solution via SVD](https://github.com/ailever/ailever/wiki/Statistics#regression)
 - [regression] Residual Analysis
 - [regression] Multicollinearity
 - [hypothesis test] ANOVA
