@@ -191,12 +191,12 @@ Fill in the wiki form with an order based on methodologies or topics
 ## [Numerical Method](https://github.com/ailever/ailever/wiki/Numerical-Method)
 [FEniCS](https://fenicsproject.org/)|
 - [Optimize] 
-- [linear algebra] LU Decomposition
-- [linear algebra] QR Decomposition
-- [linear algebra] Cholesky Decomposition
-- [linear algebra] Eigen Decomposition
-- [linear algebra] Singular Value Decomposition
-- [linear algebra] Eigen-Value Problems
+- [linear algebra] [LU Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
+- [linear algebra] [QR Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
+- [linear algebra] [Cholesky Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
+- [linear algebra] [Eigen Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
+- [linear algebra] [Singular Value Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
+- [linear algebra] [Eigen-Value Problems](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
 - [ODE] [Euler method](https://github.com/ailever/ailever/wiki/Numerical-Method#Numerical-Methods-for-Ordinary-Differential-Equations)
 - [ODE] [Runge–Kutta](https://github.com/ailever/ailever/wiki/Numerical-Method#Numerical-Methods-for-Ordinary-Differential-Equations)
 - [PDE] Finite difference method
