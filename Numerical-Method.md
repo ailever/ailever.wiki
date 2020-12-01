@@ -6,7 +6,24 @@
 </details>
 
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
-# [numerical computation]
+# [linear algebra]
+
+<details><summary>LU Decomposition</summary>
+
+```python
+import numpy as np
+from scipy import linalg
+
+A = np.array([[1, 2, 3],
+              [4, 5, 6],
+              [7, 8, 9]])
+
+P, L, U = linalg.lu(A)
+P@L@U
+```
+
+</details>
+
 
 <br><br><br>
 
