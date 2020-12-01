@@ -79,6 +79,26 @@ Q@L@R
 </details>
 
 
+
+<details><summary>Singular Value Decomposition</summary>
+
+```python
+import numpy as np
+from scipy import linalg
+
+A = np.array([[1, 2, 3],
+              [4, 7, 6],
+              [7, 8, 10]])
+
+U, s, V = linalg.svd(A)
+S = np.diag(s)
+U@S@V
+```
+
+</details>
+
+
+
 <details><summary>Eigen-Value Problems</summary>
 
 ```python
