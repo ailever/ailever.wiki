@@ -57,6 +57,28 @@ L@L.T
 </details>
 
 
+<details><summary>Eigen Decomposition</summary>
+
+```python
+import numpy as np
+from numpy import linalg
+
+A = np.array([[1, 2, 3],
+              [4, 7, 6],
+              [7, 8, 10]])
+
+eigen_values, eigen_vectors = linalg.eig(A)
+
+Q = eigen_vectors
+L = np.diag(eigen_values)
+R = linalg.inv(Q)
+
+Q@L@R
+```
+
+</details>
+
+
 <details><summary>Eigen-Value Problems</summary>
 
 ```python
