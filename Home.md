@@ -197,7 +197,7 @@ Fill in the wiki form with an order based on methodologies or topics
 - [linear algebra] Eigen Decomposition
 - [linear algebra] Singular Value Decomposition
 - [linear algebra] Principle Component Analysis
-- [linear algebra] Eigen-value Problems
+- [linear algebra] Eigen-Value Problems
 - [ODE] [Euler method](https://github.com/ailever/ailever/wiki/Numerical-Method#Numerical-Methods-for-Ordinary-Differential-Equations)
 - [ODE] [Runge–Kutta](https://github.com/ailever/ailever/wiki/Numerical-Method#Numerical-Methods-for-Ordinary-Differential-Equations)
 - [PDE] Finite difference method
