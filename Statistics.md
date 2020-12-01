@@ -152,6 +152,7 @@ data = np.array([[0.05, 0.12],
 
 X, y = data[:,0], data[:,1]
 X = X.reshape((len(X), 1))
+
 b = linalg.inv(X.T@X) @ X.T @ y
 yhat = X@b
 
@@ -166,6 +167,26 @@ plt.show()
 <details><summary>Solution via QR Decomposition</summary>
 
 ```python
+import numpy as np
+from numpy import linalg
+import matplotlib.pyplot as plt
+
+data = np.array([[0.05, 0.12],
+                 [0.18, 0.22],
+                 [0.31, 0.35],
+                 [0.42, 0.38],
+                 [0.5, 0.49]])
+
+X, y = data[:,0], data[:,1]
+X = X.reshape((len(X), 1))
+
+Q, R = linalg.qr(X)
+b = linalg.inv(R) @ Q.T @ y
+yhat = X@b
+
+plt.scatter(X, y)
+plt.plot(X, yhat, color='red')
+plt.show()
 ```
 
 </details>
