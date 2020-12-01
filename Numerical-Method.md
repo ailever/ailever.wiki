@@ -57,6 +57,26 @@ L@L.T
 </details>
 
 
+<details><summary>Eigen-Value Problems</summary>
+
+```python
+import numpy as np
+from numpy import linalg
+
+A = np.array([[1, 2, 3],
+              [4, 7, 6],
+              [7, 8, 10]])
+
+eigen_values, eigen_vectors = linalg.eig(A)
+X = A@eigen_vectors
+Y = eigen_values*eigen_vectors
+
+np.isclose(X,Y)
+```
+
+</details>
+
+
 
 <br><br><br>
 
