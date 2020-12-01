@@ -6,3 +6,29 @@
 </details>
 
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
+## [feature selection]
+
+<details><summary>Principal Component Analysis</summary>
+
+```python
+import numpy as np
+from numpy import linalg
+
+# define matrix
+A = np.array([[1, 2],
+              [3, 4],
+              [5, 6]])
+
+C = A - np.mean(A, axis=0)
+V = np.cov(C.T)
+eigen_values, eigen_vectors = linalg.eig(V)
+
+# project data
+P = eigen_vectors.T@C.T
+
+print(eigen_values)
+print(eigen_vectors)
+print(P.T)
+```
+
+</details>
