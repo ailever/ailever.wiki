@@ -10,11 +10,12 @@
 
 <details><summary>Principal Component Analysis</summary>
 
+`numpy`
 ```python
 import numpy as np
 from numpy import linalg
 
-# define matrix
+# raw data
 A = np.array([[1, 2],
               [3, 4],
               [5, 6]])
@@ -30,10 +31,12 @@ print(eigen_values)
 print(eigen_vectors)
 print(P.T)
 ```
+`sklearn`
 ```python
 import numpy as np
 from sklearn.decomposition import PCA
 
+# raw data
 A = np.array([[1, 2],
               [3, 4],
               [5, 6]])
