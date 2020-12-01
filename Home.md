@@ -111,8 +111,9 @@ Fill in the wiki form with an order based on methodologies or topics
   - Random Forest
   - Extra Trees
 - [ensemble] Boosting
-  - AdaBoost
+  - Adaptive Boosting(AdaBoost)
   - Stochastic Gradient Boosting
+  - eXtreme Gradient Boosting(XGBoost)
 - [ensemble] Voting
 
 
