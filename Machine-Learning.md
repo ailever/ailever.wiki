@@ -30,5 +30,23 @@ print(eigen_values)
 print(eigen_vectors)
 print(P.T)
 ```
+```python
+import numpy as np
+from sklearn.decomposition import PCA
+
+A = np.array([[1, 2],
+              [3, 4],
+              [5, 6]])
+
+pca = PCA(2)
+pca.fit(A)
+eigen_values = pca.explained_variance_
+eigen_vectors = pca.components_
+P = pca.transform(A)
+
+print(eigen_values)
+print(eigen_vectors)
+print(P)
+```
 
 </details>
