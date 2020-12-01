@@ -107,7 +107,12 @@ Fill in the wiki form with an order based on methodologies or topics
 - [feature selection] Recursive Feature Elimination
 - [feature selection] [Principal Component Analysis](https://github.com/ailever/ailever/wiki/Machine-Learning#feature-selection)
 - [ensemble] Bagging
+  - Bagged Decision Trees
+  - Random Forest
+  - Extra Trees
 - [ensemble] Boosting
+  - AdaBoost
+  - Stochastic Gradient Boosting
 - [ensemble] Voting
 
 
