@@ -104,7 +104,7 @@ Fill in the wiki form with an order based on methodologies or topics
 - [manifold] Multidimensional scaling
 - [manifold] t-distributed Stochastic Neighbor Embedding
 - [manifold] Locally Linear Embedding
-- [feature selection] Principal Component Analysis
+- [feature selection] [Principal Component Analysis](https://github.com/ailever/ailever/wiki/Machine-Learning#feature-selection)
 
 
 
