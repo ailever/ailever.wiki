@@ -40,6 +40,22 @@ Q@R
 
 </details>
 
+<details><summary>Cholesky Decomposition</summary>
+
+```python
+import numpy as np
+from numpy import linalg
+
+A = np.array([[2, 1, 1],
+              [1, 2, 1],
+              [1, 1, 2]])
+
+L = linalg.cholesky(A)
+L@L.T
+```
+
+</details>
+
 
 
 <br><br><br>
