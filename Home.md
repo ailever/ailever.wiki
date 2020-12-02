@@ -90,8 +90,9 @@ Fill in the wiki form with an order based on methodologies or topics
 [scikit-learn](https://scikit-learn.org/stable/modules/classes.html)|
 - [preprocessing] Scaling
 - [classifier] Decision Tree
-- [classifier] Random Forest
-- [classifier] Gaussian Naive Bayes
+- [classifier] Naive Bayes
+  - Gaussian NB
+  - Bernoulli NB
 - [classifier] Logistic Regression
 - [classifier] Linear Discriminant Analysis
 - [classifier] Support Vector Machines
