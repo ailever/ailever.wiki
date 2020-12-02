@@ -113,8 +113,9 @@ Fill in the wiki form with an order based on methodologies or topics
 - [ensemble] Boosting
   - Adaptive Boosting(AdaBoost)
   - Stochastic Gradient Boosting
+  - eXtreme Gradient Boosting(XGBoost)
 - [ensemble] Voting
-- [XGBoost] eXtreme Gradient Boosting
+
 
 
 
