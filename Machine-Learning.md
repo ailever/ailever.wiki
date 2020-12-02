@@ -6,6 +6,37 @@
 </details>
 
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
+## [classifier]
+
+<details><summary>Gaussian Naive Bayes</summary>
+
+[wikipeida](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
+```python
+```
+
+</details>
+
+<details><summary>Bernoulli Naive Bayes</summary>
+
+[wikipeida](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
+```python
+```
+
+</details>
+
+<details><summary>Multinomial Naive Bayes</summary>
+
+[wikipeida](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
+```python
+```
+
+</details>
+
+<br><br><br>
+
+
+
+<!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 ## [feature selection]
 
 <details><summary>Principal Component Analysis</summary>
