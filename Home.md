@@ -91,8 +91,9 @@ Fill in the wiki form with an order based on methodologies or topics
 - [preprocessing] Scaling
 - [classifier] Decision Tree
 - [classifier] Naive Bayes
-  - Gaussian NB
-  - Bernoulli NB
+  - Gaussian Naive Bayes
+  - Bernoulli Naive Bayes
+  - Multinomial Naive Bayes
 - [classifier] Logistic Regression
 - [classifier] Linear Discriminant Analysis
 - [classifier] Support Vector Machines
