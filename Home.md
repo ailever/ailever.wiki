@@ -117,6 +117,7 @@ Fill in the wiki form with an order based on methodologies or topics
   - Stochastic Gradient Boosting
   - eXtreme Gradient Boosting(XGBoost)
 - [ensemble] Voting
+- [ensemble] Stacking
 
 
 
