@@ -119,27 +119,24 @@ confusion_matrix(y, model.predict(X))
 
 </details>
 
-<details><summary>Linear Support Vector Machine</summary>
 
+<details><summary>Support Vector Machine</summary>
+
+`kernel : linear`
 ```python
-from sklearn.svm import LinearSVC
+from sklearn.svm import SVC
 from sklearn.metrics import confusion_matrix
 
 X = np.random.randint(5, size=(100, 4))
 y = np.random.randint(2, size=(100,))
 
 reg_param = 1
-model = LinearSVC(C=reg_param, max_iter=10000)
+model = SVC(kernel='linear', C=reg_param, max_iter=10000)
 model.fit(X,y)
 model.predict(X)
 
 confusion_matrix(y, model.predict(X))
 ```
-
-</details>
-
-<details><summary>C-Support Vector Machine</summary>
-
 `kernel : rbf`
 ```python
 from sklearn.svm import SVC
