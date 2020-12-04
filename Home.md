@@ -91,9 +91,9 @@ Fill in the wiki form with an order based on methodologies or topics
 - [preprocessing] Scaling
 - [classifier] Decision Tree
 - [classifier] Naive Bayes
-  - Gaussian Naive Bayes
-  - Bernoulli Naive Bayes
-  - Multinomial Naive Bayes
+  - [Gaussian Naive Bayes](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier)
+  - [Bernoulli Naive Bayes](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier)
+  - [Multinomial Naive Bayes](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier)
 - [classifier] Logistic Regression
 - [classifier] Linear Discriminant Analysis
 - [classifier] Support Vector Machines
