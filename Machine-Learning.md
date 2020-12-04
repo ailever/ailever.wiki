@@ -12,6 +12,18 @@
 
 [wikipeida](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
 ```python
+from sklearn import datasets
+from sklearn.metrics import confusion_matrix
+from sklearn.naive_bayes import GaussianNB
+
+iris = datasets.load_iris()
+model = GaussianNB(priors=[0.1, 0.1, 0.8])
+
+model.fit(iris.data, iris.target)
+model.predict_proba(iris.data)
+model.predict(iris.data)
+
+confusion_matrix(iris.target, model.predict(iris.data))
 ```
 
 </details>
