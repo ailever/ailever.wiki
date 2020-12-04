@@ -119,6 +119,45 @@ confusion_matrix(y, model.predict(X))
 
 </details>
 
+<details><summary>Linear Discriminant Analysis</summary>
+
+```python
+from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
+from sklearn.metrics import confusion_matrix
+
+X = np.random.randint(5, size=(100, 4))
+y = np.random.randint(2, size=(100,))
+
+model = LinearDiscriminantAnalysis()
+model.fit(X,y)
+model.predict_proba(X)
+model.predict(X)
+
+confusion_matrix(y, model.predict(X))
+```
+
+</details>
+
+<details><summary>Quadratic Discriminant Analysis</summary>
+
+```python
+from sklearn.discriminant_analysis import QuadraticDiscriminantAnalysis
+from sklearn.metrics import confusion_matrix
+
+X = np.random.randint(5, size=(100, 4))
+y = np.random.randint(2, size=(100,))
+
+model = QuadraticDiscriminantAnalysis()
+model.fit(X,y)
+model.predict_proba(X)
+model.predict(X)
+
+confusion_matrix(y, model.predict(X))
+```
+
+</details>
+
+
 
 <details><summary>Support Vector Machine</summary>
 
