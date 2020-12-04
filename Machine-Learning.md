@@ -89,7 +89,7 @@ confusion_matrix(y, model.predict(X))
 
 </details>
 
-<details><summary>K Nearest Neighbors</summary>
+<details><summary>K-Nearest Neighbors</summary>
 
 ```python
 from sklearn.metrics import confusion_matrix
