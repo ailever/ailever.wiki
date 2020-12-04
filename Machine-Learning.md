@@ -89,6 +89,29 @@ confusion_matrix(y, model.predict(X))
 
 </details>
 
+<details><summary>K Nearest Neighbors</summary>
+
+```python
+from sklearn.metrics import confusion_matrix
+from sklearn.neighbors import KNeighborsClassifier
+
+X = [[0], [1], [2], [3]]
+y = [0, 0, 1, 1]
+
+model = KNeighborsClassifier(n_neighbors=3)
+model.fit(X, y)
+model.predict_proba(X)
+model.predict(X)
+
+confusion_matrix(y, model.predict(X))
+```
+
+</details>
+
+
+
+
+
 <br><br><br>
 
 
