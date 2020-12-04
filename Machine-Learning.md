@@ -123,6 +123,29 @@ confusion_matrix(y, model.predict(X))
 
 </details>
 
+<details><summary>Logistic Regression</summary>
+
+```python
+from sklearn.datasets import load_iris
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import confusion_matrix
+
+iris = load_iris()
+X = iris.data
+y = iris.target
+
+model = LogisticRegression()
+model.fit(X, y)
+model.predict_proba(X)
+model.predict(X)
+
+confusion_matrix(y, model.predict(X))
+```
+
+</details>
+
+
+
 <details><summary>K-Nearest Neighbors</summary>
 
 ```python
