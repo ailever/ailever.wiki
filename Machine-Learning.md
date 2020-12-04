@@ -8,21 +8,63 @@
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 ## [classifier]
 
-<details><summary>Decision Tree with gini criterion</summary>
+<details><summary>Decision Tree</summary>
 
+`criterion : gini`
 ```python
+from sklearn import datasets
+from sklearn.tree import DecisionTreeClassifier, export_graphviz
+from sklearn.metrics import confusion_matrix
+import graphviz
 
+iris = datasets.load_iris()
+X = iris.data
+y = iris.target
+
+model = DecisionTreeClassifier(criterion='gini')
+model.fit(X, y)
+model.predict_proba(X)
+model.predict(X)
+confusion_matrix(y, model.predict(X))
+
+dot_data=export_graphviz(model,
+                         out_file=None,
+                         feature_names=iris.feature_names,
+                         class_names=iris.target_names,
+                         filled=True,
+                         rounded=True,
+                         special_characters=True)
+graphviz.Source(dot_data)
+```
+`criterion : entropy`
+```python
+from sklearn import datasets
+from sklearn.tree import DecisionTreeClassifier, export_graphviz
+from sklearn.metrics import confusion_matrix
+import graphviz
+
+iris = datasets.load_iris()
+X = iris.data
+y = iris.target
+
+model = DecisionTreeClassifier(criterion='entropy')
+model.fit(X, y)
+model.predict_proba(X)
+model.predict(X)
+confusion_matrix(y, model.predict(X))
+
+dot_data=export_graphviz(model,
+                         out_file=None,
+                         feature_names=iris.feature_names,
+                         class_names=iris.target_names,
+                         filled=True,
+                         rounded=True,
+                         special_characters=True)
+graphviz.Source(dot_data)
 ```
 
 </details>
 
-<details><summary>Decision Tree with entropy criterion</summary>
-
-```python
-
-```
-
-</details>
 
 
 
