@@ -92,6 +92,7 @@ confusion_matrix(y, model.predict(X))
 <details><summary>K-Nearest Neighbors</summary>
 
 ```python
+import numpy as np
 from sklearn.metrics import confusion_matrix
 from sklearn.model_selection import cross_val_score
 from sklearn.neighbors import KNeighborsClassifier
@@ -122,6 +123,7 @@ confusion_matrix(y, model.predict(X))
 <details><summary>Linear Discriminant Analysis</summary>
 
 ```python
+import numpy as np
 from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
 from sklearn.metrics import confusion_matrix
 
@@ -141,6 +143,7 @@ confusion_matrix(y, model.predict(X))
 <details><summary>Quadratic Discriminant Analysis</summary>
 
 ```python
+import numpy as np
 from sklearn.discriminant_analysis import QuadraticDiscriminantAnalysis
 from sklearn.metrics import confusion_matrix
 
@@ -163,6 +166,7 @@ confusion_matrix(y, model.predict(X))
 
 `kernel : linear with squared hinge loss`
 ```python
+import numpy as np
 from sklearn.svm import LinearSVC
 from sklearn.metrics import confusion_matrix
 
@@ -178,6 +182,7 @@ confusion_matrix(y, model.predict(X))
 ```
 `kernel : linear with regular hinge loss`
 ```python
+import numpy as np
 from sklearn.svm import SVC
 from sklearn.metrics import confusion_matrix
 
@@ -193,6 +198,7 @@ confusion_matrix(y, model.predict(X))
 ```
 `kernel : rbf`
 ```python
+import numpy as np
 from sklearn.svm import SVC
 from sklearn.metrics import confusion_matrix
 
