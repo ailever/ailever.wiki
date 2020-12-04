@@ -95,7 +95,8 @@ Fill in the wiki form with an order based on methodologies or topics
   - [Bernoulli Naive Bayes](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier)
   - [Multinomial Naive Bayes](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier)
 - [classifier] Logistic Regression
-- [classifier] Linear Discriminant Analysis
+- [classifier] [Linear Discriminant Analysis](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier)
+- [classifier] [Quadratic Discriminant Analysis](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier)
 - [classifier] [Support Vector Machines](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier) | kernel : ‘linear’, ‘poly’, ‘rbf’, ‘sigmoid’, ‘precomputed’
 - [classifier] [K-Nearest Neighbors](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier)
 - [clustering] K-Means 
