@@ -98,7 +98,7 @@ Fill in the wiki form with an order based on methodologies or topics
 - [classifier] Linear Discriminant Analysis
 - [classifier] Support Vector Machines
   - [Linear Support Vector Machine](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier)
-  - [C-Support Vector](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier) (kernel : ‘linear’, ‘poly’, ‘rbf’, ‘sigmoid’, ‘precomputed’)
+  - [C-Support Vector](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier) | kernel : ‘linear’, ‘poly’, ‘rbf’, ‘sigmoid’, ‘precomputed’
 - [classifier] [K-Nearest Neighbors](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier)
 - [clustering] K-Means 
 - [clustering] Affinity Propagation
