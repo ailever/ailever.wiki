@@ -121,6 +121,7 @@ confusion_matrix(y, model.predict(X))
 
 
 <details><summary>Support Vector Machine</summary>
+
 `kernel : linear with squared hinge loss`
 ```python
 from sklearn.svm import LinearSVC
