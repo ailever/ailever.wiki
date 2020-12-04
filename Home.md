@@ -97,7 +97,7 @@ Fill in the wiki form with an order based on methodologies or topics
 - [classifier] Logistic Regression
 - [classifier] Linear Discriminant Analysis
 - [classifier] Support Vector Machines
-- [classifier] K-Nearest Neighbors
+- [classifier] [K-Nearest Neighbors](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier)
 - [clustering] K-Means 
 - [clustering] Affinity Propagation
 - [clustering] DBSCAN
