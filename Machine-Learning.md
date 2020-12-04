@@ -8,6 +8,24 @@
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 ## [classifier]
 
+<details><summary>Decision Tree with gini criterion</summary>
+
+```python
+
+```
+
+</details>
+
+<details><summary>Decision Tree with entropy criterion</summary>
+
+```python
+
+```
+
+</details>
+
+
+
 <details><summary>Gaussian Naive Bayes</summary>
 
 [wikipeida](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)  
