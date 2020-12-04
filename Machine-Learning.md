@@ -93,12 +93,22 @@ confusion_matrix(y, model.predict(X))
 
 ```python
 from sklearn.metrics import confusion_matrix
+from sklearn.model_selection import cross_val_score
 from sklearn.neighbors import KNeighborsClassifier
 
-X = [[0], [1], [2], [3]]
-y = [0, 0, 1, 1]
+X = np.random.randint(5, size=(100, 3))
+y = np.random.randint(2, size=(100,))
 
-model = KNeighborsClassifier(n_neighbors=3)
+k_range = range(1, len(X)-50)
+k_scores= []
+
+for k in k_range:
+    test_model = KNeighborsClassifier(k)
+    scores = cross_val_score(test_model, X, y, cv=10, scoring="accuracy")
+    k_scores.append(scores.mean())
+plt.plot(k_range, k_scores)
+
+model = KNeighborsClassifier(n_neighbors=np.argmax(k_scores)+1)
 model.fit(X, y)
 model.predict_proba(X)
 model.predict(X)
