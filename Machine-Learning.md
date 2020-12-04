@@ -65,7 +65,7 @@ confusion_matrix(y, model.predict(X))
 
 `real-case`
 ```python
-from sklearn import datasets
+from sklearn.datasets import load_iris
 from sklearn.metrics import confusion_matrix
 from sklearn.naive_bayes import GaussianNB
 
