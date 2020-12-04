@@ -107,8 +107,9 @@ for k in k_range:
     scores = cross_val_score(test_model, X, y, cv=10, scoring="accuracy")
     k_scores.append(scores.mean())
 plt.plot(k_range, k_scores)
+best_k = np.argmax(k_scores)+1
 
-model = KNeighborsClassifier(n_neighbors=np.argmax(k_scores)+1)
+model = KNeighborsClassifier(n_neighbors=best_k)
 model.fit(X, y)
 model.predict_proba(X)
 model.predict(X)
