@@ -51,6 +51,19 @@ confusion_matrix(iris.target, model.predict(iris.data))
 
 [wikipeida](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
 ```python
+import numpy as np
+from sklearn.metrics import confusion_matrix
+from sklearn.naive_bayes import BernoulliNB
+
+X = np.random.randint(5, size=(6, 100))
+y = np.array([1, 2, 3, 4, 5, 6])
+
+model = BernoulliNB(class_prior=[1/6, 1/6, 1/6, 1/6, 1/6, 1/6])
+model.fit(X, y)
+model.predict_proba(X)
+model.predict(X)
+
+confusion_matrix(y, model.predict(X))
 ```
 
 </details>
