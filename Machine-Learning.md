@@ -10,7 +10,26 @@
 
 <details><summary>Gaussian Naive Bayes</summary>
 
-[wikipeida](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
+[wikipeida](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)  
+
+`artificial-case`
+```python
+import numpy as np
+from sklearn.metrics import confusion_matrix
+from sklearn.naive_bayes import GaussianNB
+
+X = np.random.random((100, 2)) # 100 pts in 2 dims
+y = (X[:, 0] + X[:, 1] > 1).astype(int)
+
+model = GaussianNB(priors=[0.2, 0.8])
+model.fit(X, y)
+model.predict_proba(X)
+model.predict(X)
+
+confusion_matrix(y, model.predict(X))
+```
+
+`real-case`
 ```python
 from sklearn import datasets
 from sklearn.metrics import confusion_matrix
