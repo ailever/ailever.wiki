@@ -11,9 +11,12 @@
 
 <details><summary>Dash Template</summary>
 
+```bash
+$ python index.py
 ```
-- app.py
+```
 - index.py
+- app.py
 - apps
    |-- __init__.py
    |-- app1.py
