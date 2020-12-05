@@ -4,6 +4,7 @@ Fill in the wiki form with an order based on methodologies or topics
 [paperswithcode](https://paperswithcode.com/sota)|
 [sololearn](https://www.sololearn.com/Courses/)|
 [TheAlgorithms](https://github.com/TheAlgorithms)|
+[plotly](https://plotly.com/python/)|
 
 ***
 
