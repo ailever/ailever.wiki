@@ -5,6 +5,7 @@ Fill in the wiki form with an order based on methodologies or topics
 [sololearn](https://www.sololearn.com/Courses/)|
 [TheAlgorithms](https://github.com/TheAlgorithms)|
 [plotly](https://plotly.com/python/)|
+[dash](https://dash.plotly.com/)|
 
 ***
 
@@ -220,6 +221,17 @@ Fill in the wiki form with an order based on methodologies or topics
 - [PDE] Finite difference method
 - [PDE] Finite element method
 - [PDE] Finite volume method
+
+
+
+
+
+
+## Utils
+
+
+
+
 
 
 ## [Programming Language](https://github.com/ailever/ailever/wiki/Programming-Language)
