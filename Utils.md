@@ -32,12 +32,6 @@ from app import app
 from apps import app1, app2
 
 
-app.layout = html.Div([
-    dcc.Location(id='url', refresh=False),
-    html.Div(id='page-content')
-])
-
-
 @app.callback(Output('page-content', 'children'),
               Input('url', 'pathname'))
 def display_page(pathname):
@@ -57,6 +51,11 @@ import dash
 
 app = dash.Dash(__name__, suppress_callback_exceptions=True)
 server = app.server
+
+app.layout = html.Div([
+    dcc.Location(id='url', refresh=False),
+    html.Div(id='page-content')
+])
 ```
 `apps/app1.py`
 ```python
