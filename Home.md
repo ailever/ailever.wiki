@@ -10,9 +10,10 @@ Fill in the wiki form with an order based on methodologies or topics
 
 ## [Finance Engineering](https://github.com/ailever/ailever/wiki/Finance-Engineering)
 [pandas-datareader](https://pydata.github.io/pandas-datareader/index.html)|
-- [preprocessing] Time Series Analysis For Stock Price
-- [strategy] Momentum investing
-- [strategy] Bollinger Bands
+- [preprocessing]
+- [analysis] [Time Series Analysis For Stock Price](https://github.com/ailever/ailever/wiki/Finance-Engineering)
+- [strategy] [Momentum investing](https://github.com/ailever/ailever/wiki/Finance-Engineering)
+- [strategy] [Bollinger Bands](https://github.com/ailever/ailever/wiki/Finance-Engineering)
 
 
 
