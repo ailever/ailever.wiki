@@ -227,11 +227,15 @@ Fill in the wiki form with an order based on methodologies or topics
 
 
 
+## [Programming Language](https://github.com/ailever/ailever/wiki/Programming-Language)
+[SQL]()|[C++]()|[Java]()|[JavaScript]()
+
+
+
+
+
+
 ## [Utils](https://github.com/ailever/ailever/wiki/Utils)
 - [dash template](https://github.com/ailever/ailever/wiki/Utils#dash)
 
 
-
-
-## [Programming Language](https://github.com/ailever/ailever/wiki/Programming-Language)
-[SQL]()|[C++]()|[Java]()|[JavaScript]()
