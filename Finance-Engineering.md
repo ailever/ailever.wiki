@@ -82,6 +82,16 @@ app.layout = html.Div([
     ## Stock Price
     '''),
     dcc.RadioItems(
+        id="price_type",
+        options=[
+            {'label': 'Open', 'value':'Open'},
+            {'label': 'Close', 'value':'Close'},
+            {'label': 'High', 'value':'High'},
+            {'label': 'Low', 'value':'Low'}
+        ],
+        value='Close'
+    ),  
+    dcc.RadioItems(
         id="difference",
         options=[
             {'label': 'Diff-0', 'value':'default'},
@@ -110,6 +120,16 @@ app.layout = html.Div([
     dcc.Markdown('''
     ## Histogram
     '''),
+    dcc.RadioItems(
+        id="histo-price_type",
+        options=[
+            {'label': 'Open', 'value':'Open'},
+            {'label': 'Close', 'value':'Close'},
+            {'label': 'High', 'value':'High'},
+            {'label': 'Low', 'value':'Low'}
+        ],
+        value='Close'
+    ),  
     dcc.RadioItems(
         id="histo-difference",
         options=[
@@ -161,40 +181,43 @@ app.layout = html.Div([
     Output("HomePage", "children"),
     Output("Region", "children"),
     Input("ticker", "value"),
+    Input("price_type", "value"),
     Input("difference", "value"),
     Input("plot-type", "value"),
     Input("zoom", "value"),
+    Input("histo-price_type", "value"),
     Input("histo-difference", "value"))
-def display_time_series(ticker, diff, plot_type, zoom, histo_diff):
+def display_time_series(ticker, price_type, diff, plot_type, zoom, histo_price_type, histo_diff):
     stock_info = df[df.Name==ticker]
     symbol = stock_info.Symbol.values[0]
-    price = fdr.DataReader(symbol)['Close']
+
+    price = fdr.DataReader(symbol)
 
     if diff == '1':
         if plot_type == 'S':
-            fig1 = px.scatter(price.diff())
+            fig1 = px.scatter(price[price_type].diff())
         else:
-            fig1 = px.line(price.diff())
+            fig1 = px.line(price[price_type].diff())
     elif diff == '2':
         if plot_type == 'S':
-            fig1 = px.scatter(price.diff().diff())
+            fig1 = px.scatter(price[price_type].diff().diff())
         else:
-            fig1 = px.line(price.diff().diff())
+            fig1 = px.line(price[price_type].diff().diff())
     else:
         if plot_type == 'S':
-            fig1 = px.scatter(price)
+            fig1 = px.scatter(price[price_type])
         else:
-            fig1 = px.line(price)
+            fig1 = px.line(price[price_type])
 
     if zoom == 'RZ':
         fig1.update_xaxes(rangeslider_visible=True)
 
     if histo_diff == '1':
-        fig2 = px.histogram(price.diff())
+        fig2 = px.histogram(price[histo_price_type].diff())
     elif histo_diff == '2':
-        fig2 = px.histogram(price.diff().diff())
+        fig2 = px.histogram(price[histo_price_type].diff().diff())
     else:
-        fig2 = px.histogram(price)
+        fig2 = px.histogram(price[histo_price_type])
 
     return fig1, fig2, stock_info['Symbol'], stock_info['Market'], stock_info['Name'], stock_info['Sector'], stock_info['Industry'], stock_info['ListingDate'], stock_info['SettleMonth'], stock_info['Representative'], stock_info['HomePage'], stock_info['Region']
 ```
