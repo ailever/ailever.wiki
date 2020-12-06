@@ -24,6 +24,7 @@ $ python app.py
 ```
 - app.py
 ```
+<br><br><br>
 `app.py`
 ```python
 # -*- coding: utf-8 -*-
@@ -66,6 +67,7 @@ $ python app.py
 ```
 - app.py
 ```
+<br><br><br>
 `app.py`
 ```python
 # -*- coding: utf-8 -*-
@@ -205,6 +207,13 @@ if __name__ == '__main__':
 
 <details><summary>Dash Template - structure3(sidebar)</summary>
 
+```bash
+$ python app.py
+```
+```
+- app.py
+```
+<br><br><br>
 ```python
 import dash
 import dash_bootstrap_components as dbc
@@ -318,6 +327,7 @@ $ python index.py
 - layouts.py
 - callbacks.py
 ```
+<br><br><br>
 `index.py`
 ```python
 import dash_core_components as dcc
@@ -421,6 +431,7 @@ $ python index.py
    |-- app1.py
    |-- app2.py
 ```
+<br><br><br>
 `index.py`
 ```python
 import dash_core_components as dcc
