@@ -13,6 +13,7 @@ $ pip install dash-bootstrap-components
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 ## [dash]
 
+
 <details><summary>Dash Template</summary>
 
 ```bash
