@@ -1,3 +1,7 @@
+```bash
+$ pip install dash-bootstrap-components
+```
+
 <details><summary>Utils</summary>
 
 ```python
