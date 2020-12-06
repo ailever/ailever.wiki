@@ -58,8 +58,154 @@ if __name__ == '__main__':
 
 </details>
 
-
 <details><summary>Dash Template - structure2</summary>
+
+```bash
+$ python app.py
+```
+```
+- app.py
+```
+`app.py`
+```python
+# -*- coding: utf-8 -*-
+
+# Run this app with `python app.py` and
+# visit http://127.0.0.1:8050/ in your web browser.
+
+import dash
+import dash_core_components as dcc
+import dash_html_components as html
+from dash.dependencies import Input, Output
+from datetime import date
+
+external_stylesheets = ['https://codepen.io/chriddyp/pen/bWLwgP.css']
+app = dash.Dash(__name__, external_stylesheets=external_stylesheets)
+
+
+app.layout = html.Div(children=[
+    html.H1(children='Hello Dash'),
+    html.Br(),
+
+    html.Div(children='''
+        Dash: A web application framework for Python.
+    '''), html.Br(),
+
+    dcc.Markdown('''
+    ## Ailever!
+    '''), html.Br(),
+
+    dcc.Dropdown(
+        options=[
+            {'label': 'New York City', 'value': 'NYC'},
+            {'label': 'Montréal', 'value': 'MTL'},
+            {'label': 'San Francisco', 'value': 'SF'}
+        ],
+        multi=False,
+        value='MTL'
+    ), html.Br(),
+
+    dcc.Slider(
+        min=-5,
+        max=10,
+        step=0.5,
+        value=-3
+    ), html.Br(),
+
+    dcc.RangeSlider(
+        count=1,
+        min=-5,
+        max=10,
+        step=0.5,
+        value=[-3, 7]
+    ), html.Br(),
+
+    dcc.Input(
+        placeholder='Enter a value...',
+        type='text',
+        value=''
+    ), html.Br(),
+
+    dcc.Textarea(
+        placeholder='Enter a value...',
+        value='This is a TextArea component',
+        style={'width': '100%'}
+    ), html.Br(),
+
+    dcc.Checklist(
+        options=[
+            {'label': 'New York City', 'value': 'NYC'},
+            {'label': 'Montréal', 'value': 'MTL'},
+            {'label': 'San Francisco', 'value': 'SF'}
+        ],
+        value=['MTL', 'SF']
+    ), html.Br(),
+
+    dcc.RadioItems(
+        options=[
+            {'label': 'New York City', 'value': 'NYC'},
+            {'label': 'Montréal', 'value': 'MTL'},
+            {'label': 'San Francisco', 'value': 'SF'}
+        ],
+        value='MTL'
+    ), html.Br(),
+    
+    html.Button('Submit', id='button'),
+    html.Br(),
+    
+    dcc.DatePickerSingle(
+        id='date-picker-single',
+        date=date(1997, 5, 10)
+    ), html.Br(),
+
+    dcc.DatePickerRange(
+        id='date-picker-range',
+        start_date=date(1997, 5, 3),
+        end_date_placeholder_text='Select a date!'
+    ), html.Br(),
+
+    dcc.Tabs(id="tabs", value='tab-1', children=[
+        dcc.Tab(label='Tab one', value='tab-1'),
+        dcc.Tab(label='Tab two', value='tab-2'),
+    ]),
+    html.Div('tab', id='tabs-content'),
+    html.Br(),
+
+    dcc.ConfirmDialogProvider(
+        children=html.Button(
+            'Click Me',
+        ),
+        id='danger-danger',
+        message='Danger danger! Are you sure you want to continue?'
+    )
+
+])
+
+
+@app.callback(
+    Output('tabs-content', 'children'),
+    Input('tabs', 'value'))
+def update_output(tab):
+    if tab == 'tab-1':
+        return dcc.Markdown('''
+        ## tab 1
+        ''')
+    elif tab == 'tab-2':
+        return dcc.Markdown('''
+        ## tab 2
+        ''')
+
+
+if __name__ == '__main__':
+    app.run_server(host="127.0.0.1", port='8050', debug=True)
+```
+
+</details>
+
+
+
+
+<details><summary>Dash Template - structure3</summary>
 
 ```bash
 $ python index.py
@@ -160,7 +306,7 @@ def display_value(value):
 </details>
 
 
-<details><summary>Dash Template - structure3</summary>
+<details><summary>Dash Template - structure4</summary>
 
 ```bash
 $ python index.py
