@@ -1,3 +1,5 @@
+[dash-urls](https://dash.plotly.com/urls)|
+
 ```bash
 $ pip install dash-bootstrap-components
 ```
@@ -16,7 +18,6 @@ $ pip install dash-bootstrap-components
 
 <details><summary>Dash Template - structure1</summary>
 
-[dash-urls](https://dash.plotly.com/urls)|
 ```bash
 $ python app.py
 ```
@@ -72,7 +73,6 @@ if __name__ == '__main__':
 
 <details><summary>Dash Template - structure2</summary>
 
-[dash-urls](https://dash.plotly.com/urls)|
 ```bash
 $ python index.py
 ```
@@ -174,7 +174,6 @@ def display_value(value):
 
 <details><summary>Dash Template - structure3</summary>
 
-[dash-urls](https://dash.plotly.com/urls)|
 ```bash
 $ python index.py
 ```
@@ -204,7 +203,7 @@ def display_page(pathname):
     elif pathname == '/apps/app2':
         return app2.layout
     else:
-        return '404'
+        return app.layout
 
 if __name__ == '__main__':
     app.run_server(debug=True)
