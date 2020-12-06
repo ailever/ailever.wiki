@@ -33,8 +33,6 @@ from app import app
 from apps import app1, app2
 
 
-
-
 @app.callback(Output('page-content', 'children'),
               Input('url', 'pathname'))
 def display_page(pathname):
@@ -69,7 +67,6 @@ app = dash.Dash(__name__,
 server = app.server
 
 today = date.today()
-
 df = fdr.StockListing('KRX')
 init_name = '삼성전자'
 init_frame = df[df.Name==init_name]
