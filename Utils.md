@@ -418,7 +418,7 @@ def display_value(value):
 </details>
 
 
-<details><summary>Dash Template - structure4(multiple-url)</summary>
+<details><summary>Dash Template - structure5(multiple-url)</summary>
 
 ```bash
 $ python index.py
@@ -466,6 +466,9 @@ app.layout = html.Div([
     dcc.Location(id='url', refresh=False),
     html.Div(id='page-content')
 ])
+```
+`apps/__init__.py`
+```python
 ```
 `apps/app1.py`
 ```python
