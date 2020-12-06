@@ -236,6 +236,7 @@ Fill in the wiki form with an order based on methodologies or topics
 
 
 ## [Utils](https://github.com/ailever/ailever/wiki/Utils)
+[dash-core](https://dash.plotly.com/dash-core-components)|
 [dash-html](https://dash.plotly.com/dash-html-components)|
 [dash-bootstrap](https://dash-bootstrap-components.opensource.faculty.ai/docs/components/layout/)|
 - [dash template](https://github.com/ailever/ailever/wiki/Utils#dash)
