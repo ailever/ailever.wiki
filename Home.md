@@ -236,6 +236,7 @@ Fill in the wiki form with an order based on methodologies or topics
 
 
 ## [Utils](https://github.com/ailever/ailever/wiki/Utils)
+[plotly](https://plotly.com/python/)|
 [plotly-figure](https://plotly.com/python/reference/index/)|
 [plotly-api](https://plotly.com/python-api-reference/)|
 [dash-core](https://dash.plotly.com/dash-core-components)|
