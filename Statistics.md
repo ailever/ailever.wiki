@@ -164,7 +164,7 @@ plt.show()
 </details>
 
 
-<details><summary>Solution via QR Decomposition</summary>
+<details><summary>Analytic Solution via QR Decomposition</summary>
 
 ```python
 import numpy as np
@@ -192,7 +192,7 @@ plt.show()
 </details>
 
 
-<details><summary>Solution via truncated SVD</summary>
+<details><summary>Analytic Solution via truncated SVD</summary>
 
 ```python
 import numpy as np
