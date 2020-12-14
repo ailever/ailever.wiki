@@ -243,6 +243,11 @@ Fill in the wiki form with an order based on methodologies or topics
 
 
 ## [Utils](https://github.com/ailever/ailever/wiki/Utils)
+[urllib](https://docs.python.org/3/library/urllib.html)|
+[requests](https://requests.readthedocs.io/en/latest/api/)|
+[beautifulsoup4](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)|
+[selenium](https://www.selenium.dev/selenium/docs/api/py/api.html)|
+[scrapy](https://docs.scrapy.org/en/latest/topics/api.html)|
 [plotly](https://plotly.com/python/)|
 [plotly-figure](https://plotly.com/python/reference/index/)|
 [plotly-api](https://plotly.com/python-api-reference/)|
