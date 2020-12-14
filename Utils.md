@@ -205,7 +205,7 @@ if __name__ == '__main__':
 </details>
 
 
-<details><summary>Dash Template - structure3(sidebar) [1]</summary>
+<details><summary>Dash Template - structure3(sidebar [1])</summary>
 
 ```bash
 $ python app.py
