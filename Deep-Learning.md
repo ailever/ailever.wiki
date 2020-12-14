@@ -7,7 +7,7 @@
 
 
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
-# [computational resource]
+## [computational resource]
 
 <details><summary>Directed Acyclic Graph</summary>
 
