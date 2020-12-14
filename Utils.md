@@ -315,7 +315,7 @@ if __name__ == '__main__':
 
 
 
-<details><summary>Dash Template - structure5(sidebar [2])</summary>
+<details><summary>Dash Template - structure4(sidebar [2])</summary>
 
 ```bash
 $ python index.py
