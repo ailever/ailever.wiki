@@ -11,7 +11,8 @@
 
 <details><summary>COVID-19 : Global Dataset</summary>
 
-[URL](https://www.bsg.ox.ac.uk/research/research-projects/coronavirus-government-response-tracker)
+[OxCGRT-URL](https://www.bsg.ox.ac.uk/research/research-projects/coronavirus-government-response-tracker)|
+[OxCGRT-Github](https://github.com/OxCGRT/covid-policy-scratchpad/tree/master/risk_of_openness_index)|
 ```python
 
 ```
