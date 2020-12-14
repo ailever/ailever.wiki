@@ -9,7 +9,7 @@ Fill in the wiki form with an order based on methodologies or topics
 
 ***
 
-## [Society-Culture](https://github.com/ailever/ailever/wiki/Society-Culture)
+## [Society Issue](https://github.com/ailever/ailever/wiki/Society-Issue)
 
 
 
