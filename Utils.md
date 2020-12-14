@@ -244,10 +244,10 @@ CONTENT_STYLE = {
 
 sidebar = html.Div(
     [
-        html.H2("Sidebar", className="display-4"),
+        html.H2("Ailever", className="display-4"),
         html.Hr(),
         html.P(
-            "A simple sidebar layout with navigation links", className="lead"
+            "Promulgate values for a better tomorrow", className="lead"
         ),
         dbc.Nav(
             [
