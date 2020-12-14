@@ -9,6 +9,16 @@
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [health]
 
+<details><summary>COVID-19 : Global Dataset (Korea)</summary>
+
+[URL](https://www.bsg.ox.ac.uk/research/research-projects/coronavirus-government-response-tracker)
+```python
+
+```
+
+</details>
+
+
 <details><summary>COVID-19 : Domestic Dataset (Korea)</summary>
 
 [URL](https://www.data.go.kr/tcs/dss/selectApiDataDetailView.do?publicDataPk=15043376)
