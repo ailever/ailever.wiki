@@ -216,6 +216,7 @@ Fill in the wiki form with an order based on methodologies or topics
 
 ## [Numerical Method](https://github.com/ailever/ailever/wiki/Numerical-Method)
 [FEniCS](https://fenicsproject.org/)|
+[scipy](https://docs.scipy.org/doc/scipy/reference/)|
 - [Optimize] 
 - [linear algebra] [LU Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
 - [linear algebra] [QR Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
