@@ -1,3 +1,6 @@
+[chromedriver](https://sites.google.com/a/chromium.org/chromedriver/downloads)|
+[firefox driver](https://github.com/mozilla/geckodriver/releases)|
+[phantomjs driver](https://phantomjs.org/download.html)|
 [dash-urls](https://dash.plotly.com/urls)|
 
 ```bash
