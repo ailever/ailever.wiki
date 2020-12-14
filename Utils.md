@@ -1,6 +1,7 @@
 [chromedriver](https://sites.google.com/a/chromium.org/chromedriver/downloads)|
 [firefox driver](https://github.com/mozilla/geckodriver/releases)|
 [phantomjs driver](https://phantomjs.org/download.html)|
+[css-selector](https://www.w3schools.com/cssref/css_selectors.asp)|
 [dash-urls](https://dash.plotly.com/urls)|
 
 ```bash
