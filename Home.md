@@ -256,6 +256,7 @@ Fill in the wiki form with an order based on methodologies or topics
 [beautifulsoup4](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)|
 [selenium](https://www.selenium.dev/selenium/docs/api/py/api.html)|
 [scrapy](https://docs.scrapy.org/en/latest/topics/api.html)|
+[pandas](https://pandas.pydata.org/pandas-docs/stable/reference/index.html)|
 [plotly](https://plotly.com/python/)|
 [plotly-figure](https://plotly.com/python/reference/index/)|
 [plotly-api](https://plotly.com/python-api-reference/)|
