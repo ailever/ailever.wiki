@@ -235,6 +235,8 @@ Fill in the wiki form with an order based on methodologies or topics
 
 
 ## [Programming Language](https://github.com/ailever/ailever/wiki/Programming-Language)
+[repl](https://repl.it/languages/)|
+[w3schools](https://www.w3schools.com/)|
 [rosettacode](http://rosettacode.org/wiki/Rosetta_Code)|
 [SQL]()|
 [C++]()|
