@@ -11,7 +11,22 @@
 
 <details><summary>COVID-19</summary>
 
+`Dataset : API`
 ```python
+from urllib.parse import urlencode, quote_plus
+from urllib.request import urlopen, Request
+
+url = 'http://openapi.data.go.kr/openapi/service/rest/Covid19/getCovid19InfStateJson'
+queryParams = '?' + urlencode({quote_plus('ServiceKey'):'[KEY]',
+                               quote_plus('pageNo'):'1',
+                               quote_plus('numOfRows'):'10',
+                               quote_plus('startCreateDt'):'20200310',
+                               quote_plus('endCreateDt'):'20200315'})
+
+request = Request(url + queryParams)
+request.get_method = lambda: 'GET'
+response_body = urlopen(request).read()
+print(response_body)
 ```
 
 </details>
