@@ -9,9 +9,9 @@
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [health]
 
-<details><summary>COVID-19</summary>
+<details><summary>COVID-19 : Domestic Dataset (Korea)</summary>
 
-`Dataset : API`
+[URL](https://www.data.go.kr/tcs/dss/selectApiDataDetailView.do?publicDataPk=15043376)
 ```python
 from urllib.parse import urlencode, quote_plus
 from urllib.request import urlopen, Request
