@@ -9,7 +9,7 @@
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [health]
 
-<details><summary>COVID-19 : Global Dataset (Korea)</summary>
+<details><summary>COVID-19 : Global Dataset</summary>
 
 [URL](https://www.bsg.ox.ac.uk/research/research-projects/coronavirus-government-response-tracker)
 ```python
