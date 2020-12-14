@@ -315,8 +315,16 @@ if __name__ == '__main__':
 
 
 
+<details><summary>Dash Template - structure5(sidebar[1])</summary>
 
-<details><summary>Dash Template - structure4(multiple-url)</summary>
+```python
+```
+
+</details>
+
+
+
+<details><summary>Dash Template - structure5(multiple-url[1])</summary>
 
 ```bash
 $ python index.py
@@ -418,7 +426,7 @@ def display_value(value):
 </details>
 
 
-<details><summary>Dash Template - structure5(multiple-url)</summary>
+<details><summary>Dash Template - structure6(multiple-url[2])</summary>
 
 ```bash
 $ python index.py
