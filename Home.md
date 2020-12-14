@@ -9,6 +9,13 @@ Fill in the wiki form with an order based on methodologies or topics
 
 ***
 
+## [Society-Culture](https://github.com/ailever/ailever/wiki/Society-Culture)
+
+
+
+
+
+
 ## [Finance Engineering](https://github.com/ailever/ailever/wiki/Finance-Engineering)
 [pandas-datareader](https://pydata.github.io/pandas-datareader/index.html)|
 - [preprocessing]
