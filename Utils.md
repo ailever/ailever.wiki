@@ -105,6 +105,12 @@ app = dash.Dash(__name__, suppress_callback_exceptions=True, external_stylesheet
 
 
 app.layout = html.Div(children=[
+    html.Audio(src='assets/audio.mp3', controls=True, loop=True),
+    html.Br(),
+
+    html.Embed(src='assets/paper.pdf'),
+    html.Br(),
+
     html.H1(children='Hello Dash'),
     html.Br(),
 
@@ -171,7 +177,7 @@ app.layout = html.Div(children=[
         value='MTL'
     ), html.Br(),
     
-    html.Button('Submit', id='button'),
+    html.Button('Submit', id='button', n_clicks=0),
     html.Br(),
     
     dcc.DatePickerSingle(
