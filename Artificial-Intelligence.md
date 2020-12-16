@@ -1,4 +1,4 @@
-<details><summary>Finance Engineering</summary>
+<details><summary>Artificial Intelligence</summary>
 
 ```python
 ```
