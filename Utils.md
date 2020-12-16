@@ -105,13 +105,24 @@ app = dash.Dash(__name__, suppress_callback_exceptions=True, external_stylesheet
 
 
 app.layout = html.Div(children=[
+    dbc.Row([dbc.Col('1', md=4),
+             dbc.Col('2', md=4),
+             dbc.Col('3', md=4)]),
+    dbc.Row([dbc.Col('4', md=4),
+             dbc.Col('5', md=4),
+             dbc.Col('6', md=4)]),
+    dbc.Row([dbc.Col('7', md=4),
+             dbc.Col('8', md=4),
+             dbc.Col('9', md=4)]),
+    html.Br(),
+
     html.Video(src='assets/video.mp4', controls=True, loop=True),
     html.Br(),
 
     html.Audio(src='assets/audio.mp3', controls=True, loop=True),
     html.Br(),
 
-    html.Embed(src='assets/paper.pdf', , style={'width': '100%', 'height': '100%'}),
+    html.Embed(src='assets/paper.pdf', style={'width': '100%', 'height': '100%'}),
     html.Br(),
 
     html.H1(children='Hello Dash'),
