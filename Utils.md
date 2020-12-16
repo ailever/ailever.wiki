@@ -534,7 +534,7 @@ CONTENT_STYLE = {
 
 sidebar = html.Div(
     [
-        html.H2("Ailever", className="display-4"),
+        html.H2(html.A("Ailever", href="/"), className="display-4"),
         html.Hr(),
         html.P(
             "Promulgate values for a better tomorrow", className="lead"
