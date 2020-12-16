@@ -96,6 +96,12 @@ optimizer.load_state_dict(checkpoint['optimizer_state_dict'])
 </details>
 
 
+<details><summary>Training Template</summary>
+
+```python
+```
+
+</details>
 
 
 
