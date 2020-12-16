@@ -105,6 +105,9 @@ app = dash.Dash(__name__, suppress_callback_exceptions=True, external_stylesheet
 
 
 app.layout = html.Div(children=[
+    html.Video(src='assets/video.mp4', controls=True, loop=True),
+    html.Br(),
+
     html.Audio(src='assets/audio.mp3', controls=True, loop=True),
     html.Br(),
 
