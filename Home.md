@@ -13,6 +13,8 @@ Fill in the wiki form with an order based on methodologies or topics
 - [health] [COVID-19](https://github.com/ailever/ailever/wiki/Society-Issue#COVID-19)
 
 
+## [Artificial Intelligence](https://github.com/ailever/ailever/wiki/Artificial-Intelligence)
+
 
 
 
