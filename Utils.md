@@ -111,7 +111,7 @@ app.layout = html.Div(children=[
     html.Audio(src='assets/audio.mp3', controls=True, loop=True),
     html.Br(),
 
-    html.Embed(src='assets/paper.pdf'),
+    html.Embed(src='assets/paper.pdf', , style={'width': '100%', 'height': '100%'}),
     html.Br(),
 
     html.H1(children='Hello Dash'),
