@@ -40,6 +40,7 @@ $ python app.py
 ```
 ```
 - app.py
+- assets
 ```
 <br><br><br>
 `app.py`
@@ -83,6 +84,7 @@ $ python app.py
 ```
 ```
 - app.py
+- assets
 ```
 <br><br><br>
 `app.py`
@@ -229,6 +231,7 @@ $ python app.py
 ```
 ```
 - app.py
+- assets
 ```
 <br><br><br>
 ```python
@@ -341,6 +344,7 @@ $ python index.py
 - index.py
 - app.py
 - layouts.py
+- assets
 ```
 <br><br><br>
 `index.py`
@@ -479,6 +483,7 @@ $ python index.py
 - app.py
 - layouts.py
 - callbacks.py
+- assets
 ```
 <br><br><br>
 `index.py`
@@ -583,6 +588,7 @@ $ python index.py
    |-- __init__.py
    |-- app1.py
    |-- app2.py
+- assets
 ```
 <br><br><br>
 `index.py`
