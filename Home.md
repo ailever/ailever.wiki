@@ -15,6 +15,7 @@ Fill in the wiki form with an order based on methodologies or topics
 
 ## [Artificial Intelligence](https://github.com/ailever/ailever/wiki/Artificial-Intelligence)
 [pandas-datareader](https://pydata.github.io/pandas-datareader/index.html)|
+[librosa](https://librosa.org/doc/latest/index.html)|
 - [Sound]
 - [Vision]
 - [Language]
