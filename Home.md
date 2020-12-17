@@ -63,8 +63,8 @@ source('RL-0000')
 from ailever.utils import source
 source('DL-0000')
 ```
-- [DL-0000■computational resource] [Directed Acyclic Graph](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
-- [computational resource] [Information for Network Structure](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
+- [DL-0000□computational resource] [Directed Acyclic Graph](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
+- [DL-0001■computational resource] [Information for Network Structure](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [computational resource] [Checkpoints](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [methodology] Normalization
   - [Batch Normalization](https://github.com/ailever/ailever/wiki/Deep-Learning#methodology)
