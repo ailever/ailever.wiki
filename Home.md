@@ -1,5 +1,5 @@
 Welcome to the ailever wiki!  
-Fill in the wiki form with an order based on methodologies or topics
+Fill in the wiki form with an order based on methodologies or topics  
 [ailever-openapi](https://github.com/ailever/openapi/tree/master/source)|
 [datascienceschool](https://datascienceschool.net/intro.html)|
 [paperswithcode](https://paperswithcode.com/sota)|
