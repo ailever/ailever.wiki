@@ -28,9 +28,9 @@ source('AI-0000')
 - [Sound]
 - [Vision]
 - [Language]
-- [Finance] [Time Series Analysis For Stock Price](https://github.com/ailever/ailever/wiki/Aritificial-Intelligence#Finance-Engineering)
-- [Finance] [Momentum investing](https://github.com/ailever/ailever/wiki/Aritificial-Intelligence#Finance-Engineering)
-- [Finance] [Bollinger Bands](https://github.com/ailever/ailever/wiki/Aritificial-Intelligence#Finance-Engineering)
+- [Finance] [Time Series Analysis For Stock Price](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
+- [Finance] [Momentum investing](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
+- [Finance] [Bollinger Bands](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
 
 
 
