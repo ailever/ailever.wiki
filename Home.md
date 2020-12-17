@@ -15,7 +15,7 @@ Fill in the wiki form with an order based on methodologies or topics
 from ailever.utils import source
 source('SI-0000')
 ```
-- [■ health] [COVID-19](https://github.com/ailever/ailever/wiki/Society-Issue#COVID-19)
+- [health] [COVID-19](https://github.com/ailever/ailever/wiki/Society-Issue#COVID-19)
 
 
 ## [Artificial Intelligence](https://github.com/ailever/ailever/wiki/Artificial-Intelligence)
@@ -63,7 +63,7 @@ source('RL-0000')
 from ailever.utils import source
 source('DL-0000')
 ```
-- [computational resource] [Directed Acyclic Graph](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
+- [DL-0000■computational resource] [Directed Acyclic Graph](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [computational resource] [Information for Network Structure](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [computational resource] [Checkpoints](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [methodology] Normalization
