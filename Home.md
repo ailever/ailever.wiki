@@ -25,12 +25,13 @@ source('SI-0000')
 from ailever.utils import source
 source('AI-0000')
 ```
-- [Sound]
-- [Vision]
-- [Language]
-- [Finance] [Time Series Analysis For Stock Price](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
-- [Finance] [Momentum investing](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
-- [Finance] [Bollinger Bands](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
+- [sound]
+- [vision]
+- [language]
+- [finance] [Korean Stock Dataset](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
+- [finance] [Time Series Analysis For Stock Price](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
+- [finance] Momentum investing
+- [finance] Bollinger Bands
 
 
 
