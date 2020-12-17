@@ -28,7 +28,7 @@ source('AI-0000')
 - [sound]
 - [vision]
 - [language]
-- [finance] [Korean Stock Dataset](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
+- [AI-0000◆finance] [Korean Stock Dataset](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
 - [finance] [Time Series Analysis For Stock Price](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
 - [finance] Momentum investing
 - [finance] Bollinger Bands
