@@ -10,6 +10,8 @@ Fill in the wiki form with an order based on methodologies or topics
 ***
 
 ## [Society Issue](https://github.com/ailever/ailever/wiki/Society-Issue)
+```python
+```
 - [health] [COVID-19](https://github.com/ailever/ailever/wiki/Society-Issue#COVID-19)
 
 
