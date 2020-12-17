@@ -164,7 +164,7 @@ source('ML-0000')
 [hmmlearn](https://hmmlearn.readthedocs.io/en/latest/tutorial.html)|
 ```python
 from ailever.utils import source
-source('STAT-0000')
+source('ST-0000')
 ```
 - [correlation] [Pearson’s Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Spearman’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
@@ -298,7 +298,7 @@ source('PL-0000')
 [dash-bootstrap](https://dash-bootstrap-components.opensource.faculty.ai/docs/components/layout/)|
 ```python
 from ailever.utils import source
-source('UTIL-0000')
+source('UT-0000')
 ```
 - [crawling] [Dataset Links](https://github.com/ailever/ailever/wiki/Utils#crawling)
 - [documentation] [Dash Templates](https://github.com/ailever/ailever/wiki/Utils#documentation)
