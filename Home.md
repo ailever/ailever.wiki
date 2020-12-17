@@ -11,6 +11,8 @@ Fill in the wiki form with an order based on methodologies or topics
 
 ## [Society Issue](https://github.com/ailever/ailever/wiki/Society-Issue)
 ```python
+from ailever.utils import source
+source('SI-0000')
 ```
 - [health] [COVID-19](https://github.com/ailever/ailever/wiki/Society-Issue#COVID-19)
 
@@ -18,6 +20,10 @@ Fill in the wiki form with an order based on methodologies or topics
 ## [Artificial Intelligence](https://github.com/ailever/ailever/wiki/Artificial-Intelligence)
 [pandas-datareader](https://pydata.github.io/pandas-datareader/index.html)|
 [librosa](https://librosa.org/doc/latest/index.html)|
+```python
+from ailever.utils import source
+source('AI-0000')
+```
 - [Sound]
 - [Vision]
 - [Language]
@@ -37,6 +43,10 @@ Fill in the wiki form with an order based on methodologies or topics
 [rl-baselines-zoo](https://github.com/araffin/rl-baselines-zoo)|
 [policy gradient](https://lilianweng.github.io/lil-log/2018/04/08/policy-gradient-algorithms.html)|
 [openai spinningup](https://spinningup.openai.com/en/latest/index.html)|
+```python
+from ailever.utils import source
+source('RL-0000')
+```
 - [Markov Decision Process](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
 
 
@@ -48,6 +58,10 @@ Fill in the wiki form with an order based on methodologies or topics
 [transformers](https://huggingface.co/transformers/index.html)|
 [open-mmlab](https://github.com/open-mmlab)|
 [gan](https://github.com/eriklindernoren/PyTorch-GAN/tree/master/implementations)|
+```python
+from ailever.utils import source
+source('DL-0000')
+```
 - [computational resource] [Directed Acyclic Graph](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [computational resource] [Information for Network Structure](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [computational resource] [Checkpoints](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
@@ -101,6 +115,10 @@ Fill in the wiki form with an order based on methodologies or topics
 
 ## [Machine Learning](https://github.com/ailever/ailever/wiki/Machine-Learning)
 [scikit-learn](https://scikit-learn.org/stable/modules/classes.html)|
+```python
+from ailever.utils import source
+source('ML-0000')
+```
 - [preprocessing] Scaling
 - [classifier] [Decision Tree](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier)
 - [classifier] Naive Bayes
@@ -144,6 +162,10 @@ Fill in the wiki form with an order based on methodologies or topics
 [arch](https://arch.readthedocs.io/en/latest/api.html)|
 [quantecon](https://quantecon.org/)|
 [hmmlearn](https://hmmlearn.readthedocs.io/en/latest/tutorial.html)|
+```python
+from ailever.utils import source
+source('STAT-0000')
+```
 - [correlation] [Pearson’s Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Spearman’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Kendall’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
@@ -219,6 +241,10 @@ Fill in the wiki form with an order based on methodologies or topics
 ## [Numerical Method](https://github.com/ailever/ailever/wiki/Numerical-Method)
 [FEniCS](https://fenicsproject.org/)|
 [scipy](https://docs.scipy.org/doc/scipy/reference/)|
+```python
+from ailever.utils import source
+source('NM-0000')
+```
 - [Optimize] 
 - [linear algebra] [LU Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
 - [linear algebra] [QR Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
@@ -246,6 +272,10 @@ Fill in the wiki form with an order based on methodologies or topics
 [C++]()|
 [Java]()|
 [JavaScript]()
+```python
+from ailever.utils import source
+source('PL-0000')
+```
 
 
 
@@ -266,6 +296,10 @@ Fill in the wiki form with an order based on methodologies or topics
 [dash-core](https://dash.plotly.com/dash-core-components)|
 [dash-html](https://dash.plotly.com/dash-html-components)|
 [dash-bootstrap](https://dash-bootstrap-components.opensource.faculty.ai/docs/components/layout/)|
+```python
+from ailever.utils import source
+source('UTIL-0000')
+```
 - [crawling] [Dataset Links](https://github.com/ailever/ailever/wiki/Utils#crawling)
 - [documentation] [Dash Templates](https://github.com/ailever/ailever/wiki/Utils#documentation)
 
