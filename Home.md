@@ -190,10 +190,10 @@ source('ST-0000')
   - TS( A,A) : Additive Holt-Winters' Method(Additive trend, Additive seasonal)
   - TS( A,M) : Multiplicative Holt-Winters' Method(Additive trend, Multiplicative seasonal)
   - TS(Ad,M) : Holt-Winters Damped Method(Additive damped trend, Multiplicative seasonal)
-  - ETS(A,N,N) : 
-  - ETS(M,N,N) : 
-  - ETS(A,A,N) : 
-  - ETS(M,A,N) :  
+  - ETS(A,N,N) : Simple Exponential Smoothing with Additive Errors
+  - ETS(M,N,N) : Simple Exponential Smoothing with Multiplicative Errors
+  - ETS(A,A,N) : Holt’s Linear Method with Additive Errors
+  - ETS(M,A,N) : Holt’s Linear Method with Multiplicative Errors
 - [time series] Autocorrelation
   - Ljung–Box test
   - Portmanteau test
