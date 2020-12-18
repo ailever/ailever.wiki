@@ -194,12 +194,12 @@ source('ST-0000')
   - Independent Mixture Model
   - Kalman Filter
 - [time series] Exponential Smoothing
-  - TS( N,N) : Simple Exponential Smoothing(No trend, No seasonal)
-  - TS( A,N) : Holt Linear Method(Additive trend, No seasonal)
-  - TS(Ad,N) : Additive Damped Trend Method(Additive damped trend, No seasonal)
-  - TS( A,A) : Additive Holt-Winters' Method(Additive trend, Additive seasonal)
-  - TS( A,M) : Multiplicative Holt-Winters' Method(Additive trend, Multiplicative seasonal)
-  - TS(Ad,M) : Holt-Winters Damped Method(Additive damped trend, Multiplicative seasonal)
+  - TS( N,N) : Simple Exponential Smoothing
+  - TS( A,N) : Holt Linear Method
+  - TS(Ad,N) : Additive Damped Trend Method
+  - TS( A,A) : Additive Holt-Winters' Method
+  - TS( A,M) : Multiplicative Holt-Winters' Method
+  - TS(Ad,M) : Holt-Winters Damped Method
   - ETS(A,N,N) : Simple Exponential Smoothing with Additive Errors
   - ETS(M,N,N) : Simple Exponential Smoothing with Multiplicative Errors
   - ETS(A,A,N) : Holt’s Linear Method with Additive Errors
