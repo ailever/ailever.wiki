@@ -148,8 +148,9 @@ source('ML-0000')
   - Extra Trees
 - [ensemble] Boosting
   - Adaptive Boosting(AdaBoost)
-  - Stochastic Gradient Boosting
+  - Gradient Boosting Machine(GBM)
   - eXtreme Gradient Boosting(XGBoost)
+  - LightGBM
 - [ensemble] Voting
 - [ensemble] Stacking
 
