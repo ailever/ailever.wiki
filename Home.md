@@ -180,7 +180,17 @@ source('ST-0000')
   - ARIMA(AutoRegressive Integrated Moving Average)
   - SARIMA(Seasonal ARIMA)
   - SARIMAX(SARIMA with exogenous variables)
-- [time series] Decompose
+- [time series] VAR/IRP
+- [time series] Granger Causality
+- [time series] Cointegration
+- [time series] Exponential Smoothing
+  - Simple Exponential Smoothing(No trend, No seasonal)
+  - Holt Linear Method(Additive trend, No seasonal)
+  - Additive Damped Trend Method(Additive damped trend, No seasonal)
+  - Additive Holt-Winters' Method(Additive trend, Additive seasonal)
+  - Multiplicative Holt-Winters' Method(Additive trend, Multiplicative seasonal)
+  - Holt-Winters Damped Method(Additive damped trend, Multiplicative seasonal)
+  - ETS Algorithm
 - [time series] Autocorrelation
   - Ljung–Box test
   - Portmanteau test
