@@ -184,13 +184,16 @@ source('ST-0000')
 - [time series] Granger Causality
 - [time series] Cointegration
 - [time series] Exponential Smoothing
-  - Simple Exponential Smoothing(No trend, No seasonal)
-  - Holt Linear Method(Additive trend, No seasonal)
-  - Additive Damped Trend Method(Additive damped trend, No seasonal)
-  - Additive Holt-Winters' Method(Additive trend, Additive seasonal)
-  - Multiplicative Holt-Winters' Method(Additive trend, Multiplicative seasonal)
-  - Holt-Winters Damped Method(Additive damped trend, Multiplicative seasonal)
-  - ETS Algorithm
+  - TS( N,N) : Simple Exponential Smoothing(No trend, No seasonal)
+  - TS( A,N) : Holt Linear Method(Additive trend, No seasonal)
+  - TS(Ad,N) : Additive Damped Trend Method(Additive damped trend, No seasonal)
+  - TS( A,A) : Additive Holt-Winters' Method(Additive trend, Additive seasonal)
+  - TS( A,M) : Multiplicative Holt-Winters' Method(Additive trend, Multiplicative seasonal)
+  - TS(Ad,M) : Holt-Winters Damped Method(Additive damped trend, Multiplicative seasonal)
+  - ETS(A,N,N) : 
+  - ETS(M,N,N) : 
+  - ETS(A,A,N) : 
+  - ETS(M,A,N) :  
 - [time series] Autocorrelation
   - Ljung–Box test
   - Portmanteau test
