@@ -172,7 +172,6 @@ source('ST-0000')
 - [correlation] [Spearman’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Kendall’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] Auto-Correlation
-- [time series] GARCH
 - [time series] SARIMAX
   - MA(Moving Average)
   - AR(AutoRegressive)
@@ -180,9 +179,20 @@ source('ST-0000')
   - ARIMA(AutoRegressive Integrated Moving Average)
   - SARIMA(Seasonal ARIMA)
   - SARIMAX(SARIMA with exogenous variables)
-- [time series] VAR/IRP
-- [time series] Granger Causality
-- [time series] Cointegration
+- [time series] Multi-variate Random Process
+  - VAR/IRP
+  - Granger Causality
+  - Cointegration
+- [time series] Non-Linear Random Process
+  - Dynamics Linear Model
+  - Local Level Model
+  - Structural Model
+  - Stochastic Volatility Model
+    - ARCH(Autoregressive conditional heteroskedasticity)
+    - GARCH(Generalized Autoregressive conditional heteroskedasticity)
+  - HMM: Hidden Markov Model
+  - Independent Mixture Model
+  - Kalman Filter
 - [time series] Exponential Smoothing
   - TS( N,N) : Simple Exponential Smoothing(No trend, No seasonal)
   - TS( A,N) : Holt Linear Method(Additive trend, No seasonal)
