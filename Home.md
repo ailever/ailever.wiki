@@ -171,6 +171,7 @@ source('ST-0000')
 - [correlation] [Pearson’s Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Spearman’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Kendall’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
+- [correlation] Auto-Correlation
 - [time series] GARCH
 - [time series] SARIMAX
   - MA(Moving Average)
