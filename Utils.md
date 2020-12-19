@@ -20,6 +20,70 @@ $ pip install dash-bootstrap-components
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [automation]
 
+<details><summary>Mouse & Keyboard & Messagebox</summary>
+
+```python
+import pyautogui
+import pyperclip
+
+#%%
+# MOUSE
+if False:
+    pyautogui.position()
+    pyautogui.moveTo(100, 200, duration=2)
+    pyautogui.moveRel(100, 200, duration=3)
+    pyautogui.size()
+    pyautogui.click(clicks= 2, interval=2, button='left')
+    pyautogui.doubleClick()
+    pyautogui.scroll(10)
+    pyautogui.drag(0, 300, 1, button='left')
+
+# KEYBORAD
+if False:
+    pyautogui.write('hello world!', interval=0.25)
+    pyautogui.press('enter', presses=3, interval=3)
+    pyautogui.keyDown('ctrl')
+    pyautogui.keyUp('ctrl') 
+    pyautogui.hotkey('ctrl', 'v')
+    pyperclip.copy("안녕하세요") 
+
+# MESSAGE BOX
+if False:
+    pyautogui.alert(text='contents', title='title', button='OK')
+    pyautogui.confirm(text='contents', title='title', buttons=['OK', 'Cancel'])
+    pyautogui.prompt(text='contents', title='title', default='Input your command')
+    pyautogui.password(text='contents', title='title', default='Input your password', mask='*')
+
+
+""" auto-hotkey
+['\t', '\n', '\r', ' ', '!', '"', '#', '$', '%', '&', "'", '(',
+')', '*', '+', ',', '-', '.', '/', '0', '1', '2', '3', '4', '5', '6', '7',
+'8', '9', ':', ';', '<', '=', '>', '?', '@', '[', '\\', ']', '^', '_', '`',
+'a', 'b', 'c', 'd', 'e','f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o',
+'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z', '{', '|', '}', '~',
+'accept', 'add', 'alt', 'altleft', 'altright', 'apps', 'backspace',
+'browserback', 'browserfavorites', 'browserforward', 'browserhome',
+'browserrefresh', 'browsersearch', 'browserstop', 'capslock', 'clear',
+'convert', 'ctrl', 'ctrlleft', 'ctrlright', 'decimal', 'del', 'delete',
+'divide', 'down', 'end', 'enter', 'esc', 'escape', 'execute', 'f1', 'f10',
+'f11', 'f12', 'f13', 'f14', 'f15', 'f16', 'f17', 'f18', 'f19', 'f2', 'f20',
+'f21', 'f22', 'f23', 'f24', 'f3', 'f4', 'f5', 'f6', 'f7', 'f8', 'f9',
+'final', 'fn', 'hanguel', 'hangul', 'hanja', 'help', 'home', 'insert', 'junja',
+'kana', 'kanji', 'launchapp1', 'launchapp2', 'launchmail',
+'launchmediaselect', 'left', 'modechange', 'multiply', 'nexttrack',
+'nonconvert', 'num0', 'num1', 'num2', 'num3', 'num4', 'num5', 'num6',
+'num7', 'num8', 'num9', 'numlock', 'pagedown', 'pageup', 'pause', 'pgdn',
+'pgup', 'playpause', 'prevtrack', 'print', 'printscreen', 'prntscrn',
+'prtsc', 'prtscr', 'return', 'right', 'scrolllock', 'select', 'separator',
+'shift', 'shiftleft', 'shiftright', 'sleep', 'space', 'stop', 'subtract', 'tab',
+'up', 'volumedown', 'volumemute', 'volumeup', 'win', 'winleft', 'winright', 'yen',
+'command', 'option', 'optionleft', 'optionright']
+"""
+```
+
+</details>
+
+
 <details><summary>Email</summary>
 
 ```python
