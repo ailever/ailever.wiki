@@ -169,6 +169,15 @@ ma_params = np.array([-1, 1.6, 0.9, -1.5, 0.7])
 ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
 y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50)
 
+"""
+white_noise = np.random.normal(size=500)
+time_series = np.zeros_like(white_noise)
+for t, noise in enumerate(white_noise):
+    time_series[t] = noise - 1*white_noise[t-1] + 1.6*white_noise[t-2] + 0.9*white_noise[t-3] - 1.5*white_noise[t-4] + 0.7*white_noise[t-5]
+
+y = time_series
+"""
+
 axes[0].plot(y, 'o-')
 axes[0].grid(True)
 
@@ -214,6 +223,15 @@ ar_params = np.array([0.5, 0.25, -0.3, 0.1, -0.1])
 ma_params = np.array([])
 ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
 y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50)
+
+"""
+white_noise = np.random.normal(size=500)
+time_series = np.zeros_like(white_noise)
+for t, noise in enumerate(white_noise):
+    time_series[t] = 0.5*time_series[t-1] + 0.25*time_series[t-2] - 0.3*time_series[t-3] + 0.1*time_series[t-4] - 0.1*time_series[t-5] + noise
+
+y = time_series
+"""
 
 axes[0].plot(y, 'o-')
 axes[0].grid(True)
@@ -262,6 +280,15 @@ ma_params = np.array([-1, 0.6])
 ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
 y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50)
 
+"""
+white_noise = np.random.normal(size=500)
+time_series = np.zeros_like(white_noise)
+for t, noise in enumerate(white_noise):
+    time_series[t] = 0.5*time_series[t-1] + 0.25*time_series[t-2] + noise - 1*white_noise[t-1] + 0.6*white_noise[t-2]
+
+y = time_series
+"""
+
 axes[0].plot(y, 'o-')
 axes[0].grid(True)
 
@@ -307,6 +334,15 @@ ar_params = np.array([0.5, 0.25])
 ma_params = np.array([-1, 0.6])
 ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
 y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50).cumsum()
+
+"""
+white_noise = np.random.normal(size=500)
+time_series = np.zeros_like(white_noise)
+for t, noise in enumerate(white_noise):
+    time_series[t] = 0.5*time_series[t-1] + 0.25*time_series[t-2] + noise - 1*white_noise[t-1] + 0.6*white_noise[t-2]
+
+y = np.cumsum(time_series)
+"""
 
 axes[0].plot(y, 'o-')
 axes[0].grid(True)
