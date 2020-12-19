@@ -173,6 +173,9 @@ source('ST-0000')
 - [correlation] [Spearman’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Kendall’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] Auto-Correlation
+- [time series] White Noise
+  - Gaussian White Noise
+  - Bernoulli White Noise
 - [time series] SARIMAX
   - MA(Moving Average)
   - AR(AutoRegressive)
