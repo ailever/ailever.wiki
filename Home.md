@@ -177,12 +177,19 @@ source('ST-0000')
   - [Gaussian White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [Bernoulli White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
 - [time series] SARIMAX
-  - [MA(Moving Average)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [AR(AutoRegressive)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [ARMA(AutoRegressive Moving Average)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [ARIMA(AutoRegressive Integrated Moving Average)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [SARIMA(Seasonal ARIMA)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [SARIMAX(SARIMA with exogenous variables)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Random Process : MA(Moving Average)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Random Process : AR(AutoRegressive)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Random Process : ARMA(AutoRegressive Moving Average)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Random Process : ARIMA(AutoRegressive Integrated Moving Average)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Random Process : SARIMA(Seasonal ARIMA)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Random Process : SARIMAX(SARIMA with exogenous variables)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting : MA(Moving Average)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting : AR(AutoRegressive)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting : ARMA(AutoRegressive Moving Average)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting : ARIMA(AutoRegressive Integrated Moving Average)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting : SARIMA(Seasonal ARIMA)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting : SARIMAX(SARIMA with exogenous variables)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+
 - [time series] Multi-variate Random Process
   - VAR/IRP
   - Granger Causality
