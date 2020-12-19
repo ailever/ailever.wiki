@@ -621,47 +621,6 @@ plt.show()
 
 </details>
 
-<details><summary>Random Process : SARIMA(Seasonal ARIMA) - (1,0,0)(0,0,1,12)</summary>
-
-```python
-
-```
-
-</details>
-
-<details><summary>Random Process : SARIMA(Seasonal ARIMA) - (1,0,0)(1,0,0,12)</summary>
-
-```python
-
-```
-
-</details>
-
-<details><summary>Random Process : SARIMA(Seasonal ARIMA) - (0,1,0)(0,0,1,12)</summary>
-
-```python
-
-```
-
-</details>
-
-<details><summary>Random Process : SARIMA(Seasonal ARIMA) - (0,1,0)(1,0,0,12)</summary>
-
-```python
-
-```
-
-</details>
-
-<details><summary>Random Process : SARIMAX(SARIMA with exogenous variables)</summary>
-
-```python
-
-```
-
-</details>
-
-
 
 
 
