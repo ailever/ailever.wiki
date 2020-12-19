@@ -20,7 +20,7 @@ $ pip install dash-bootstrap-components
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [automation]
 
-<details><summary>Mouse & Keyboard & Messagebox</summary>
+<details><summary>Control : Mouse & Keyboard & Messagebox</summary>
 
 ```python
 import pyautogui
