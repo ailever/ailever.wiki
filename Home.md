@@ -198,7 +198,6 @@ source('ST-0000')
   - [ST-0000◇Forecasting : ARIMA(AutoRegressive Integrated Moving Average)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [ST-0001◆Forecasting : SARIMA(Seasonal ARIMA)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - Forecasting : SARIMAX(SARIMA with exogenous variables)
-
 - [time series] Multi-variate Random Process
   - Random Process : VAR
   - Forecasting : VAR/IRP
