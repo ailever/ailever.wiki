@@ -42,7 +42,7 @@ msg = MIMEMultipart('alternative')
 msg['From'] = id
 msg['To'] = to
 msg['Date'] = formatdate(localtime=True)
-msg['Subject'] = "영화 달콤한 인생 - 명대사"
+msg['Subject'] = "[Emergency] This is urgent."
 
 # Contents : Message
 msg.attach(MIMEText("""Hello, I am Ailever!"""))    #msg.attach(MIMEText("""<p>Hello, I am Ailever!</p>""", "html", _charset="utf-8"))
