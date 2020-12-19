@@ -1,3 +1,5 @@
+[arima](https://people.duke.edu/~rnau/411arim.htm)|
+
 <details><summary>Statistics</summary>
 
 ```python
