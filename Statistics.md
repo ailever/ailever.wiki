@@ -341,7 +341,79 @@ plt.show()
 
 </details>
 
-<details><summary>Random Process : SARIMA(Seasonal ARIMA)</summary>
+<details><summary>Random Process : SARIMA(Seasonal ARIMA) - (0,0,0)(0,0,1,6)</summary>
+
+```python
+
+```
+
+</details>
+
+<details><summary>Random Process : SARIMA(Seasonal ARIMA) - (0,0,0)(1,0,0,6)</summary>
+
+```python
+
+```
+
+</details>
+
+<details><summary>Random Process : SARIMA(Seasonal ARIMA) - (0,0,0)(0,1,1,6)</summary>
+
+```python
+
+```
+
+</details>
+
+<details><summary>Random Process : SARIMA(Seasonal ARIMA) - (0,0,0)(1,1,0,6)</summary>
+
+```python
+
+```
+
+</details>
+
+<details><summary>Random Process : SARIMA(Seasonal ARIMA) - (0,0,1)(0,0,1,6)</summary>
+
+```python
+
+```
+
+</details>
+
+<details><summary>Random Process : SARIMA(Seasonal ARIMA) - (0,0,1)(1,0,0,6)</summary>
+
+```python
+
+```
+
+</details>
+
+<details><summary>Random Process : SARIMA(Seasonal ARIMA) - (1,0,0)(0,0,1,6)</summary>
+
+```python
+
+```
+
+</details>
+
+<details><summary>Random Process : SARIMA(Seasonal ARIMA) - (1,0,0)(1,0,0,6)</summary>
+
+```python
+
+```
+
+</details>
+
+<details><summary>Random Process : SARIMA(Seasonal ARIMA) - (0,1,0)(0,0,1,6)</summary>
+
+```python
+
+```
+
+</details>
+
+<details><summary>Random Process : SARIMA(Seasonal ARIMA) - (0,1,0)(1,0,0,6)</summary>
 
 ```python
 
