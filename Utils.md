@@ -19,6 +19,50 @@ $ pip install dash-bootstrap-components
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [automation]
 
+<details><summary>Email</summary>
+
+```python
+import smtplib
+from email.mime.multipart import MIMEMultipart
+from email.mime.text import MIMEText
+from email.utils import formatdate
+from email.mime.application import MIMEApplication
+from email.mime.base import MIMEBase
+from email.encoders import encode_base64
+from email.header import Header
+
+# Account
+id = 'username@gmail.com'
+to = 'username@naver.com'
+pw = 'password'
+
+smtp = smtplib.SMTP_SSL("smtp.gmail.com", 465) 
+smtp.login(id, pw)
+
+msg = MIMEMultipart('alternative')
+msg['From'] = id
+msg['To'] = to
+msg['Date'] = formatdate(localtime=True)
+msg['Subject'] = "영화 달콤한 인생 - 명대사"
+
+# Contents : Message
+msg.attach(MIMEText("""Hello, I am Ailever!"""))    #msg.attach(MIMEText("""<p>Hello, I am Ailever!</p>""", "html", _charset="utf-8"))
+
+# Contents : File
+my_file = "text.txt"
+with open(my_file, "rb") as attach_file:
+    file_data = MIMEBase("application", "octet-stream")
+    file_data.set_payload(attach_file.read())
+
+    encode_base64(file_data)
+    file_data.add_header('Content-Disposition', 'attachment', filename=my_file)
+    msg.attach(file_data)
+
+# Send
+smtp.sendmail(id, to, msg.as_string())
+```
+
+</details>
 
 
 
