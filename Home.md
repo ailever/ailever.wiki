@@ -329,6 +329,7 @@ source('PL-0000')
 
 
 ## [Utils](https://github.com/ailever/ailever/wiki/Utils)
+[pyautogui](https://pyautogui.readthedocs.io/en/latest/keyboard.html)|
 [urllib](https://docs.python.org/3/library/urllib.html)|
 [requests](https://requests.readthedocs.io/en/latest/api/)|
 [beautifulsoup4](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)|
