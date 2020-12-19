@@ -130,6 +130,35 @@ plt.show()
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [time series]
 
+<details><summary>Gaussian White Noise</summary>
+
+```python
+from scipy import stats
+import matplotlib.pyplot as plt
+
+sample = stats.norm.rvs(size=300)
+plt.plot(sample)
+plt.grid(True)
+```
+
+</details>
+
+<details><summary>Bernoulli White Noise</summary>
+
+```python
+from scipy import stats
+import matplotlib.pyplot as plt
+
+sample = stats.bernoulli.rvs(0.5, size=300)*2 -1
+plt.plot(sample)
+plt.grid(True)
+```
+
+</details>
+
+
+
+
 <br><br><br>
 
 ***
