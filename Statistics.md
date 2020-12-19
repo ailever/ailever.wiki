@@ -498,6 +498,14 @@ ma_params = np.array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.95])
 ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
 y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50)
 
+"""
+white_noise = np.random.normal(size=500)
+time_series = np.zeros_like(white_noise)
+for t, noise in enumerate(white_noise):
+    time_series[t] = time_series[t-12] + noise + 0.95*white_noise[t-12]
+
+y = time_series
+"""
 
 axes[0].plot(y, 'o-')
 axes[0].grid(True)
@@ -539,11 +547,19 @@ import matplotlib.pyplot as plt
 import statsmodels.api as sm
 
 _, axes = plt.subplots(5,1, figsize=(12, 15))
-ar_params = np.array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.99, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -0.95])
+ar_params = np.array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -0.1])
 ma_params = np.array([])
 ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
 y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50)
 
+"""
+white_noise = np.random.normal(size=500)
+time_series = np.zeros_like(white_noise)
+for t, noise in enumerate(white_noise):
+    time_series[t] = (1+0.1)*time_series[t-12] - 0.1*time_series[t-24] + noise
+
+y = time_series
+"""
 
 axes[0].plot(y, 'o-')
 axes[0].grid(True)
