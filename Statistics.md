@@ -444,6 +444,14 @@ ma_params = np.array([])
 ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
 y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50)
 
+"""
+white_noise = np.random.normal(size=500)
+time_series = np.zeros_like(white_noise)
+for t, noise in enumerate(white_noise):
+    time_series[t] = 0.95*time_series[t-12] + noise
+
+y = time_series
+"""
 
 axes[0].plot(y, 'o-')
 axes[0].grid(True)
