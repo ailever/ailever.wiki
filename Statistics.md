@@ -156,7 +156,7 @@ plt.grid(True)
 
 </details>
 
-<details><summary>Random Process : MA(Moving Average)</summary>
+<details><summary>Random Process : MA(Moving Average) - (5)</summary>
 
 ```python
 import numpy as np
@@ -202,7 +202,7 @@ plt.show()
 
 </details>
 
-<details><summary>Random Process : AR(AutoRegressive)</summary>
+<details><summary>Random Process : AR(AutoRegressive) - (5)</summary>
 
 ```python
 import numpy as np
@@ -249,7 +249,7 @@ plt.show()
 </details>
 
 
-<details><summary>Random Process : ARMA(AutoRegressive Moving Average)</summary>
+<details><summary>Random Process : ARMA(AutoRegressive Moving Average) - (2,2)</summary>
 
 ```python
 import numpy as np
@@ -295,7 +295,7 @@ plt.show()
 
 </details>
 
-<details><summary>Random Process : ARIMA(AutoRegressive Integrated Moving Average)</summary>
+<details><summary>Random Process : ARIMA(AutoRegressive Integrated Moving Average) - (2,1,2)</summary>
 
 ```python
 import numpy as np
