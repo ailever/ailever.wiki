@@ -38,7 +38,6 @@ pw = 'password'
 
 smtp = smtplib.SMTP_SSL("smtp.gmail.com", 465) 
 smtp.login(id, pw)
-
 msg = MIMEMultipart('alternative')
 msg['From'] = id
 msg['To'] = to
