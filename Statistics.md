@@ -205,7 +205,45 @@ plt.show()
 <details><summary>Random Process : AR(AutoRegressive)</summary>
 
 ```python
+import numpy as np
+import matplotlib.pyplot as plt
+import statsmodels.api as sm
 
+_, axes = plt.subplots(5,1, figsize=(12, 15))
+ar_params = np.array([0.5, 0.25, -0.3, 0.1, -0.1])
+ma_params = np.array([])
+ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
+y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50)
+
+axes[0].plot(y, 'o-')
+axes[0].grid(True)
+
+axes[1].stem(sm.tsa.ArmaProcess(ar, ma).acf(lags=10))
+axes[1].set_xlim(-1, 11)
+axes[1].set_ylim(-1.1, 1.1)
+axes[1].set_title("Theoretical autocorrelation function of an ARMA process")
+axes[1].grid(True)
+
+axes[2].stem(sm.tsa.ArmaProcess(ar, ma).pacf(lags=10))
+axes[2].set_xlim(-1, 11)
+axes[2].set_ylim(-1.1, 1.1)
+axes[2].set_title("Theoretical partial autocorrelation function of an ARMA process")
+axes[2].grid(True)
+
+sm.graphics.tsa.plot_acf(y, lags=10, ax=axes[3])
+axes[3].set_xlim(-1, 11)
+axes[3].set_ylim(-1.1, 1.1)
+axes[3].set_title("Experimental autocorrelation function of an ARMA process")
+axes[3].grid(True)
+
+sm.graphics.tsa.plot_pacf(y, lags=10, ax=axes[4])
+axes[4].set_xlim(-1, 11)
+axes[4].set_ylim(-1.1, 1.1)
+axes[4].set_title("Experimental partial autocorrelation function of an ARMA process")
+axes[4].grid(True)
+
+plt.tight_layout()
+plt.show()
 ```
 
 </details>
@@ -214,7 +252,45 @@ plt.show()
 <details><summary>Random Process : ARMA(AutoRegressive Moving Average)</summary>
 
 ```python
+import numpy as np
+import matplotlib.pyplot as plt
+import statsmodels.api as sm
 
+_, axes = plt.subplots(5,1, figsize=(12, 15))
+ar_params = np.array([0.5, 0.25])
+ma_params = np.array([-1, 0.6])
+ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
+y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50)
+
+axes[0].plot(y, 'o-')
+axes[0].grid(True)
+
+axes[1].stem(sm.tsa.ArmaProcess(ar, ma).acf(lags=10))
+axes[1].set_xlim(-1, 11)
+axes[1].set_ylim(-1.1, 1.1)
+axes[1].set_title("Theoretical autocorrelation function of an ARMA process")
+axes[1].grid(True)
+
+axes[2].stem(sm.tsa.ArmaProcess(ar, ma).pacf(lags=10))
+axes[2].set_xlim(-1, 11)
+axes[2].set_ylim(-1.1, 1.1)
+axes[2].set_title("Theoretical partial autocorrelation function of an ARMA process")
+axes[2].grid(True)
+
+sm.graphics.tsa.plot_acf(y, lags=10, ax=axes[3])
+axes[3].set_xlim(-1, 11)
+axes[3].set_ylim(-1.1, 1.1)
+axes[3].set_title("Experimental autocorrelation function of an ARMA process")
+axes[3].grid(True)
+
+sm.graphics.tsa.plot_pacf(y, lags=10, ax=axes[4])
+axes[4].set_xlim(-1, 11)
+axes[4].set_ylim(-1.1, 1.1)
+axes[4].set_title("Experimental partial autocorrelation function of an ARMA process")
+axes[4].grid(True)
+
+plt.tight_layout()
+plt.show()
 ```
 
 </details>
@@ -222,7 +298,45 @@ plt.show()
 <details><summary>Random Process : ARIMA(AutoRegressive Integrated Moving Average)</summary>
 
 ```python
+import numpy as np
+import matplotlib.pyplot as plt
+import statsmodels.api as sm
 
+_, axes = plt.subplots(5,1, figsize=(12, 15))
+ar_params = np.array([0.5, 0.25])
+ma_params = np.array([-1, 0.6])
+ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
+y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50).cumsum()
+
+axes[0].plot(y, 'o-')
+axes[0].grid(True)
+
+axes[1].stem(sm.tsa.ArmaProcess(ar, ma).acf(lags=10))
+axes[1].set_xlim(-1, 11)
+axes[1].set_ylim(-1.1, 1.1)
+axes[1].set_title("Theoretical autocorrelation function of an ARMA process")
+axes[1].grid(True)
+
+axes[2].stem(sm.tsa.ArmaProcess(ar, ma).pacf(lags=10))
+axes[2].set_xlim(-1, 11)
+axes[2].set_ylim(-1.1, 1.1)
+axes[2].set_title("Theoretical partial autocorrelation function of an ARMA process")
+axes[2].grid(True)
+
+sm.graphics.tsa.plot_acf(np.diff(y), lags=10, ax=axes[3])
+axes[3].set_xlim(-1, 11)
+axes[3].set_ylim(-1.1, 1.1)
+axes[3].set_title("Experimental autocorrelation function of an ARMA process")
+axes[3].grid(True)
+
+sm.graphics.tsa.plot_pacf(np.diff(y), lags=10, ax=axes[4])
+axes[4].set_xlim(-1, 11)
+axes[4].set_ylim(-1.1, 1.1)
+axes[4].set_title("Experimental partial autocorrelation function of an ARMA process")
+axes[4].grid(True)
+
+plt.tight_layout()
+plt.show()
 ```
 
 </details>
