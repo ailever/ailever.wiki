@@ -22,6 +22,7 @@ $ pip install dash-bootstrap-components
 <details><summary>Email</summary>
 
 ```python
+import os
 import smtplib
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
@@ -49,13 +50,14 @@ msg.attach(MIMEText("""Hello, I am Ailever!"""))    #msg.attach(MIMEText("""<p>H
 
 # Contents : File
 my_file = "text.txt"
-with open(my_file, "rb") as attach_file:
-    file_data = MIMEBase("application", "octet-stream")
-    file_data.set_payload(attach_file.read())
+if os.path.isfile(my_file):
+    with open(my_file, "rb") as attach_file:
+        file_data = MIMEBase("application", "octet-stream")
+        file_data.set_payload(attach_file.read())
 
-    encode_base64(file_data)
-    file_data.add_header('Content-Disposition', 'attachment', filename=my_file)
-    msg.attach(file_data)
+        encode_base64(file_data)
+        file_data.add_header('Content-Disposition', 'attachment', filename=my_file)
+        msg.attach(file_data)
 
 # Send
 smtp.sendmail(id, to, msg.as_string())
