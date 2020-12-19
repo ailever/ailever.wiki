@@ -156,6 +156,57 @@ plt.grid(True)
 
 </details>
 
+<details><summary>Random Process : MA(Moving Average)</summary>
+
+```python
+
+```
+
+</details>
+
+<details><summary>Random Process : AR(AutoRegressive)</summary>
+
+```python
+
+```
+
+</details>
+
+
+<details><summary>Random Process : ARMA(AutoRegressive Moving Average)</summary>
+
+```python
+
+```
+
+</details>
+
+<details><summary>Random Process : ARIMA(AutoRegressive Integrated Moving Average)</summary>
+
+```python
+
+```
+
+</details>
+
+<details><summary>Random Process : SARIMA(Seasonal ARIMA)</summary>
+
+```python
+
+```
+
+</details>
+
+<details><summary>Random Process : SARIMAX(SARIMA with exogenous variables)</summary>
+
+```python
+
+```
+
+</details>
+
+
+
 
 
 
