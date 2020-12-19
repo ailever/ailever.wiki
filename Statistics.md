@@ -325,6 +325,7 @@ plt.show()
 <details><summary>Random Process : ARIMA(AutoRegressive Integrated Moving Average) - (2,1,2)</summary>
 
 [ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average)
+
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
