@@ -177,12 +177,12 @@ source('ST-0000')
   - [Gaussian White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [Bernoulli White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
 - [time series] SARIMAX
-  - MA(Moving Average)
-  - AR(AutoRegressive)
-  - ARMA(AutoRegressive Moving Average)
-  - ARIMA(AutoRegressive Integrated Moving Average)
-  - SARIMA(Seasonal ARIMA)
-  - SARIMAX(SARIMA with exogenous variables)
+  - [MA(Moving Average)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [AR(AutoRegressive)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ARMA(AutoRegressive Moving Average)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ARIMA(AutoRegressive Integrated Moving Average)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [SARIMA(Seasonal ARIMA)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [SARIMAX(SARIMA with exogenous variables)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
 - [time series] Multi-variate Random Process
   - VAR/IRP
   - Granger Causality
