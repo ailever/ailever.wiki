@@ -36,7 +36,6 @@ from email.header import Header
 id = 'username@gmail.com'
 to = 'username@naver.com'
 pw = 'password'
-
 smtp = smtplib.SMTP_SSL("smtp.gmail.com", 465) 
 smtp.login(id, pw)
 msg = MIMEMultipart('alternative')
