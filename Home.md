@@ -200,7 +200,8 @@ source('ST-0000')
   - Forecasting : SARIMAX(SARIMA with exogenous variables)
 
 - [time series] Multi-variate Random Process
-  - VAR/IRP
+  - Random Process : VAR
+  - Forecasting : VAR/IRP
   - Granger Causality
   - Cointegration
 - [time series] Non-Linear Random Process
