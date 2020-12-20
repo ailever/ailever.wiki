@@ -27,7 +27,7 @@
 from urllib.parse import urlencode, quote_plus
 from urllib.request import urlopen, Request
 
-url = 'http://openapi.data.go.kr/openapi/service/rest/Covid19/getCovid19InfStateJson'
+url = 'http://openapi.data.go.kr/openapi/service/rest/Covid19/getCovid19SidoInfStateJson'
 queryParams = '?' + quote_plus('ServiceKey') + '=[KEY]&' + urlencode({quote_plus('pageNo'):'1',
                                                                       quote_plus('numOfRows'):'10',
                                                                       quote_plus('startCreateDt'):'20200310',
