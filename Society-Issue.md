@@ -31,11 +31,12 @@ url = 'http://openapi.data.go.kr/openapi/service/rest/Covid19/getCovid19SidoInfS
 queryParams = '?' + quote_plus('ServiceKey') + '=[KEY]&' + urlencode({quote_plus('pageNo'):'1',
                                                                       quote_plus('numOfRows'):'10',
                                                                       quote_plus('startCreateDt'):'20200310',
-                                                                      quote_plus('endCreateDt'):'20200315'})
+                                                                      quote_plus('endCreateDt'):'20200315',
+                                                                      quote_plus('_type'):'json'})
 
 request = Request(url + queryParams)
 request.get_method = lambda: 'GET'
-response_body = urlopen(request).read()
+response_body = urlopen(request).read().decode('utf-8')
 print(response_body)
 ```
 
