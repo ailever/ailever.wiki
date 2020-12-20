@@ -26,6 +26,7 @@
 ```python
 from urllib.parse import urlencode, quote_plus
 from urllib.request import urlopen, Request
+import json
 
 url = 'http://openapi.data.go.kr/openapi/service/rest/Covid19/getCovid19SidoInfStateJson'
 queryParams = '?' + quote_plus('ServiceKey') + '=[KEY]&' + urlencode({quote_plus('pageNo'):'1',
@@ -36,8 +37,8 @@ queryParams = '?' + quote_plus('ServiceKey') + '=[KEY]&' + urlencode({quote_plus
 
 request = Request(url + queryParams)
 request.get_method = lambda: 'GET'
-response_body = urlopen(request).read().decode('utf-8')
-print(response_body)
+response = urlopen(request).read().decode('utf-8')
+covid19 = json.loads(response)
 ```
 
 </details>
