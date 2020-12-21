@@ -141,6 +141,13 @@ smtp.sendmail(id, to, msg.as_string())
 
 </details>
 
+<details><summary>Selenium Crawler</summary>
+
+```python
+```
+
+</details>
+
 
 
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
