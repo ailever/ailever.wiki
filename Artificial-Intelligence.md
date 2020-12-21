@@ -23,6 +23,16 @@
 # [Financial Engineering]
 [krx](http://marketdata.krx.co.kr/main/main.jsp)|
 
+<details><summary>Korean Stock Item Dataset : From KRX Crawling</summary>
+
+```python
+```
+
+</details>
+
+
+
+
 <details><summary>Korean Stock Price Dataset : From KRX API</summary>
 
 [URL](https://kasp.krx.co.kr/contents/02/02010000/ASP02010000.jsp)
