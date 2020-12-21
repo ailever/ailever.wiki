@@ -25,6 +25,7 @@
 
 <details><summary>Korean Stock Item Dataset : From KRX Crawling</summary>
 
+[URL](http://marketdata.krx.co.kr/mdi#document=040201)
 ```python
 ```
 
