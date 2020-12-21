@@ -152,6 +152,7 @@ options = webdriver.ChromeOptions()
 options.binary_location = "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
 options.add_argument("--headless")
 
+# https://sites.google.com/a/chromium.org/chromedriver/downloads
 driver = webdriver.Chrome("chromedriver.exe", options=options)
 driver.implicitly_wait(5)
 driver.get("[URL]")
