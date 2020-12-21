@@ -141,7 +141,7 @@ smtp.sendmail(id, to, msg.as_string())
 
 </details>
 
-<details><summary>Selenium Crawler</summary>
+<details><summary>Crawler : Selenium</summary>
 
 ```python
 from selenium import webdriver
@@ -163,11 +163,8 @@ driver.find_elements_by_css_selector("[CSS SELECTOR]")[0].click(); time.sleep(3)
 driver.find_elements_by_css_selector("[CSS SELECTOR]")[0].click(); time.sleep(3)
 
 bs = BeautifulSoup(driver.page_source, 'html.parser')
-selected_list = bs.select('[CSS SELECTOR]')
-for v in selected_list:
-    v.select('[CSS SELECTOR]')
-    v.select('[CSS SELECTOR]')
-    v.select('[CSS SELECTOR]')
+bs.find_all('[CSS SELECTOR]')
+bs.select('[CSS SELECTOR]')
 
 driver.quit()
 ```
