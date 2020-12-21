@@ -115,6 +115,9 @@ $ crontab -r
 ```
 * * * * * /mnt/d/anaconda3/envs/conenv01/bin/python3.7 /home/user/test01.py
 ```
+```bash
+$ service cron restart
+```
 
 `python`
 ```python
