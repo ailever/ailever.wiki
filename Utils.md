@@ -143,6 +143,11 @@ smtp.sendmail(id, to, msg.as_string())
 
 <details><summary>Downloader</summary>
 
+`bash`
+```bash
+$ wget [URL]
+```
+`python`
 ```python
 from urllib.request import urlretrieve
 urlretrieve('[URL]', '[Saving File Name with path]')
