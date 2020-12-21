@@ -107,6 +107,18 @@ str_TO_range = pandas_TO2_range.strftime('%Y-%m-%d %I:%M:%S').tolist()
 <details><summary>Timer</summary>
 
 ```python
+import threading
+
+cnt = 0
+def timer():
+    global cnt
+    cnt += 1
+    if cnt > 10 : return 
+    
+    print("TIMER!")
+    threading.Timer(1, timer).start()
+ 
+timer()
 ```
 
 </details>
