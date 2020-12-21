@@ -104,19 +104,25 @@ str_TO_range = pandas_TO2_range.strftime('%Y-%m-%d %I:%M:%S').tolist()
 </details>
 
 
-<details><summary>Timer</summary>
+<details><summary>Scheduler</summary>
 
 `crontab` : [URL](https://www.fun-coding.org/linux_basic6.html)
+```bash
+# python interpreter path
+$ which python
+```
 ```bash
 $ crontab -e
 $ crontab -l
 $ crontab -r
 ```
-```
-* * * * * /mnt/d/anaconda3/envs/conenv01/bin/python3.7 /home/user/test01.py
+```bash
+# * * * * * [python interpreter path] [command]
+* * * * * /bin/python /home/user/file.py
 ```
 ```bash
 $ service cron restart
+$ service cron status
 ```
 
 `python`
