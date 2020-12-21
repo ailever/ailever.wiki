@@ -145,8 +145,10 @@ smtp.sendmail(id, to, msg.as_string())
 
 ```python
 from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
 from bs4 import BeautifulSoup
-import time
 
 options = webdriver.ChromeOptions()
 options.binary_location = "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
@@ -157,14 +159,18 @@ driver = webdriver.Chrome("chromedriver.exe", options=options)
 driver.implicitly_wait(5)
 driver.get("[URL]")
 driver.maximize_window()
-# https://www.w3schools.com/cssref/css_selectors.asp
-driver.find_elements_by_css_selector("[CSS SELECTOR]")[0].click(); time.sleep(3)
-driver.find_elements_by_css_selector("[CSS SELECTOR]")[0].click(); time.sleep(3)
-driver.find_elements_by_css_selector("[CSS SELECTOR]")[0].click(); time.sleep(3)
+WebDriverWait(driver, 3).until(EC.presence_of_element_located((By.XPATH, '[XPATH]'))).click()
+WebDriverWait(driver, 3).until(EC.presence_of_element_located((By.XPATH, '[XPATH]'))).click()
+WebDriverWait(driver, 3).until(EC.presence_of_element_located((By.XPATH, '[XPATH]'))).click()
 
 bs = BeautifulSoup(driver.page_source, 'html.parser')
-bs.find_all('[CSS SELECTOR]')
+print(bs.prettify())
+
+# https://www.w3schools.com/cssref/css_selectors.asp
 bs.select('[CSS SELECTOR]')
+bs.select_one('[CSS SELECTOR]')
+bs.find_all('[Tag]', {'[Attr]':'[Value]'})
+bs.find('[Tag]', {'[Attr]':'[Value]'})
 
 driver.quit()
 ```
