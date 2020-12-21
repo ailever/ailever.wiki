@@ -31,7 +31,25 @@
 - 공시정보(국,영문) : http://asp1.krx.co.kr/servlet/krx.asp.DisList4MainServlet?code=단축코드&gubun=K (K:국문/E:영문)
 - 텍스트 : http://asp1.krx.co.kr/servlet/krx.asp.XMLText?code=단축종목코드
 ```python
+from urllib.parse import urlencode, quote_plus
+from urllib.request import urlopen, Request
+import xmltodict, json
+import pandas as pd
 
+code = '035420'
+url = f"http://asp1.krx.co.kr/servlet/krx.asp.XMLSise?code={code}"
+request = Request(url)
+request.get_method = lambda: 'GET'
+response = urlopen(request).read().decode('utf-8')
+stock = json.loads(json.dumps(xmltodict.parse(response[1:-1])))
+
+stock['stockprice']['@querytime']
+stock['stockprice']['TBL_DailyStock']
+stock['stockprice']['TBL_AskPrice']
+stock['stockprice']['TBL_StockInfo']
+stock['stockprice']['TBL_Hoga']
+stock['stockprice']['TBL_TimeConclude']
+stock['stockprice']['stockInfo']
 ```
 
 </details>
