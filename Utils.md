@@ -141,6 +141,17 @@ smtp.sendmail(id, to, msg.as_string())
 
 </details>
 
+<details><summary>Downloader</summary>
+
+```python
+from urllib.request import urlretrieve
+urlretrieve('[URL]', '[Saving File Name with path]')
+```
+
+</details>
+
+
+
 <details><summary>Crawler : urllib</summary>
 
 ```python
