@@ -124,7 +124,7 @@ $ crontab -r
 $ service cron restart
 $ service cron status
 ```
-
+<br><br><br>
 `python`
 ```python
 import threading
