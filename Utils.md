@@ -20,6 +20,37 @@ $ pip install dash-bootstrap-components
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [automation]
 
+<details><summary>Time Object : python</summary>
+
+```python
+```
+
+</details>
+
+<details><summary>Time Object : numpy</summary>
+
+```python
+```
+
+</details>
+
+<details><summary>Time Object : pandas</summary>
+
+```python
+```
+
+</details>
+
+
+<details><summary>Timer</summary>
+
+```python
+```
+
+</details>
+
+
+
 <details><summary>Control : Mouse & Keyboard & Messagebox</summary>
 
 ```python
