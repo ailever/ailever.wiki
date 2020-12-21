@@ -30,8 +30,8 @@ source('AI-0000')
 - [vision]
 - [language]
 - [finance] [Korean Stock Item Dataset : From KRX API](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
-- [AI-0001◆finance] [Korean Stock Real-Time Price : From KRX API](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
-- [finance] [Korean Stock Real-Time Price (with saving .csv file) : From KRX API](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
+- [AI-0001◇finance] [Korean Stock Real-Time Price : From KRX API](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
+- [AI-0002◆finance] [Korean Stock Real-Time Price (with saving .csv file) : From KRX API](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
 - [AI-0000◇finance] [Korean Stock Dataset : From FinanceDataReader](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
 - [finance] [Time Series Analysis For Stock Price](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
 - [finance] Momentum investing
