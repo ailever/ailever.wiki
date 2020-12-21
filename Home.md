@@ -178,6 +178,17 @@ source('ST-0000')
 - [time series] White Noise
   - [Gaussian White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [Bernoulli White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+- [time series] Exponential Smoothing
+  - TS( N,N) : Simple Exponential Smoothing
+  - TS( A,N) : Holt Linear Method
+  - TS(Ad,N) : Additive Damped Trend Method
+  - TS( A,A) : Additive Holt-Winters' Method
+  - TS( A,M) : Multiplicative Holt-Winters' Method
+  - TS(Ad,M) : Holt-Winters Damped Method
+  - ETS(A,N,N) : Simple Exponential Smoothing with Additive Errors
+  - ETS(M,N,N) : Simple Exponential Smoothing with Multiplicative Errors
+  - ETS(A,A,N) : Holt’s Linear Method with Additive Errors
+  - ETS(M,A,N) : Holt’s Linear Method with Multiplicative Errors
 - [time series] SARIMAX
   - [Random Process : MA(Moving Average) - (5)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [Random Process : AR(AutoRegressive) - (5)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
@@ -215,17 +226,6 @@ source('ST-0000')
   - HMM: Hidden Markov Model
   - Independent Mixture Model
   - Kalman Filter
-- [time series] Exponential Smoothing
-  - TS( N,N) : Simple Exponential Smoothing
-  - TS( A,N) : Holt Linear Method
-  - TS(Ad,N) : Additive Damped Trend Method
-  - TS( A,A) : Additive Holt-Winters' Method
-  - TS( A,M) : Multiplicative Holt-Winters' Method
-  - TS(Ad,M) : Holt-Winters Damped Method
-  - ETS(A,N,N) : Simple Exponential Smoothing with Additive Errors
-  - ETS(M,N,N) : Simple Exponential Smoothing with Multiplicative Errors
-  - ETS(A,A,N) : Holt’s Linear Method with Additive Errors
-  - ETS(M,A,N) : Holt’s Linear Method with Multiplicative Errors
 - [time series] Autocorrelation
   - Ljung–Box test
   - Portmanteau test
