@@ -350,6 +350,8 @@ source('PL-0000')
 from ailever.utils import source
 source('UT-0000')
 ```
+- [automation] [Time Object](https://github.com/ailever/ailever/wiki/Utils#automation)
+- [automation] [Timer](https://github.com/ailever/ailever/wiki/Utils#automation)
 - [automation] [Control : Mouse & Keyboard & Messagebox](https://github.com/ailever/ailever/wiki/Utils#automation)
 - [automation] [Email](https://github.com/ailever/ailever/wiki/Utils#automation)
 - [dataset] [Dataset Links](https://github.com/ailever/ailever/wiki/Utils#dataset)
