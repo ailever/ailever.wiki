@@ -65,6 +65,7 @@ str_TO_range = np.datetime_as_string(numpy_TO_range).tolist()
 
 ```python
 """
+timestamp(TO1), period(TO2) : https://pandas.pydata.org/pandas-docs/stable/reference/arrays.html
 format : https://pandas.pydata.org/pandas-docs/stable/user_guide/timeseries.html
 [%a, %A, %b, %B, %c, %d, %H, %l, %j, %m, %M, %p, %S, %w, %x, %X, %y, %Y, %%]
 
