@@ -64,11 +64,16 @@ str_TO_range = np.datetime_as_string(numpy_TO_range).tolist()
 <details><summary>Time Object : pandas</summary>
 
 ```python
+"""
+format : https://pandas.pydata.org/pandas-docs/stable/user_guide/timeseries.html
+[%a, %A, %b, %B, %c, %d, %H, %l, %j, %m, %M, %p, %S, %w, %x, %X, %y, %Y, %%]
+
+freq
+[None, B, W, M, MS, BM, BMS, W-MON]
+"""
+
 import pandas as pd
 
-""" format : https://pandas.pydata.org/pandas-docs/stable/user_guide/timeseries.html
-[%a, %A, %b, %B, %c, %d, %H, %l, %j, %m, %M, %p, %S, %w, %x, %X, %y, %Y, %%]
-"""
 Format = '%Y-%m-%d %H:%M:%S'
 str_TO = '2020-01-01 00:00:01'
 python_TO = pd.datetime.strptime(str_TO, Format)
@@ -88,9 +93,6 @@ str_TO_group = ['2020-01-01', '2020-01-02']
 pandas_TO1_group = pd.to_datetime(str_TO_group)
 str_TO_group = pandas_TO1_group.strftime('%Y-%m-%d %I:%M:%S').tolist()
 
-""" freq
-None, B, W, M, MS, BM, BMS, W-MON
-"""
 pandas_TO1_range = pd.date_range('2019-01', '2019-02', freq='D')
 str_TO_range = pandas_TO1_range.strftime('%Y-%m-%d %I:%M:%S').tolist()
 
