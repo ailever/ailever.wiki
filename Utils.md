@@ -104,7 +104,7 @@ str_TO_range = pandas_TO2_range.strftime('%Y-%m-%d %I:%M:%S').tolist()
 </details>
 
 
-<details><summary>Scheduler</summary>
+<details><summary>Scheduler : Linux</summary>
 
 `crontab` : [URL](https://www.fun-coding.org/linux_basic6.html)
 ```bash
@@ -124,21 +124,25 @@ $ crontab -r
 $ service cron restart
 $ service cron status
 ```
-<br><br><br>
-`python`
+
+</details>
+
+
+<details><summary>Scheduler : Python</summary>
+
 ```python
 import threading
 
 cnt = 0
-def timer():
+def scheduler():
     global cnt
     cnt += 1
     if cnt > 10 : return 
     
     print("TIMER!")
-    threading.Timer(1, timer).start()
+    threading.Timer(1, scheduler).start()
  
-timer()
+scheduler()
 ```
 
 </details>
