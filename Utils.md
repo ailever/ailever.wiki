@@ -147,7 +147,7 @@ smtp.sendmail(id, to, msg.as_string())
 from urllib.request import urlopen
 from bs4 import BeautifulSoup
 
-response = urlopen('https://www.naver.com')
+response = urlopen('[URL]')
 bs = BeautifulSoup(response.read().decode('utf-8'), 'html.parser')
 print(bs.prettify())
 
