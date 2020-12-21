@@ -23,7 +23,7 @@
 # [Financial Engineering]
 [krx](http://marketdata.krx.co.kr/main/main.jsp)|
 
-<details><summary>Korean Stock Dataset : From KRX API</summary>
+<details><summary>Korean Stock Price Dataset : From KRX API</summary>
 
 [URL](https://kasp.krx.co.kr/contents/02/02010000/ASP02010000.jsp)
 - 실시간시세(국문) : http://asp1.krx.co.kr/servlet/krx.asp.XMLSise?code=단축종목코드
