@@ -106,7 +106,7 @@ str_TO_range = pandas_TO2_range.strftime('%Y-%m-%d %I:%M:%S').tolist()
 
 <details><summary>Timer</summary>
 
-`crontab`
+`crontab` : [URL](https://www.fun-coding.org/linux_basic6.html)
 ```bash
 $ crontab -e
 $ crontab -l
