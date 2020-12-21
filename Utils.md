@@ -106,6 +106,17 @@ str_TO_range = pandas_TO2_range.strftime('%Y-%m-%d %I:%M:%S').tolist()
 
 <details><summary>Timer</summary>
 
+`crontab`
+```bash
+$ crontab -e
+$ crontab -l
+$ crontab -r
+```
+```
+* * * * * /mnt/d/anaconda3/envs/conenv01/bin/python3.7 /home/user/test01.py
+```
+
+`python`
 ```python
 import threading
 
