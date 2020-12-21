@@ -23,6 +23,13 @@ $ pip install dash-bootstrap-components
 <details><summary>Time Object : python</summary>
 
 ```python
+import datetime
+
+# 10^-6
+Format = '%Y-%m-%d %H:%M:%S'
+str_TO = '2020-01-01 00:00:01'
+python_TO = datetime.datetime.strptime(str_TO, Format)
+str_TO = python_TO.strftime(Format)
 ```
 
 </details>
@@ -30,6 +37,26 @@ $ pip install dash-bootstrap-components
 <details><summary>Time Object : numpy</summary>
 
 ```python
+import numpy as np
+
+# 10^-18
+str_TO = '2020-01-02'
+numpy_TO = np.datetime64(str_TO) # iso 8601
+str_TO = np.datetime_as_string(numpy_TO)
+
+str_TO_group = ['2007-01-01', '2007-01-02', '2007-01-03']
+numpy_TO_group = np.array(str_TO_group, dtype='datetime64')
+str_TO_group = np.datetime_as_string(numpy_TO_group).tolist()
+
+numpy_TO_range = np.arange('2007-01-01', '2007-01-31', dtype='datetime64')
+numpy_TO_range = np.arange('2007-01-01', '2020-01-01', dtype='datetime64[Y]')
+numpy_TO_range = np.arange('2007-01-01', '2007-12-31', dtype='datetime64[M]')
+numpy_TO_range = np.arange('2007-01-01', '2007-01-31', dtype='datetime64[W]')
+numpy_TO_range = np.arange('2007-01-01', '2007-01-31', dtype='datetime64[D]')
+numpy_TO_range = np.arange('2007-01-01', '2007-01-02', dtype='datetime64[h]')
+numpy_TO_range = np.arange('2007-01-01 00:00:00', '2007-01-01 01:00:00', dtype='datetime64[m]')
+numpy_TO_range = np.arange('2007-01-01 00:00:00', '2007-01-01 00:01:00', dtype='datetime64[s]')
+str_TO_range = np.datetime_as_string(numpy_TO_range).tolist()
 ```
 
 </details>
@@ -37,6 +64,38 @@ $ pip install dash-bootstrap-components
 <details><summary>Time Object : pandas</summary>
 
 ```python
+import pandas as pd
+
+""" format : https://pandas.pydata.org/pandas-docs/stable/user_guide/timeseries.html
+[%a, %A, %b, %B, %c, %d, %H, %l, %j, %m, %M, %p, %S, %w, %x, %X, %y, %Y, %%]
+"""
+Format = '%Y-%m-%d %H:%M:%S'
+str_TO = '2020-01-01 00:00:01'
+python_TO = pd.datetime.strptime(str_TO, Format)
+str_TO = python_TO.strftime(Format)
+
+str_TO = '2020-01-01 00:00:00'
+pandas_TO1 = pd.Timestamp(str_TO)
+str_TO = pandas_TO1.strftime('%Y-%m-%d %I:%M:%S')
+
+str_TO = '2020-01-01'
+pandas_TO2 = pd.Period(str_TO)
+pandas_TO2.start_time
+pandas_TO2.end_time
+str_TO = pandas_TO2.strftime('%Y-%m-%d %I:%M:%S')
+
+str_TO_group = ['2020-01-01', '2020-01-02']
+pandas_TO1_group = pd.to_datetime(str_TO_group)
+str_TO_group = pandas_TO1_group.strftime('%Y-%m-%d %I:%M:%S').tolist()
+
+""" freq
+None, B, W, M, MS, BM, BMS, W-MON
+"""
+pandas_TO1_range = pd.date_range('2019-01', '2019-02', freq='D')
+str_TO_range = pandas_TO1_range.strftime('%Y-%m-%d %I:%M:%S').tolist()
+
+pandas_TO2_range = pd.period_range('2020-01-01', '2020-01-02', freq='D')
+str_TO_range = pandas_TO2_range.strftime('%Y-%m-%d %I:%M:%S').tolist()
 ```
 
 </details>
