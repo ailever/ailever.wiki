@@ -928,6 +928,21 @@ print('Cohens d : %.3f' % d)
 </details>
 
 
+<details><summary>Binomial-test</summary>
+
+```python
+from scipy import stats
+import numpy as np
+
+N, mu_0 = 100, 0.5
+x = stats.bernoulli(mu_0).rvs(N)
+n = np.count_nonzero(x)
+stats.binom_test(n, N)
+```
+
+</details>
+
+
 <details><summary>Independent t-test</summary>
 
 ```python
