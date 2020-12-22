@@ -19,15 +19,6 @@ source('SI-0000')
 - [health] [COVID-19 : Domestic Dataset (Korea)](https://github.com/ailever/ailever/wiki/Society-Issue#COVID-19)
 
 
-## [Artificial Intelligence](https://github.com/ailever/ailever/wiki/Artificial-Intelligence)
-[librosa](https://librosa.org/doc/latest/index.html)|
-```python
-from ailever.utils import source
-source('AI-0000')
-```
-- [sound]
-- [vision]
-- [language]
 
 
 
@@ -44,6 +35,23 @@ source('FI-0000')
 - [finance] [Time Series Analysis For Stock Price](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
 - [finance] Momentum investing
 - [finance] Bollinger Bands
+
+
+
+
+
+
+## [Artificial Intelligence](https://github.com/ailever/ailever/wiki/Artificial-Intelligence)
+[librosa](https://librosa.org/doc/latest/index.html)|
+```python
+from ailever.utils import source
+source('AI-0000')
+```
+- [sound]
+- [vision]
+- [language]
+
+
 
 
 
