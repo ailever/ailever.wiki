@@ -1,3 +1,12 @@
+<details><summary>Artificial Intelligence</summary>
+
+```python
+```
+
+</details>
+
+
+
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 ## [natural language processing]
 
