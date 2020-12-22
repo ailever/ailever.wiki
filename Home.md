@@ -262,6 +262,7 @@ source('ST-0000')
   - [independent t-test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
   - [paired t-test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
 - [hypothesis test] z-test
+- [hypothesis test] binomial-test
 - [hypothesis test] [Cohen's measure](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test)
 - [hypothesis test] Nonparametric
   - [Mann-Whitney U Test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test) : nonparametric statistical significance test for determining whether two independent samples were drawn from a population with the same distribution
