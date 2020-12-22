@@ -1,8 +1,8 @@
+[investopedia](https://www.investopedia.com/)|
+[investing](https://www.investing.com/)|
 [krx](http://marketdata.krx.co.kr/main/main.jsp)|
 [dart](http://dart.fss.or.kr/)|
 [egroup](https://www.egroup.go.kr/egps/wi/info/groupPolicyPage.do)|
-[investopedia](https://www.investopedia.com/)|
-
 
 
 <details><summary>Financial Engineering</summary>
