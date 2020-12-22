@@ -22,17 +22,17 @@ source('SI-0000')
 
 
 
-## [Finance Engineering](https://github.com/ailever/ailever/wiki/Finance-Engineering)
+## [Financial Engineering](https://github.com/ailever/ailever/wiki/Financial-Engineering)
 [pandas-datareader](https://pydata.github.io/pandas-datareader/index.html)|
 ```python
 from ailever.utils import source
 source('FI-0000')
 ```
-- [finance] [Korean Stock Item Dataset : From KRX API](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
-- [FI-0001◇finance] [Korean Stock Real-Time Price : From KRX API](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
-- [FI-0002◆finance] [Korean Stock Real-Time Price (with saving .csv file) : From KRX API](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
-- [FI-0000◇finance] [Korean Stock Dataset : From FinanceDataReader](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
-- [finance] [Time Series Analysis For Stock Price](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#Finance-Engineering)
+- [finance] [Korean Stock Item Dataset : From KRX API](https://github.com/ailever/ailever/wiki/Financial-Engineering)
+- [FI-0001◇finance] [Korean Stock Real-Time Price : From KRX API](https://github.com/ailever/ailever/wiki/Financial-Engineering)
+- [FI-0002◆finance] [Korean Stock Real-Time Price (with saving .csv file) : From KRX API](https://github.com/ailever/ailever/wiki/Financial-Engineering)
+- [FI-0000◇finance] [Korean Stock Dataset : From FinanceDataReader](https://github.com/ailever/ailever/wiki/Financial-Engineering)
+- [finance] [Time Series Analysis For Stock Price](https://github.com/ailever/ailever/wiki/Financial-Engineering)
 - [finance] Momentum investing
 - [finance] Bollinger Bands
 
