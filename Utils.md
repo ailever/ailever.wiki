@@ -1227,7 +1227,7 @@ def display_value(value):
 # [visualization]
 
 
-<details><summary>plotly subplots</summary>
+<details><summary>plotly : subplots</summary>
 
 ```python
 import plotly.graph_objects as go
