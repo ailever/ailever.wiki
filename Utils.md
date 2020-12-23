@@ -396,6 +396,21 @@ driver.quit()
 <details><summary>Query : python</summary>
 
 ```python
+# tuple
+container = (1,2,3,4,5)
+index = container.index(5)
+container[index]
+
+# list
+container = [1,2,3,4,5]
+index = container.index(5)
+container[index]
+
+# dict
+container = {'a':1, 'b':2, 'c':3, 'd':4, 'e':5}
+index_ = tuple(container.values()).index(5)
+index = tuple(container.keys())[index_]
+container[index]
 ```
 
 </details>
