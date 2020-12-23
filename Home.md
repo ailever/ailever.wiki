@@ -368,7 +368,6 @@ source('PL-0000')
 from ailever.utils import source
 source('UT-0000')
 ```
-- [visualization] [plotly : subplots](https://github.com/ailever/ailever/wiki/Utils#visualization)
 - [automation] [Time Object : python](https://github.com/ailever/ailever/wiki/Utils#automation)
 - [automation] [Time Object : numpy](https://github.com/ailever/ailever/wiki/Utils#automation)
 - [automation] [Time Object : pandas](https://github.com/ailever/ailever/wiki/Utils#automation)
@@ -385,5 +384,7 @@ source('UT-0000')
 - [UT-0000◇dataset] [Crawler : selenium](https://github.com/ailever/ailever/wiki/Utils#dataset)
 - [dataset] Crawler : scrapy
 - [documentation] [Dash Templates](https://github.com/ailever/ailever/wiki/Utils#documentation)
+- [visualization] [plotly : subplots](https://github.com/ailever/ailever/wiki/Utils#visualization)
+
 
 
