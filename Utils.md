@@ -481,8 +481,8 @@ container = np.array([[[1,1,1],
 
                       [[5,5,5],
                        [6,6,6]]])
-index = container == 1
-container[index]
+boolean_index = container == 1
+container[boolean_index]
 ```
 
 </details>
@@ -493,8 +493,8 @@ container[index]
 import pandas as pd
 container = pd.DataFrame({'a':[1,2,3,4,5],
                           'b':[2,3,4,5,6]})
-index = container == 5
-container[index]
+boolean_index = container == 5
+container[boolean_index]
 ```
 ```python
 import pandas as pd
