@@ -1406,21 +1406,23 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 # create
-fig = make_subplots(rows=2, cols=2)
+fig = make_subplots(rows=2, cols=2, subplot_titles=['P11','P12','P21', 'P22'])
 fig.add_trace(go.Scatter(x=[1,2], y=[2,1]), row=1, col=1)
 fig.add_trace(go.Scatter(x=[2,3], y=[2,1]), row=1, col=2)
 fig.add_trace(go.Scatter(x=[3,4], y=[2,1]), row=2, col=1)
 fig.add_trace(go.Scatter(x=[4,5], y=[2,1]), row=2, col=2)
 
-# update
-subfig11 = fig.data[0]
-subfig12 = fig.data[1]
-subfig21 = fig.data[2]
-subfig22 = fig.data[3]
-subfig11.y = (1,1)
-subfig12.y = (2,2)
-subfig21.y = (3,3)
-subfig22.y = (4,4)
+# update : title
+fig['layout']['annotations'][0]['text'] = 'Fig11'
+fig['layout']['annotations'][1]['text'] = 'Fig12'
+fig['layout']['annotations'][2]['text'] = 'Fig21'
+fig['layout']['annotations'][3]['text'] = 'Fig22'
+
+# update : data
+fig.data[0].y = (1,1)
+fig.data[1].y = (2,2)
+fig.data[2].y = (3,3)
+fig.data[3].y = (4,4)
 
 fig.show()
 ```
