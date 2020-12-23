@@ -5,6 +5,7 @@ Fill in the wiki form with an order based on methodologies or topics
 [paperswithcode](https://paperswithcode.com/sota)|
 [sololearn](https://www.sololearn.com/Courses/)|
 [w3schools](https://www.w3schools.com/)|
+[devkuma](http://www.devkuma.com/books)|
 [TheAlgorithms](https://github.com/TheAlgorithms)|
 [repl](https://repl.it/languages/)|
 
