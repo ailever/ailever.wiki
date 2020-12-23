@@ -478,6 +478,17 @@ np.where(element==1, element*10, element*-1)
 <details><summary>Query : pandas</summary>
 
 ```python
+import pandas as pd
+container = pd.DataFrame({'a':[1,2,3,4,5],
+                          'b':[2,3,4,5,6]})
+index = container == 5
+container[index]
+```
+```python
+import pandas as pd
+container = pd.DataFrame({'a':[1,2,3,4,5],
+                          'b':[2,3,4,5,6]})
+container.query('a == 1')
 ```
 
 </details>
