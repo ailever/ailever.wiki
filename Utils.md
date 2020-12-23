@@ -375,6 +375,11 @@ WebDriverWait(driver, 3).until(EC.presence_of_element_located((By.XPATH, '[XPATH
 WebDriverWait(driver, 3).until(EC.presence_of_element_located((By.XPATH, '[XPATH]'))).click()
 WebDriverWait(driver, 3).until(EC.presence_of_element_located((By.XPATH, '[XPATH]'))).click()
 
+# keyword search
+element = browser.find_element_by_css_selector('CSS SELECTOR') # input selector
+element.send_keys('lion')                                      # search word(input keyword)
+element.submit()                                               # form submit
+
 bs = BeautifulSoup(driver.page_source, 'html.parser')
 print(bs.prettify())
 
