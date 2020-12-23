@@ -458,6 +458,20 @@ for index in zip(index_0, index_1, index_2):
     k = index[2]
     container[i][j][k]
 ```
+```python
+import numpy as np
+
+container = np.array([[[1,1,1],
+                       [2,2,2]],
+
+                      [[3,3,3], 
+                       [4,4,4]],
+
+                      [[5,5,5],
+                       [6,6,6]]])
+element = container
+np.where(element==1, element*10, element*-1)
+```
 
 </details>
 
