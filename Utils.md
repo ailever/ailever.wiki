@@ -418,6 +418,45 @@ container[index]
 <details><summary>Query : numpy</summary>
 
 ```python
+import numpy as np
+
+# 1D
+container = np.array([1,2,3,3,3])
+index = np.where(container==5)[0]
+for index in zip(index):
+    i = index[0]
+    container[i]
+
+# 2D
+container = np.array([[1,1,1,1,1],
+                      [2,2,2,2,2], 
+                      [3,3,3,3,3], 
+                      [4,4,4,4,4], 
+                      [5,5,5,5,5]])
+index_0 = np.where(container==5)[0]
+index_1 = np.where(container==5)[1]
+for index in zip(index_0, index_1):
+    i = index[0]
+    j = index[1]
+    container[i][j]
+
+# 3D
+container = np.array([[[1,1,1],
+                       [2,2,2]],
+
+                      [[3,3,3], 
+                       [4,4,4]],
+
+                      [[5,5,5],
+                       [6,6,6]]])
+index_0 = np.where(container==5)[0]
+index_1 = np.where(container==5)[1]
+index_2 = np.where(container==5)[2]
+for index in zip(index_0, index_1, index_2):
+    i = index[0]
+    j = index[1]
+    k = index[2]
+    container[i][j][k]
 ```
 
 </details>
