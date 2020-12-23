@@ -393,28 +393,28 @@ driver.quit()
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [container]
 
-<details><summary>query : python</summary>
+<details><summary>Query : python</summary>
 
 ```python
 ```
 
 </details>
 
-<details><summary>query : numpy</summary>
+<details><summary>Query : numpy</summary>
 
 ```python
 ```
 
 </details>
 
-<details><summary>query : pandas</summary>
+<details><summary>Query : pandas</summary>
 
 ```python
 ```
 
 </details>
 
-<details><summary>query : pytorch</summary>
+<details><summary>Query : pytorch</summary>
 
 ```python
 ```
