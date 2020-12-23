@@ -25,6 +25,7 @@ source('SI-0000')
 
 ## [Financial Engineering](https://github.com/ailever/ailever/wiki/Financial-Engineering)
 [pandas-datareader](https://pydata.github.io/pandas-datareader/index.html)|
+[quant-c-library](https://www.marketcalls.in/algo-trading/top-quant-c-library-quantitative-finance.html)|
 ```python
 from ailever.utils import source
 source('FI-0000')
