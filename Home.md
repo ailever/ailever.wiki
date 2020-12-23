@@ -4,9 +4,8 @@ Fill in the wiki form with an order based on methodologies or topics
 [datascienceschool](https://datascienceschool.net/intro.html)|
 [paperswithcode](https://paperswithcode.com/sota)|
 [sololearn](https://www.sololearn.com/Courses/)|
+[w3schools](https://www.w3schools.com/)|
 [TheAlgorithms](https://github.com/TheAlgorithms)|
-[plotly](https://plotly.com/python/)|
-[dash](https://dash.plotly.com/)|
 
 ***
 
