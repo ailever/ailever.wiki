@@ -574,7 +574,7 @@ container[boolean_index]
 # [documentation]
 
 
-<details><summary>Dash Template - structure1(default)</summary>
+<details><summary>Dash Template - structure : raw</summary>
 
 ```bash
 $ python app.py
@@ -586,11 +586,6 @@ $ python app.py
 <br><br><br>
 `app.py`
 ```python
-# -*- coding: utf-8 -*-
-
-# Run this app with `python app.py` and
-# visit http://127.0.0.1:8050/ in your web browser.
-
 import dash
 import dash_core_components as dcc
 import dash_html_components as html
@@ -598,18 +593,10 @@ import dash_html_components as html
 external_stylesheets = ['https://codepen.io/chriddyp/pen/bWLwgP.css']
 app = dash.Dash(__name__, suppress_callback_exceptions=True, external_stylesheets=external_stylesheets)
 
-
-app.layout = html.Div(children=[
-    html.H1(children='Hello Dash'),
-
-    html.Div(children='''
-        Dash: A web application framework for Python.
-    '''),
-
+app.layout = html.Div([
     dcc.Markdown('''
     ## Ailever!
     ''')
-
 ])
 
 if __name__ == '__main__':
