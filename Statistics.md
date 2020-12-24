@@ -856,6 +856,35 @@ SARIMAEquation((1,1,2), (2,0,1,4))
 
 
 
+<details><summary>Detrending : with Differencing</summary>
+
+```python
+```
+
+</details>
+
+<details><summary>Detrending : with Modeling</summary>
+
+```python
+```
+
+</details>
+
+<details><summary>Deseasonalizing : with Differencing</summary>
+
+```python
+```
+
+</details>
+
+<details><summary>Deseasonalizing : with Modeling</summary>
+
+```python
+```
+
+</details>
+
+
 <br><br><br>
 
 ***
