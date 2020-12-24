@@ -572,15 +572,6 @@ container[boolean_index]
 
 <details><summary>Dash Template - structure : raw</summary>
 
-```bash
-$ python app.py
-```
-```
-- app.py
-- assets
-```
-<br><br><br>
-`app.py`
 ```python
 import dash
 import dash_core_components as dcc
@@ -605,33 +596,6 @@ if __name__ == '__main__':
 
 ```python
 # Libraries
-#from dash.dependencies import Input, Output, State
-#import plotly.express as px
-#import numpy as np
-#import pandas as pd
-#import matplotlib.pyplot as plt
-#import sympy
-#import dolfin
-#from scipy import interpolate
-#from scipy import integrate
-#from scipy import sparse
-#from scipy import linalg
-#from scipy import stats
-#import statsmodels.api as sm
-#import statsmodels.tsa.api as smt
-#import statsmodels.formula.api as smf
-#from arch import arch_model
-#from sklearn import datasets
-#from sklearn import model_selection
-#from sklearn import linear_model
-#from sklearn import metrics
-#from sklearn import tree
-#from sklearn import neighbors
-#from sklearn import svm
-#from sklearn import ensemble
-#from sklearn import cluster
-#import torch
-#import torch.nn as nn
 import dash
 import dash_html_components as html
 import dash_core_components as dcc
