@@ -29,7 +29,7 @@ from urllib.request import urlopen, Request
 import json
 
 url = 'http://openapi.data.go.kr/openapi/service/rest/Covid19/getCovid19SidoInfStateJson'
-key = 'percent-encoding key'
+KEY = 'percent-encoding key'
 queryParams = '?' + quote_plus('ServiceKey') + f'={KEY}&' + urlencode({quote_plus('pageNo'):'1',
                                                                        quote_plus('numOfRows'):'10',
                                                                        quote_plus('startCreateDt'):'20200310',
