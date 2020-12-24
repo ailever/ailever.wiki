@@ -261,6 +261,10 @@ source('ST-0000')
   - ADF-GLS test
   - PP(Phillips–Perron) test
   - KPSS(Kwiatkowski Phillips Schmidt Shin) test
+  - [Detrending : with Differencing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Detrending : with Modeling](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Deseasonalizing : with Differencing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Deseasonalizing : with Modeling](https://github.com/ailever/ailever/wiki/Statistics#time-series)
 - [regression] Linear Regression
   - [Analytic solution](https://github.com/ailever/ailever/wiki/Statistics#regression)
   - [Solution via QR Decomposition](https://github.com/ailever/ailever/wiki/Statistics#regression)
