@@ -433,6 +433,104 @@ plt.show()
 
 </details>
 
+
+<details><summary>RP-GN : SARIMA(Seasonal ARIMA) - (0,0,1)(0,0,1,12)</summary>
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+import statsmodels.api as sm
+
+_, axes = plt.subplots(5,1, figsize=(12, 15))
+phi, Phi = 0, 0
+theta, Theta = 0.5, 0.8
+ar_params = np.array([])
+ma_params = np.array([theta, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, Theta, theta*Theta])
+ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
+y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50)
+
+
+axes[0].plot(y, 'o-')
+axes[0].grid(True)
+axes[1].stem(sm.tsa.ArmaProcess(ar, ma).acf(lags=50))
+axes[1].set_xlim(-1, 51)
+axes[1].set_ylim(-1.1, 1.1)
+axes[1].set_title("Theoretical autocorrelation function of an SARIMA process")
+axes[1].grid(True)
+
+axes[2].stem(sm.tsa.ArmaProcess(ar, ma).pacf(lags=50))
+axes[2].set_xlim(-1, 51)
+axes[2].set_ylim(-1.1, 1.1)
+axes[2].set_title("Theoretical partial autocorrelation function of an SARIMA process")
+axes[2].grid(True)
+
+sm.graphics.tsa.plot_acf(y, lags=50, ax=axes[3])
+axes[3].set_xlim(-1, 51)
+axes[3].set_ylim(-1.1, 1.1)
+axes[3].set_title("Experimental autocorrelation function of an SARIMA process")
+axes[3].grid(True)
+
+sm.graphics.tsa.plot_pacf(y, lags=50, ax=axes[4])
+axes[4].set_xlim(-1, 51)
+axes[4].set_ylim(-1.1, 1.1)
+axes[4].set_title("Experimental partial autocorrelation function of an SARIMA process")
+axes[4].grid(True)
+
+plt.tight_layout()
+plt.show()
+```
+
+</details>
+
+<details><summary>RP-GN : SARIMA(Seasonal ARIMA) - (0,0,1)(1,0,0,12)</summary>
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+import statsmodels.api as sm
+
+_, axes = plt.subplots(5,1, figsize=(12, 15))
+phi, Phi = 0, 0.75
+theta, Theta = 0.5, 0
+ar_params = np.array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, Phi])
+ma_params = np.array([theta])
+ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
+y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50)
+
+
+axes[0].plot(y, 'o-')
+axes[0].grid(True)
+axes[1].stem(sm.tsa.ArmaProcess(ar, ma).acf(lags=50))
+axes[1].set_xlim(-1, 51)
+axes[1].set_ylim(-1.1, 1.1)
+axes[1].set_title("Theoretical autocorrelation function of an SARIMA process")
+axes[1].grid(True)
+
+axes[2].stem(sm.tsa.ArmaProcess(ar, ma).pacf(lags=50))
+axes[2].set_xlim(-1, 51)
+axes[2].set_ylim(-1.1, 1.1)
+axes[2].set_title("Theoretical partial autocorrelation function of an SARIMA process")
+axes[2].grid(True)
+
+sm.graphics.tsa.plot_acf(y, lags=50, ax=axes[3])
+axes[3].set_xlim(-1, 51)
+axes[3].set_ylim(-1.1, 1.1)
+axes[3].set_title("Experimental autocorrelation function of an SARIMA process")
+axes[3].grid(True)
+
+sm.graphics.tsa.plot_pacf(y, lags=50, ax=axes[4])
+axes[4].set_xlim(-1, 51)
+axes[4].set_ylim(-1.1, 1.1)
+axes[4].set_title("Experimental partial autocorrelation function of an SARIMA process")
+axes[4].grid(True)
+
+plt.tight_layout()
+plt.show()
+```
+
+</details>
+
+
 <details><summary>RP-BN(Stochastic Trend) : ARIMA(AutoRegressive Integrated Moving Average) - (2,1,2)</summary>
 
 [ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average)
@@ -599,101 +697,6 @@ plt.show()
 
 </details>
 
-<details><summary>RP-GN : SARIMA(Seasonal ARIMA) - (0,0,1)(0,0,1,12)</summary>
-
-```python
-import numpy as np
-import matplotlib.pyplot as plt
-import statsmodels.api as sm
-
-_, axes = plt.subplots(5,1, figsize=(12, 15))
-phi, Phi = 0, 0
-theta, Theta = 0.5, 0.8
-ar_params = np.array([])
-ma_params = np.array([theta, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, Theta, theta*Theta])
-ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
-y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50)
-
-
-axes[0].plot(y, 'o-')
-axes[0].grid(True)
-axes[1].stem(sm.tsa.ArmaProcess(ar, ma).acf(lags=50))
-axes[1].set_xlim(-1, 51)
-axes[1].set_ylim(-1.1, 1.1)
-axes[1].set_title("Theoretical autocorrelation function of an SARIMA process")
-axes[1].grid(True)
-
-axes[2].stem(sm.tsa.ArmaProcess(ar, ma).pacf(lags=50))
-axes[2].set_xlim(-1, 51)
-axes[2].set_ylim(-1.1, 1.1)
-axes[2].set_title("Theoretical partial autocorrelation function of an SARIMA process")
-axes[2].grid(True)
-
-sm.graphics.tsa.plot_acf(y, lags=50, ax=axes[3])
-axes[3].set_xlim(-1, 51)
-axes[3].set_ylim(-1.1, 1.1)
-axes[3].set_title("Experimental autocorrelation function of an SARIMA process")
-axes[3].grid(True)
-
-sm.graphics.tsa.plot_pacf(y, lags=50, ax=axes[4])
-axes[4].set_xlim(-1, 51)
-axes[4].set_ylim(-1.1, 1.1)
-axes[4].set_title("Experimental partial autocorrelation function of an SARIMA process")
-axes[4].grid(True)
-
-plt.tight_layout()
-plt.show()
-```
-
-</details>
-
-<details><summary>RP-GN : SARIMA(Seasonal ARIMA) - (0,0,1)(1,0,0,12)</summary>
-
-```python
-import numpy as np
-import matplotlib.pyplot as plt
-import statsmodels.api as sm
-
-_, axes = plt.subplots(5,1, figsize=(12, 15))
-phi, Phi = 0, 0.75
-theta, Theta = 0.5, 0
-ar_params = np.array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, Phi])
-ma_params = np.array([theta])
-ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
-y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50)
-
-
-axes[0].plot(y, 'o-')
-axes[0].grid(True)
-axes[1].stem(sm.tsa.ArmaProcess(ar, ma).acf(lags=50))
-axes[1].set_xlim(-1, 51)
-axes[1].set_ylim(-1.1, 1.1)
-axes[1].set_title("Theoretical autocorrelation function of an SARIMA process")
-axes[1].grid(True)
-
-axes[2].stem(sm.tsa.ArmaProcess(ar, ma).pacf(lags=50))
-axes[2].set_xlim(-1, 51)
-axes[2].set_ylim(-1.1, 1.1)
-axes[2].set_title("Theoretical partial autocorrelation function of an SARIMA process")
-axes[2].grid(True)
-
-sm.graphics.tsa.plot_acf(y, lags=50, ax=axes[3])
-axes[3].set_xlim(-1, 51)
-axes[3].set_ylim(-1.1, 1.1)
-axes[3].set_title("Experimental autocorrelation function of an SARIMA process")
-axes[3].grid(True)
-
-sm.graphics.tsa.plot_pacf(y, lags=50, ax=axes[4])
-axes[4].set_xlim(-1, 51)
-axes[4].set_ylim(-1.1, 1.1)
-axes[4].set_title("Experimental partial autocorrelation function of an SARIMA process")
-axes[4].grid(True)
-
-plt.tight_layout()
-plt.show()
-```
-
-</details>
 
 <details><summary>Forecasting : ARIMA(AutoRegressive Integrated Moving Average)</summary>
 
