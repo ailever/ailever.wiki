@@ -324,62 +324,6 @@ plt.show()
 
 </details>
 
-<details><summary>RP-BN(Stochastic Trend) : ARIMA(AutoRegressive Integrated Moving Average) - (2,1,2)</summary>
-
-[ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average)
-
-```python
-import numpy as np
-import matplotlib.pyplot as plt
-import statsmodels.api as sm
-
-_, axes = plt.subplots(5,1, figsize=(12, 15))
-ar_params = np.array([0.5, 0.25])
-ma_params = np.array([-1, 0.6])
-ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
-y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50).cumsum()
-
-"""
-white_noise = np.random.normal(size=500)
-time_series = np.zeros_like(white_noise)
-for t, noise in enumerate(white_noise):
-    time_series[t] = 0.5*time_series[t-1] + 0.25*time_series[t-2] + noise - 1*white_noise[t-1] + 0.6*white_noise[t-2]
-
-y = np.cumsum(time_series)
-"""
-
-axes[0].plot(y, 'o-')
-axes[0].grid(True)
-
-axes[1].stem(sm.tsa.ArmaProcess(ar, ma).acf(lags=10))
-axes[1].set_xlim(-1, 11)
-axes[1].set_ylim(-1.1, 1.1)
-axes[1].set_title("Theoretical autocorrelation function of an ARIMA process")
-axes[1].grid(True)
-
-axes[2].stem(sm.tsa.ArmaProcess(ar, ma).pacf(lags=10))
-axes[2].set_xlim(-1, 11)
-axes[2].set_ylim(-1.1, 1.1)
-axes[2].set_title("Theoretical partial autocorrelation function of an ARIMA process")
-axes[2].grid(True)
-
-sm.graphics.tsa.plot_acf(np.diff(y), lags=10, ax=axes[3])
-axes[3].set_xlim(-1, 11)
-axes[3].set_ylim(-1.1, 1.1)
-axes[3].set_title("Experimental autocorrelation function of an ARIMA process")
-axes[3].grid(True)
-
-sm.graphics.tsa.plot_pacf(np.diff(y), lags=10, ax=axes[4])
-axes[4].set_xlim(-1, 11)
-axes[4].set_ylim(-1.1, 1.1)
-axes[4].set_title("Experimental partial autocorrelation function of an ARIMA process")
-axes[4].grid(True)
-
-plt.tight_layout()
-plt.show()
-```
-
-</details>
 
 <details><summary>RP-GN : SARIMA(Seasonal ARIMA) - (0,0,0)(0,0,1,12)</summary>
 
@@ -488,6 +432,64 @@ plt.show()
 ```
 
 </details>
+
+<details><summary>RP-BN(Stochastic Trend) : ARIMA(AutoRegressive Integrated Moving Average) - (2,1,2)</summary>
+
+[ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average)
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+import statsmodels.api as sm
+
+_, axes = plt.subplots(5,1, figsize=(12, 15))
+ar_params = np.array([0.5, 0.25])
+ma_params = np.array([-1, 0.6])
+ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
+y = sm.tsa.ArmaProcess(ar, ma).generate_sample(500, burnin=50).cumsum()
+
+"""
+white_noise = np.random.normal(size=500)
+time_series = np.zeros_like(white_noise)
+for t, noise in enumerate(white_noise):
+    time_series[t] = 0.5*time_series[t-1] + 0.25*time_series[t-2] + noise - 1*white_noise[t-1] + 0.6*white_noise[t-2]
+
+y = np.cumsum(time_series)
+"""
+
+axes[0].plot(y, 'o-')
+axes[0].grid(True)
+
+axes[1].stem(sm.tsa.ArmaProcess(ar, ma).acf(lags=10))
+axes[1].set_xlim(-1, 11)
+axes[1].set_ylim(-1.1, 1.1)
+axes[1].set_title("Theoretical autocorrelation function of an ARIMA process")
+axes[1].grid(True)
+
+axes[2].stem(sm.tsa.ArmaProcess(ar, ma).pacf(lags=10))
+axes[2].set_xlim(-1, 11)
+axes[2].set_ylim(-1.1, 1.1)
+axes[2].set_title("Theoretical partial autocorrelation function of an ARIMA process")
+axes[2].grid(True)
+
+sm.graphics.tsa.plot_acf(np.diff(y), lags=10, ax=axes[3])
+axes[3].set_xlim(-1, 11)
+axes[3].set_ylim(-1.1, 1.1)
+axes[3].set_title("Experimental autocorrelation function of an ARIMA process")
+axes[3].grid(True)
+
+sm.graphics.tsa.plot_pacf(np.diff(y), lags=10, ax=axes[4])
+axes[4].set_xlim(-1, 11)
+axes[4].set_ylim(-1.1, 1.1)
+axes[4].set_title("Experimental partial autocorrelation function of an ARIMA process")
+axes[4].grid(True)
+
+plt.tight_layout()
+plt.show()
+```
+
+</details>
+
 
 <details><summary>RP-BN(Stochastic Seasonality) : SARIMA(Seasonal ARIMA) - (0,0,0)(0,1,1,12)</summary>
 
