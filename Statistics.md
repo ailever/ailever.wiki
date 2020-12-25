@@ -132,7 +132,7 @@ plt.show()
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [time series]
 
-<details><summary>Gaussian White Noise</summary>
+<details><summary>RP-WN : Gaussian White Noise</summary>
 
 ```python
 from scipy import stats
@@ -145,7 +145,7 @@ plt.grid(True)
 
 </details>
 
-<details><summary>Bernoulli White Noise</summary>
+<details><summary>RP-WN : Bernoulli White Noise</summary>
 
 ```python
 from scipy import stats
@@ -158,7 +158,7 @@ plt.grid(True)
 
 </details>
 
-<details><summary>Random Process(Gray Noise) : MA(Moving Average) - (5)</summary>
+<details><summary>RP-GN : MA(Moving Average) - (5)</summary>
 
 ```python
 import numpy as np
@@ -213,7 +213,7 @@ plt.show()
 
 </details>
 
-<details><summary>Random Process(Gray Noise) : AR(AutoRegressive) - (5)</summary>
+<details><summary>RP-GN : AR(AutoRegressive) - (5)</summary>
 
 ```python
 import numpy as np
@@ -269,7 +269,7 @@ plt.show()
 </details>
 
 
-<details><summary>Random Process(Gray Noise) : ARMA(AutoRegressive Moving Average) - (2,2)</summary>
+<details><summary>RP-GN : ARMA(AutoRegressive Moving Average) - (2,2)</summary>
 
 ```python
 import numpy as np
@@ -324,7 +324,7 @@ plt.show()
 
 </details>
 
-<details><summary>Random Process(Black Noise = Stochastic Trend + Gray Noise) : ARIMA(AutoRegressive Integrated Moving Average) - (2,1,2)</summary>
+<details><summary>RP-BN(Stochastic Trend) : ARIMA(AutoRegressive Integrated Moving Average) - (2,1,2)</summary>
 
 [ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average)
 
@@ -381,7 +381,7 @@ plt.show()
 
 </details>
 
-<details><summary>Random Process(Black Noise = Stochastic Trend&Seasonality + Gray Noise) : SARIMA(Seasonal ARIMA) - (0,0,0)(0,0,1,12)</summary>
+<details><summary>RP-GN : SARIMA(Seasonal ARIMA) - (0,0,0)(0,0,1,12)</summary>
 
 ```python
 import numpy as np
@@ -435,7 +435,7 @@ plt.show()
 
 </details>
 
-<details><summary>Random Process(Black Noise = Stochastic Trend&Seasonality + Gray Noise) : SARIMA(Seasonal ARIMA) - (0,0,0)(1,0,0,12)</summary>
+<details><summary>RP-GN : SARIMA(Seasonal ARIMA) - (0,0,0)(1,0,0,12)</summary>
 
 ```python
 import numpy as np
@@ -489,7 +489,7 @@ plt.show()
 
 </details>
 
-<details><summary>Random Process(Black Noise = Stochastic Trend&Seasonality + Gray Noise) : SARIMA(Seasonal ARIMA) - (0,0,0)(0,1,1,12)</summary>
+<details><summary>RP-BN(Stochastic Seasonality) : SARIMA(Seasonal ARIMA) - (0,0,0)(0,1,1,12)</summary>
 
 ```python
 import numpy as np
@@ -543,7 +543,7 @@ plt.show()
 
 </details>
 
-<details><summary>Random Process(Black Noise = Stochastic Trend&Seasonality + Gray Noise) : SARIMA(Seasonal ARIMA) - (0,0,0)(1,1,0,12)</summary>
+<details><summary>RP-BN(Stochastic Seasonality) : SARIMA(Seasonal ARIMA) - (0,0,0)(1,1,0,12)</summary>
 
 ```python
 import numpy as np
@@ -597,7 +597,7 @@ plt.show()
 
 </details>
 
-<details><summary>Random Process(Black Noise = Stochastic Trend&Seasonality + Gray Noise) : SARIMA(Seasonal ARIMA) - (0,0,1)(0,0,1,12)</summary>
+<details><summary>RP-GN : SARIMA(Seasonal ARIMA) - (0,0,1)(0,0,1,12)</summary>
 
 ```python
 import numpy as np
@@ -645,7 +645,7 @@ plt.show()
 
 </details>
 
-<details><summary>Random Process(Black Noise = Stochastic Trend&Seasonality + Gray Noise) : SARIMA(Seasonal ARIMA) - (0,0,1)(1,0,0,12)</summary>
+<details><summary>RP-GN : SARIMA(Seasonal ARIMA) - (0,0,1)(1,0,0,12)</summary>
 
 ```python
 import numpy as np
