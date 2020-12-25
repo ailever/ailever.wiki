@@ -774,7 +774,7 @@ plt.show()
 </details>
 
 
-<details><summary>Forecasting : SARIMA(Seasonal ARIMA) Equation</summary>
+<details><summary>SARIMA(Seasonal ARIMA) Equation</summary>
 
 ```python
 import sympy
