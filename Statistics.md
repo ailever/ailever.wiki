@@ -324,7 +324,7 @@ plt.show()
 
 </details>
 
-<details><summary>Random Process(Black Noise = Stochastics Trend + Gray Noise) : ARIMA(AutoRegressive Integrated Moving Average) - (2,1,2)</summary>
+<details><summary>Random Process(Black Noise = Stochastic Trend + Gray Noise) : ARIMA(AutoRegressive Integrated Moving Average) - (2,1,2)</summary>
 
 [ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average)
 
