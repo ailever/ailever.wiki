@@ -194,7 +194,7 @@ source('ST-0000')
 - [correlation] [Pearson’s Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Spearman’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Kendall’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
-- [correlation] [Auto-Correlation Function](https://github.com/ailever/ailever/wiki/Statistics#correlation)
+- [ST-0003◆correlation] [Auto-Correlation Function](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [time series] White Noise
   - [RP-WN Gaussian White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [RP-WN Bernoulli White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
@@ -262,7 +262,7 @@ source('ST-0000')
   - Forecasting Gray Noise : ARMA(AutoRegressive Moving Average)
   - [ST-0000◇Forecasting Black Noise : ARIMA(AutoRegressive Integrated Moving Average)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [ST-0001◇Forecasting Black Noise : SARIMA(Seasonal ARIMA)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [ST-0002◆SARIMA(Seasonal ARIMA) Equation](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ST-0002◇SARIMA(Seasonal ARIMA) Equation](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - Forecasting : SARIMAX(SARIMA with exogenous variables)
 - [time series] Multi-variate Random Process
   - Random Process : VAR
