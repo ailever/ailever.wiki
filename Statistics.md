@@ -123,6 +123,51 @@ plt.show()
 
 </details>
 
+<details><summary>Auto-Correlation</summary>
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+import statsmodels.tsa.api as smt
+
+_, axes = plt.subplots(5,1, figsize=(12, 15))
+ar_params = np.array([0.5, 0.25])
+ma_params = np.array([-1, 0.6])
+ar, ma = np.r_[1, -ar_params], np.r_[1, ma_params]
+y = smt.ArmaProcess(ar, ma).generate_sample(300, burnin=50)
+
+axes[0].plot(y, 'o-')
+axes[0].grid(True)
+
+axes[1].stem(smt.ArmaProcess(ar, ma).acf(lags=40))
+axes[1].set_xlim(-1, 41)
+axes[1].set_ylim(-1.1, 1.1)
+axes[1].set_title("Theoretical autocorrelation function of an ARMA process")
+axes[1].grid(True)
+
+axes[2].stem(smt.ArmaProcess(ar, ma).pacf(lags=40))
+axes[2].set_xlim(-1, 41)
+axes[2].set_ylim(-1.1, 1.1)
+axes[2].set_title("Theoretical partial autocorrelation function of an ARMA process")
+axes[2].grid(True)
+
+smt.graphics.plot_acf(y, lags=40, ax=axes[3])
+axes[3].set_xlim(-1, 41)
+axes[3].set_ylim(-1.1, 1.1)
+axes[3].set_title("Experimental autocorrelation function of an ARMA process")
+axes[3].grid(True)
+
+smt.graphics.plot_pacf(y, lags=40, ax=axes[4])
+axes[4].set_xlim(-1, 41)
+axes[4].set_ylim(-1.1, 1.1)
+axes[4].set_title("Experimental partial autocorrelation function of an ARMA process")
+axes[4].grid(True)
+
+plt.tight_layout()
+plt.show()
+```
+
+</details>
 
 
 <br><br><br>
