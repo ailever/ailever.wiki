@@ -194,7 +194,7 @@ source('ST-0000')
 - [correlation] [Pearson’s Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Spearman’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Kendall’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
-- [correlation] [Auto-Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
+- [correlation] [Auto-Correlation Function](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [time series] White Noise
   - [RP-WN Gaussian White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [RP-WN Bernoulli White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
