@@ -123,7 +123,7 @@ plt.show()
 
 </details>
 
-<details><summary>Auto-Correlation</summary>
+<details><summary>Auto-Correlation Function</summary>
 
 ```python
 import numpy as np
