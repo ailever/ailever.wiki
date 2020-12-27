@@ -288,7 +288,8 @@ smtp.sendmail(id, to, msg.as_string())
 <details><summary>Dataset Links</summary>
 
 - [List of datasets for machine-learning research](https://en.wikipedia.org/wiki/List_of_datasets_for_machine-learning_research)
-- 
+- [statsmodels datasets](https://www.statsmodels.org/devel/datasets/index.html)
+- [scikit-learn datasets](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.datasets)
 
 </details>
 
