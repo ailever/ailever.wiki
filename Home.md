@@ -139,6 +139,7 @@ source('DL-0000')
 
 ## [Machine Learning](https://github.com/ailever/ailever/wiki/Machine-Learning)
 [scikit-learn](https://scikit-learn.org/stable/modules/classes.html)|
+[mlxtend](http://rasbt.github.io/mlxtend/)|
 ```python
 from ailever.utils import source
 source('ML-0000')
