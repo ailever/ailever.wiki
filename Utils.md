@@ -289,7 +289,29 @@ smtp.sendmail(id, to, msg.as_string())
 
 - [List of datasets for machine-learning research](https://en.wikipedia.org/wiki/List_of_datasets_for_machine-learning_research)
 - [statsmodels datasets](https://www.statsmodels.org/devel/datasets/index.html)
+```python
+import statsmodels.api as sm
+
+sm.datasets.macrodata.load_pandas().data
+sm.datasets.sunspots.load_pandas().data
+```
 - [scikit-learn datasets](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.datasets)
+```python
+import numpy as np
+from sklearn.datasets import load_boston
+from sklearn.datasets import load_breast_cancer
+from sklearn.datasets import load_diabetes
+from sklearn.datasets import load_digits
+from sklearn.datasets import load_iris
+from sklearn.datasets import load_wine
+
+X, y = load_boston(return_X_y=True); print(X.shape, y.shape); y = y.reshape(506,1); np.savetxt('boston_data.csv', np.hstack((X,y)))
+X, y = load_breast_cancer(return_X_y=True); print(X.shape, y.shape); y = y.reshape(569,1); np.savetxt('breast_cancer_data.csv', np.hstack((X,y)))
+X, y = load_diabetes(return_X_y=True); print(X.shape, y.shape); y = y.reshape(442,1); np.savetxt('diabetes_data.csv', np.hstack((X,y)))
+X, y = load_digits(return_X_y=True); print(X.shape, y.shape); y = y.reshape(1797,1); np.savetxt('digits_data.csv', np.hstack((X,y)))
+X, y = load_iris(return_X_y=True); print(X.shape, y.shape); y = y.reshape(150,1); np.savetxt('iris_data.csv', np.hstack((X,y)))
+X, y = load_wine(return_X_y=True); print(X.shape, y.shape); y = y.reshape(178,1); np.savetxt('wine_data.csv', np.hstack((X,y)))
+```
 
 </details>
 
