@@ -200,17 +200,6 @@ source('ST-0000')
 - [time series] White Noise
   - [RP-WN Gaussian White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [RP-WN Bernoulli White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-- [time series] Exponential Smoothing
-  - [TS( N,N) : Simple Exponential Smoothing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - TS( A,N) : Holt Linear Method
-  - TS(Ad,N) : Additive Damped Trend Method
-  - TS( A,A) : Additive Holt-Winters' Method
-  - TS( A,M) : Multiplicative Holt-Winters' Method
-  - TS(Ad,M) : Holt-Winters Damped Method
-  - ETS(A,N,N) : Simple Exponential Smoothing with Additive Errors
-  - ETS(M,N,N) : Simple Exponential Smoothing with Multiplicative Errors
-  - ETS(A,A,N) : Holt’s Linear Method with Additive Errors
-  - ETS(M,A,N) : Holt’s Linear Method with Multiplicative Errors
 - [time series] SARIMAX
   - [RP-GN : MA(Moving Average) - (5)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [RP-GN : AR(AutoRegressive) - (5)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
@@ -272,6 +261,17 @@ source('ST-0000')
   - [IRP(Impulse Response Precursor) through VAR](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [Granger Causality](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [Cointegration](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+- [time series] Exponential Smoothing
+  - [TS( N,N) : Simple Exponential Smoothing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - TS( A,N) : Holt Linear Method
+  - TS(Ad,N) : Additive Damped Trend Method
+  - TS( A,A) : Additive Holt-Winters' Method
+  - TS( A,M) : Multiplicative Holt-Winters' Method
+  - TS(Ad,M) : Holt-Winters Damped Method
+  - ETS(A,N,N) : Simple Exponential Smoothing with Additive Errors
+  - ETS(M,N,N) : Simple Exponential Smoothing with Multiplicative Errors
+  - ETS(A,A,N) : Holt’s Linear Method with Additive Errors
+  - ETS(M,A,N) : Holt’s Linear Method with Multiplicative Errors
 - [time series] Non-Linear Random Process
   - Dynamics Linear Model
   - Local Level Model
