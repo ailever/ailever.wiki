@@ -267,7 +267,8 @@ source('ST-0000')
   - Forecasting : SARIMAX(SARIMA with exogenous variables)
 - [time series] Multi-variate Random Process
   - [RP : VAR(Vector AutoRegression)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - Forecasting : VAR/IRP
+  - Forecasting Gray Noise : VAR(Vector AutoRegression)
+  - [IRP(Impulse Response Precursor) through VAR](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - Granger Causality
   - Cointegration
 - [time series] Non-Linear Random Process
