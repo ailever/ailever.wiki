@@ -269,7 +269,7 @@ source('ST-0000')
   - [RP : VAR(Vector AutoRegression)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - Forecasting Gray Noise : VAR(Vector AutoRegression)
   - [IRP(Impulse Response Precursor) through VAR](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - Granger Causality
+  - [Granger Causality](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - Cointegration
 - [time series] Non-Linear Random Process
   - Dynamics Linear Model
