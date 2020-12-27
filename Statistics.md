@@ -1276,7 +1276,7 @@ for t, noise in enumerate(white_noise):
     deterministic_season = -10*np.cos(2*(2*np.pi)*t/(30)) + 10*np.cos(1*(2*np.pi)*t/(30)) + 1*np.cos(0*(2*np.pi)*t/(30))
 
     schtochastic_trend = 0*time_series[t-1] + 0*white_noise[t-1]
-    schtochastic_season = 1*time_series[t-30] + 0*white_noise[t-30]
+    schtochastic_season = 0*time_series[t-30] + 0*white_noise[t-30]
 
     deterministic_term = 1*deterministic_trend + 1*deterministic_season
     schtochastic_term = 1*schtochastic_trend + 1*schtochastic_season
@@ -1313,7 +1313,7 @@ def fourier_series(x, f, n=0):
 
 x_, y_ = variables('x, y')
 w_, = parameters('w')
-model_dict = {y_: fourier_series(x_, f=w_, n=3)}; print(model_dict)
+model_dict = {y_: fourier_series(x_, f=w_, n=5)}; print(model_dict)
 
 X = np.arange(len(y)); Y = time_series
 fit = Fit(model_dict, x=X, y=Y); # Define a Fit object for this model and data
@@ -1346,7 +1346,7 @@ def polynomial(x, coef):
     for i in range(degree+1):
         value += coef[i]*x**(degree-i)
     return value
-season = 30; degree = 2
+season = 15; degree = 2
 X = np.arange(len(y))
 X_ = X%season
 Y = y
