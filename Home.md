@@ -266,7 +266,7 @@ source('ST-0000')
   - [ST-0002◇SARIMA(Seasonal ARIMA) Equation](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - Forecasting : SARIMAX(SARIMA with exogenous variables)
 - [time series] Multi-variate Random Process
-  - [Random Process : VAR](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [RP : VAR](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - Forecasting : VAR/IRP
   - Granger Causality
   - Cointegration
