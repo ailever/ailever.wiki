@@ -742,7 +742,7 @@ plt.show()
 
 </details>
 
-<details><summary>RP: VAR</summary>
+<details><summary>RP: VAR(Vector AutoRegression)</summary>
 
 ```python
 import numpy as np
