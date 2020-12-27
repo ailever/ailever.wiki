@@ -1,5 +1,5 @@
 [arima](https://people.duke.edu/~rnau/411arim.htm)|
-
+[otexts](https://otexts.com/fppkr/)|
 <details><summary>Statistics</summary>
 
 ```python
