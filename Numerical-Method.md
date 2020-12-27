@@ -9,14 +9,36 @@
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [fitting]
 
-<details><summary>Fourier Series Fitting</summary>
+<details><summary>Taylor Series Fitting</summary>
 
 ```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+def taylor_series(x, coef):
+    degree = len(coef) - 1
+    value = 0
+    for i in range(degree+1):
+        value += coef[i]*x**(degree-i)
+    return value
+
+xdata = np.linspace(-3, 3, 100)
+ydata = xdata**3
+
+degree = 3
+coef = np.polyfit(xdata, ydata, degree); print(f'Coefficients: {coef}')
+
+# Plot the result
+plt.plot(xdata, ydata)
+plt.plot(xdata, polynomial(xdata, coef), ':')
+plt.xlabel('x')
+plt.ylabel('y')
+plt.show()
 ```
 
 </details>
 
-<details><summary>Taylor Series Fitting</summary>
+<details><summary>Fourier Series Fitting</summary>
 
 ```python
 from symfit import parameters, variables, sin, cos, Fit
