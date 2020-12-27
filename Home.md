@@ -183,6 +183,7 @@ source('ML-0000')
 ## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)
 [numpy](https://numpy.org/doc/stable/contents.html)|
 [scipy](https://docs.scipy.org/doc/scipy/reference/)|
+[symfit](https://symfit.readthedocs.io/en/stable/index.html)|
 [statsmodels](https://www.statsmodels.org/devel/api.html)|
 [arch](https://arch.readthedocs.io/en/latest/api.html)|
 [quantecon](https://quantecon.org/)|
@@ -347,6 +348,7 @@ source('ST-0000')
 ## [Numerical Method](https://github.com/ailever/ailever/wiki/Numerical-Method)
 [FEniCS](https://fenicsproject.org/)|
 [scipy](https://docs.scipy.org/doc/scipy/reference/)|
+[symfit](https://symfit.readthedocs.io/en/stable/index.html)|
 ```python
 from ailever.utils import source
 source('NM-0000')
