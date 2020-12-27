@@ -1457,11 +1457,11 @@ import statsmodels.api as sm
 # Vector Form : Y_t = c + A1*Y_t-1 + A2*Y_t-2 + e
 c = np.array([5,
               3]) # intercept
-A1 = np.array([[ 0.2,0],
+A1 = np.array([[ 0.2,  0],
                [-1.1,1.1]])
 A = np.array([A1])
-var_e = np.array([[1, 0.8],
-                  [0.8, 2]]) # sigma_u
+var_e = np.array([[  1, 0.8],
+                  [0.8,   2]]) # sigma_u
 
 # VARProcess
 fit = statsmodels.tsa.vector_ar.var_model.VARProcess(A, c, var_e)
