@@ -1436,6 +1436,11 @@ fit = statsmodels.tsa.vector_ar.var_model.VARProcess(A, c, var_e)
 samples = statsmodels.tsa.vector_ar.util.varsim(fit.coefs, fit.intercept, fit.sigma_u, steps=100)
 fit = sm.tsa.VAR(samples).fit()
 fit.irf(10).plot()
+
+# Residual Analysis
+fit.plot_acorr()
+plt.tight_layout()
+plt.show()
 ```
 
 </details>
