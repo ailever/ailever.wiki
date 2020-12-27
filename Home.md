@@ -201,7 +201,7 @@ source('ST-0000')
   - [RP-WN Gaussian White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [RP-WN Bernoulli White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
 - [time series] Exponential Smoothing
-  - TS( N,N) : Simple Exponential Smoothing
+  - [TS( N,N) : Simple Exponential Smoothing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - TS( A,N) : Holt Linear Method
   - TS(Ad,N) : Additive Damped Trend Method
   - TS( A,A) : Additive Holt-Winters' Method
