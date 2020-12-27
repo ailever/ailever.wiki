@@ -353,6 +353,8 @@ source('ST-0000')
 from ailever.utils import source
 source('NM-0000')
 ```
+- [fitting] [Fourier Series Fitting](https://github.com/ailever/ailever/wiki/Numerical-Method#fitting)
+- [fitting] [Taylor Series Fitting](https://github.com/ailever/ailever/wiki/Numerical-Method#fitting)
 - [Optimize] 
 - [linear algebra] [LU Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
 - [linear algebra] [QR Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
