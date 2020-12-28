@@ -311,6 +311,27 @@ from sympy import Matrix, MatrixSymbol
 
 E = {}
 def P(Expressions, order=None):
+    """
+    E = {}
+
+    E[0] = ~
+    E[1] = ~
+    ...
+
+    P(E)
+    P(E, 6)
+    P(E, (3,4))
+    P(E, (3,))
+    """
+    if isinstance(order, tuple):
+        if len(order) != 1:
+            for i in order:
+                print(f'- E[{i}] > {Expressions[i]}')
+            print(f'\n * E[{len(Expressions)-1}] Expression > {Expressions[len(Expressions)-1]}')
+            return Expressions[len(Expressions)-1]
+        else:
+            print(f'\n * E[{order[0]}] Expression > {Expressions[order[0]]}')
+            return Expressions[order[0]]
     for i, expr in Expressions.items():
         if order:
             if i == order or i == order + 1:
@@ -325,12 +346,10 @@ def P(Expressions, order=None):
 
     if order:
         expr = Expressions[order]
-        print()
-        print(f' * E[{order}] Expression > ')
+        print(f'\n * E[{order}] Expression > {expr}')
         return expr
     else:
-        print()
-        print(f' * E[{i}] Expression > ')
+        print(f'\n * E[{i}] Expression > {expr}')
         return expr
 
 X = MatrixSymbol('X',n,n)
