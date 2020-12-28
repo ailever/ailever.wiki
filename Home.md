@@ -373,6 +373,7 @@ source('NM-0000')
 - [PDE] Finite difference method
 - [PDE] Finite element method
 - [PDE] Finite volume method
+- [symbolic computing] [Mathematical Formula Expression](https://github.com/ailever/ailever/wiki/Numerical-Method#symbolic-computing)
 - [symbolic computing] [Matrix](https://github.com/ailever/ailever/wiki/Numerical-Method#symbolic-computing)
 - [symbolic computing] [Polynomial](https://github.com/ailever/ailever/wiki/Numerical-Method#symbolic-computing)
 
