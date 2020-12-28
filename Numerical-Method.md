@@ -83,6 +83,21 @@ plt.show()
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [linear algebra]
 
+<details><summary>Inverse Matrix</summary>
+
+```python
+import numpy as np
+from numpy import linalg
+
+x = np.array([[1,2],
+              [2,3]]) 
+inv_x = np.linalg.inv(x) 
+
+x@inv_x
+```
+
+</details>
+
 
 
 <details><summary>LU Decomposition</summary>
