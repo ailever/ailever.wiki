@@ -301,6 +301,7 @@ source('ST-0000')
   - [Deseasonalizing : with Differencing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [Deseasonalizing : with Modeling](https://github.com/ailever/ailever/wiki/Statistics#time-series)
 - [regression] Linear Regression
+  - [Numerical solution](https://github.com/ailever/ailever/wiki/Statistics#regression)
   - [Analytic solution](https://github.com/ailever/ailever/wiki/Statistics#regression)
   - [Solution via QR Decomposition](https://github.com/ailever/ailever/wiki/Statistics#regression)
   - [Solution via truncated SVD](https://github.com/ailever/ailever/wiki/Statistics#regression)
