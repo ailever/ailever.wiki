@@ -310,8 +310,11 @@ from sympy.abc import n
 from sympy import Matrix, MatrixSymbol
 
 E = {}
-def P(Expressions):
+def P(Expressions, order=None):
     for i, expr in Expressions.items():
+        if order:
+            if i == order or i == order + 1:
+                print('*', '---'*20, '*')
         if i == len(Expressions) - 1:
             print('---'*10)
         print(f'E[{i}] : {expr}')
@@ -319,9 +322,16 @@ def P(Expressions):
             print(f' - args[{j}] :', arg)
             for k, arg in enumerate(arg.args):
                 print(f'   - args[{k}] :', arg)
-    print()
-    print(f' * E[{i}] Expression > ')
-    return expr
+
+    if order:
+        expr = Expressions[order]
+        print()
+        print(f' * E[{order}] Expression > ')
+        return expr
+    else:
+        print()
+        print(f' * E[{i}] Expression > ')
+        return expr
 
 X = MatrixSymbol('X',n,n)
 b = MatrixSymbol('b',n,1)
