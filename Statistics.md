@@ -2400,8 +2400,14 @@ plt.show()
 
 </details>
 
+<br><br><br>
+
+***
 
 
+
+<!-- ---------------------------------------------------------------------------------------------------------------------------- -->
+# [estimation theory]
 
 <details><summary>Tolerance Interval : Confidence + Coverage(proportion)</summary>
 
@@ -2533,6 +2539,33 @@ plt.errorbar(x[0], yhat[0], yerr=interval, color='black', fmt='o')
 ```
 
 </details>
+
+
+<details><summary>Density Estimation</summary>
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+RV = np.linspace(-3,3,1000)
+samples = np.random.normal(size=100)
+sigma = 1
+f = lambda x,y : np.exp(-(x-y)**2/sigma**2)
+
+Y = []
+for rv in RV: # 1000
+    y_ = []
+    for sample in samples:
+        y = f(rv, sample)
+        y_.append(y)
+    Y.append(np.sum(y_))
+
+plt.plot(X,Y/sum(Y))
+plt.grid()
+```
+
+</details>
+
 
 
 <br><br><br>
