@@ -1919,6 +1919,7 @@ X_ = sm.add_constant(X, has_constant='add')
 model = sm.OLS(Y,X_).fit()
 plt.plot(time_series)
 plt.plot(model.predict(X_))
+plt.plot(model.params[1]*X+ model.params[0], ls='--')
 ```
 
 </details>
