@@ -312,9 +312,9 @@ from sympy import Matrix, MatrixSymbol
 E = {}
 def P(Expressions):
     for i, expr in Expressions.items():
-        print(f'E[{i}] : {expr}')
         if i == len(Expressions) - 1:
             print('---'*10)
+        print(f'E[{i}] : {expr}')
         for j, arg in enumerate(expr.args):
             print(f' - args[{j}] :', arg)
             for k, arg in enumerate(arg.args):
