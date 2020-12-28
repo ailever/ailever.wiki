@@ -318,7 +318,7 @@ def P(Expressions):
             for k, arg in enumerate(arg.args):
                 print(f'   - args[{k}] :', arg)
     print()
-    print(' * E[i] Expression > ')
+    print(f' * E[{i}] Expression > ')
     return expr
 
 X = MatrixSymbol('X',n,n)
