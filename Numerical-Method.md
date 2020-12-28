@@ -303,6 +303,22 @@ plt.show()
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [symbolic computing]
 
+<details><summary>Define Symbols</summary>
+
+```python
+import sympy
+from sympy.abc import i,j,k
+from sympy import MatrixSymbol
+
+x = sympy.Symbol('x')
+z = sympy.symbols('y, z')
+c = sympy.symbols('c_0:5')
+M = MatrixSymbol('M', i, j)
+```
+
+</details>
+
+
 <details><summary>Mathematical Formula Expression</summary>
 
 ```python
@@ -370,14 +386,19 @@ P(E)
 <details><summary>Matrix</summary>
 
 ```python
-from sympy.abc import i,j,k, n
-from sympy import Matrix, MatrixSymbol
+from sympy.abc import n
+from sympy import Matrix, MatrixSymbol, FunctionMatrix, Lambda
 
 X = MatrixSymbol('X',n,n)
 b = MatrixSymbol('b',n,1)
 y = MatrixSymbol('y',n,1)
 
 Matrix(X.subs(n, 5)).applyfunc(lambda x: x**2)
+
+
+i,j,k,l = sympy.symbols('i,j,k,l')
+M = sympy.FunctionMatrix(i,j, Lambda((k,l), k+l))
+M.subs(i, 3).subs(j, 2).as_explicit()
 ```
 
 </details>
