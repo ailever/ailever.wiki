@@ -335,10 +335,11 @@ source('ST-0000')
   - Jarque–Bera test
   - Pearson's chi-squared test
   - [D'Agostino's K-squared test](https://github.com/ailever/ailever/wiki/Statistics#theory)
-- [theory] Interval Estimation
-  - [Tolerance intervals](https://github.com/ailever/ailever/wiki/Statistics#theory)
-  - [Confidence intervals](https://github.com/ailever/ailever/wiki/Statistics#theory)
-  - [Prediction intervals](https://github.com/ailever/ailever/wiki/Statistics#theory)
+- [estimation] Interval Estimation
+  - [Tolerance intervals](https://github.com/ailever/ailever/wiki/Statistics#estimation)
+  - [Confidence intervals](https://github.com/ailever/ailever/wiki/Statistics#estimation)
+  - [Prediction intervals](https://github.com/ailever/ailever/wiki/Statistics#estimation)
+- [estimation] [Density Estimation](https://github.com/ailever/ailever/wiki/Statistics#estimation)
 - [stochastic processes] Hidden Markov model
 - [stochastic processes] Markov process
 - [stochastic processes] Gaussian process
