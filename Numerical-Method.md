@@ -397,7 +397,7 @@ Matrix(X.subs(n, 5)).applyfunc(lambda x: x**2)
 
 
 i,j,k,l = sympy.symbols('i,j,k,l')
-M = sympy.FunctionMatrix(i,j, Lambda((k,l), k+l))
+M = FunctionMatrix(i,j, 'lambda k,l : k+l')   #M = FunctionMatrix(i,j, Lambda((k,l), k+l))
 M.subs(i, 3).subs(j, 2).as_explicit()
 ```
 
