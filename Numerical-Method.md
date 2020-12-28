@@ -303,6 +303,23 @@ plt.show()
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [symbolic computing]
 
+<details><summary>Matrix</summary>
+
+```python
+from sympy.abc import i,j,k, n
+from sympy import Matrix, MatrixSymbol
+
+X = MatrixSymbol('X',n,n)
+b = MatrixSymbol('b',n,1)
+y = MatrixSymbol('y',n,1)
+
+Matrix(X.subs(n, 5))
+```
+
+</details>
+
+
+
 
 <br><br><br>
 
