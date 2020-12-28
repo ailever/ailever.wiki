@@ -262,16 +262,16 @@ source('ST-0000')
   - [Granger Causality](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [Cointegration](https://github.com/ailever/ailever/wiki/Statistics#time-series)
 - [time series] Exponential Smoothing
-  - [TS( N,N) : Simple Exponential Smoothing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - TS( A,N) : Holt Linear Method
-  - TS(Ad,N) : Additive Damped Trend Method
-  - TS( A,A) : Additive Holt-Winters' Method
-  - TS( A,M) : Multiplicative Holt-Winters' Method
-  - TS(Ad,M) : Holt-Winters Damped Method
-  - ETS(A,N,N) : Simple Exponential Smoothing with Additive Errors
-  - ETS(M,N,N) : Simple Exponential Smoothing with Multiplicative Errors
-  - ETS(A,A,N) : Holt’s Linear Method with Additive Errors
-  - ETS(M,A,N) : Holt’s Linear Method with Multiplicative Errors
+  - [Forecasting Deterministic Components : TS( N,N) - Simple Exponential Smoothing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting Deterministic Components : TS( A,N) - Holt Linear Method](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting Deterministic Components : TS(Ad,N) - Additive Damped Trend Method](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting Deterministic Components : TS( A,A) - Additive Holt-Winters' Method](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting Deterministic Components : TS( A,M) - Multiplicative Holt-Winters' Method](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting Deterministic Components : TS(Ad,M) - Holt-Winters Damped Method](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting Deterministic Components : ETS(A,N,N) - Simple Exponential Smoothing with Additive Errors](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting Deterministic Components : ETS(M,N,N) - Simple Exponential Smoothing with Multiplicative Errors](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting Deterministic Components : ETS(A,A,N) - Holt’s Linear Method with Additive Errors](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [Forecasting Deterministic Components : ETS(M,A,N) - Holt’s Linear Method with Multiplicative Errors](https://github.com/ailever/ailever/wiki/Statistics#time-series)
 - [time series] Non-Linear Random Process
   - Dynamics Linear Model
   - Local Level Model
