@@ -352,6 +352,7 @@ source('ST-0000')
 ## [Numerical Method](https://github.com/ailever/ailever/wiki/Numerical-Method)
 [FEniCS](https://fenicsproject.org/)|
 [scipy](https://docs.scipy.org/doc/scipy/reference/)|
+[sympy](https://docs.sympy.org/latest/py-modindex.html)|
 [symfit](https://symfit.readthedocs.io/en/stable/index.html)|
 ```python
 from ailever.utils import source
