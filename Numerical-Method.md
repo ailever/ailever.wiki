@@ -303,6 +303,39 @@ plt.show()
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [symbolic computing]
 
+<details><summary>Mathematical Formula Expression</summary>
+
+```python
+from sympy.abc import n
+from sympy import Matrix, MatrixSymbol
+
+E = {}
+def P(Expressions):
+    for i, expr in Expressions.items():
+        print(f'E[{i}] : {expr}')
+        for j, arg in enumerate(expr.args):
+            print(f' - args[{j}] :', arg)
+            for k, arg in enumerate(arg.args):
+                print(f'   - args[{k}] :', arg)
+    print()
+    print(' * E[i] Expression > ')
+    return expr
+
+X = MatrixSymbol('X',n,n)
+b = MatrixSymbol('b',n,1)
+y = MatrixSymbol('y',n,1)
+
+e = y - X*b
+E[0] = (e.T@e).diff(b)
+E[1] = E[0].expand()
+E[2] = -E[1].args[0] - E[1].args[1]
+
+P(E)
+```
+
+</details>
+
+
 <details><summary>Matrix</summary>
 
 ```python
