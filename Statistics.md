@@ -1521,6 +1521,10 @@ forecast.plot(marker='o', color='blue')
 
 plt.legend()
 plt.show()
+
+# [smt.SimpleExpSmoothing]
+# initialization_method :(str) None, ‘estimated’, ‘heuristic’, ‘legacy-heuristic’, ‘known’
+# initial_level:(float)
 ```
 
 </details>
@@ -1545,6 +1549,13 @@ forecast.plot(marker='o', color='blue')
 
 plt.legend()
 plt.show()
+
+# [smt.Holt]
+# exponential :(bool)
+# damped_trend :(bool)
+# initialization_method :(str) None, ‘estimated’, ‘heuristic’, ‘legacy-heuristic’, ‘known’
+# initial_level :(float)
+# initial_trend :(float)
 ```
 
 </details>
@@ -1569,6 +1580,13 @@ forecast.plot(marker='o', color='blue')
 
 plt.legend()
 plt.show()
+
+# [smt.Holt]
+# exponential :(bool)
+# damped_trend :(bool)
+# initialization_method :(str) None, ‘estimated’, ‘heuristic’, ‘legacy-heuristic’, ‘known’
+# initial_level :(float)
+# initial_trend :(float)
 ```
 
 </details>
@@ -1600,14 +1618,14 @@ plt.show()
 # damped_trend :(bool) 
 # seasonal :(str) “add”, “mul”, “additive”, “multiplicative”, None
 # initialization_method :(str) None, ‘estimated’, ‘heuristic’, ‘legacy-heuristic’, ‘known’
-# initial_level : (float)
-# initial_trend : (float)
-# initial_seasonal : (array_like)
+# initial_level :(float)
+# initial_trend :(float)
+# initial_seasonal :(array_like)
 # use_boxcox : {True, False, ‘log’, float}
-# bounds : (dict)[str, tuple[float, float]]
-# dates : (array_like) of datetime
-# freq : (str) ‘B’, ‘D’, ‘W’, ‘M’, ‘A’, or ‘Q’
-# missing : (str)  ‘none’, ‘drop’, and ‘raise’
+# bounds :(dict)[str, tuple[float, float]]
+# dates :(array_like) of datetime
+# freq :(str) ‘B’, ‘D’, ‘W’, ‘M’, ‘A’, or ‘Q’
+# missing :(str)  ‘none’, ‘drop’, and ‘raise’
 ```
 
 </details>
