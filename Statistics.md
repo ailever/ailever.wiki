@@ -1513,7 +1513,7 @@ import matplotlib.pyplot as plt
 target = sm.datasets.sunspots.load_pandas().data['SUNACTIVITY']
 target.plot(marker='o', color='black', legend=True, figsize=(12,5))
 
-# Simple Exponential Smoothing
+# TS(N,N) : Simple Exponential Smoothing
 model = smt.SimpleExpSmoothing(target).fit(smoothing_level=0.9, optimized=False)
 model.fittedvalues.plot(style='--',  color='blue', label=r'$\alpha=%s$'%model.model.params['smoothing_level'])
 forecast = model.forecast(24).rename(r'$\alpha=%s$'%model.model.params['smoothing_level'])
@@ -1678,7 +1678,7 @@ import matplotlib.pyplot as plt
 target = sm.datasets.sunspots.load_pandas().data['SUNACTIVITY'] + 10
 target.plot(marker='o', color='black', legend=True, figsize=(12,5)) 
 
-# Holt-Winter's TS(A,A)
+# Holt-Winter's TS(Ad,M)
 model = smt.ExponentialSmoothing(target, seasonal_periods=24, trend='add', seasonal='mul', damped_trend=True).fit(use_boxcox=True)
 model.fittedvalues.plot(style='--',  color='blue', label=r'$\alpha=%s$'%model.model.params['smoothing_level'])
 forecast = model.forecast(24).rename(r'$\alpha=%s$'%model.model.params['smoothing_level'])
