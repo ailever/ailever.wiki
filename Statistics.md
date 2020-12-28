@@ -778,7 +778,7 @@ samples
 
 
 
-<details><summary>Forecasting : ARIMA(AutoRegressive Integrated Moving Average)</summary>
+<details><summary>Forecasting Black Noise : ARIMA(AutoRegressive Integrated Moving Average)</summary>
 
 ```python
 import numpy as np
@@ -816,7 +816,7 @@ plt.show()
 
 </details>
 
-<details><summary>Forecasting : SARIMA(Seasonal ARIMA)</summary>
+<details><summary>Forecasting Black Noise : SARIMA(Seasonal ARIMA)</summary>
 
 ```python
 import numpy as np
