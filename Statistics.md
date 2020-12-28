@@ -778,7 +778,7 @@ samples
 
 
 
-<details><summary>Forecasting Black Noise : ARIMA(AutoRegressive Integrated Moving Average)</summary>
+<details><summary>FSC(Black Noise) : ARIMA(AutoRegressive Integrated Moving Average)</summary>
 
 ```python
 import numpy as np
@@ -816,7 +816,7 @@ plt.show()
 
 </details>
 
-<details><summary>Forecasting Black Noise : SARIMA(Seasonal ARIMA)</summary>
+<details><summary>FSC(Black Noise) : SARIMA(Seasonal ARIMA)</summary>
 
 ```python
 import numpy as np
@@ -1502,7 +1502,7 @@ else:
 </details>
 
 
-<details><summary>Forecasting Deterministic Components : TS( N,N) - Simple Exponential Smoothing</summary>
+<details><summary>FDC : TS( N,N) - Simple Exponential Smoothing</summary>
 
 ```python
 import statsmodels.api as sm
@@ -1530,7 +1530,7 @@ plt.show()
 </details>
 
 
-<details><summary>Forecasting Deterministic Components : TS( A,N) - Holt Linear Method</summary>
+<details><summary>FDC : TS( A,N) - Holt Linear Method</summary>
 
 ```python
 import statsmodels.api as sm
@@ -1561,7 +1561,7 @@ plt.show()
 </details>
 
 
-<details><summary>Forecasting Deterministic Components : TS(Ad,N) - Additive Damped Trend Method</summary>
+<details><summary>FDC : TS(Ad,N) - Additive Damped Trend Method</summary>
 
 ```python
 import statsmodels.api as sm
@@ -1593,7 +1593,7 @@ plt.show()
 
 
 
-<details><summary>Forecasting Deterministic Components : TS( A,A) - Additive Holt-Winters' Method</summary>
+<details><summary>FDC : TS( A,A) - Additive Holt-Winters' Method</summary>
 
 ```python
 import statsmodels.api as sm
@@ -1630,7 +1630,7 @@ plt.show()
 
 </details>
 
-<details><summary>Forecasting Deterministic Components : TS( A,M) - Multiplicative Holt-Winters' Method</summary>
+<details><summary>FDC : TS( A,M) - Multiplicative Holt-Winters' Method</summary>
 
 ```python
 import statsmodels.api as sm
@@ -1667,7 +1667,7 @@ plt.show()
 
 </details>
 
-<details><summary>Forecasting Deterministic Components : TS(Ad,M) - Holt-Winters Damped Method</summary>
+<details><summary>FDC : TS(Ad,M) - Holt-Winters Damped Method</summary>
 
 ```python
 import statsmodels.api as sm
@@ -1704,7 +1704,7 @@ plt.show()
 
 </details>
 
-<details><summary>Forecasting Deterministic Components : ETS(A,N,N) - Simple Exponential Smoothing with Additive Errors</summary>
+<details><summary>FDC : ETS(A,N,N) - Simple Exponential Smoothing with Additive Errors</summary>
 
 ```python
 import statsmodels.api as sm
@@ -1750,7 +1750,7 @@ plt.show()
 
 </details>
 
-<details><summary>Forecasting Deterministic Components : ETS(M,N,N) - Simple Exponential Smoothing with Multiplicative Errors</summary>
+<details><summary>FDC : ETS(M,N,N) - Simple Exponential Smoothing with Multiplicative Errors</summary>
 
 ```python
 import statsmodels.api as sm
@@ -1796,7 +1796,7 @@ plt.show()
 
 </details>
 
-<details><summary>Forecasting Deterministic Components : ETS(A,A,N) - Holt’s Linear Method with Additive Errors</summary>
+<details><summary>FDC : ETS(A,A,N) - Holt’s Linear Method with Additive Errors</summary>
 
 ```python
 import statsmodels.api as sm
@@ -1842,7 +1842,7 @@ plt.show()
 
 </details>
 
-<details><summary>Forecasting Deterministic Components : ETS(M,A,N) - Holt’s Linear Method with Multiplicative Errors</summary>
+<details><summary>FDC : ETS(M,A,N) - Holt’s Linear Method with Multiplicative Errors</summary>
 
 ```python
 import statsmodels.api as sm
