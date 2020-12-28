@@ -1900,6 +1900,30 @@ plt.show()
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [regression]
 
+
+<details><summary>Numerical solution</summary>
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+import statsmodels.api as sm
+
+white_noise = np.random.normal(size=100)
+time_series = np.zeros_like(white_noise)
+for t, noise in enumerate(white_noise):
+    time_series[t] = time_series[t-1] + noise
+
+Y = time_series
+X = np.arange(len(Y))
+X_ = sm.add_constant(X, has_constant='add')
+model = sm.OLS(Y,X_).fit()
+plt.plot(time_series)
+plt.plot(model.predict(X_))
+```
+
+</details>
+
+
 <details><summary>Analytic solution</summary>
 
 ```python
