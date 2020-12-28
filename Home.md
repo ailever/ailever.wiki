@@ -189,6 +189,7 @@ source('ML-0000')
 [arch](https://arch.readthedocs.io/en/latest/api.html)|
 [quantecon](https://quantecon.org/)|
 [hmmlearn](https://hmmlearn.readthedocs.io/en/latest/tutorial.html)|
+[pymc3](https://docs.pymc.io/api.html)|
 ```python
 from ailever.utils import source
 source('ST-0000')
