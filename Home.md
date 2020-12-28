@@ -358,7 +358,8 @@ source('NM-0000')
 ```
 - [fitting] [Fourier Series Fitting](https://github.com/ailever/ailever/wiki/Numerical-Method#fitting)
 - [fitting] [Taylor Series Fitting](https://github.com/ailever/ailever/wiki/Numerical-Method#fitting)
-- [Optimize] 
+- [Optimize]
+- [linear algebra] [Inverse Matrix](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
 - [linear algebra] [LU Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
 - [linear algebra] [QR Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
 - [linear algebra] [Cholesky Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
