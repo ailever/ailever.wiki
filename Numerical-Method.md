@@ -377,7 +377,7 @@ X = MatrixSymbol('X',n,n)
 b = MatrixSymbol('b',n,1)
 y = MatrixSymbol('y',n,1)
 
-Matrix(X.subs(n, 5))
+Matrix(X.subs(n, 5)).applyfunc(lambda x: x**2)
 ```
 
 </details>
