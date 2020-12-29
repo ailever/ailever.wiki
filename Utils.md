@@ -4,6 +4,7 @@
 [phantomjs driver](https://phantomjs.org/download.html)|
 [css-selector](https://www.w3schools.com/cssref/css_selectors.asp)|
 [dash-urls](https://dash.plotly.com/urls)|
+[plotly community](https://community.plotly.com/top)|
 
 <details><summary>Utils</summary>
 
