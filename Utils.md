@@ -1444,6 +1444,8 @@ def display_value(value):
 
 <details><summary>dash : Card Grid</summary>
 
+![image](https://user-images.githubusercontent.com/52376448/103294757-cf811f00-4a35-11eb-8058-5e41181a8609.png)
+
 ```python
 import dash
 import dash_bootstrap_components as dbc
