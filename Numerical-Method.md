@@ -232,7 +232,7 @@ print(eigen_values[2]*eigen_vectors[:,2])    # right-side
 
 
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
-# [Numerical Methods for Ordinary Differential Equations]
+# [ordinary differential equation]
 
 <details><summary>Euler Method</summary>
 
@@ -292,7 +292,7 @@ plt.show()
 
 
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
-# [Numerical Methods for Partial Differential Equations]
+# [partial differential equation]
 
 <br><br><br>
 
