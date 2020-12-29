@@ -1901,7 +1901,7 @@ plt.show()
 # [regression]
 
 
-<details><summary>Numerical solution</summary>
+<details><summary>Analytic solution : statsmodels</summary>
 
 ```python
 import numpy as np
@@ -1925,7 +1925,7 @@ plt.plot(model.params[1]*X+ model.params[0], ls='--')
 </details>
 
 
-<details><summary>Analytic solution</summary>
+<details><summary>Analytic solution : numpy</summary>
 
 ```python
 import numpy as np
@@ -1938,14 +1938,15 @@ data = np.array([[0.05, 0.12],
                  [0.42, 0.38],
                  [0.5, 0.49]])
 
-X, y = data[:,0], data[:,1]
-X = X.reshape((len(X), 1))
+x, y = data[:,0], data[:,1]
+bias = np.ones_like(x)
+X = np.c_[bias, x]
 
 b = linalg.inv(X.T@X) @ X.T @ y
 yhat = X@b
 
-plt.scatter(X, y)
-plt.plot(X, yhat, color='red')
+plt.scatter(x, y)
+plt.plot(x, yhat, color='red')
 plt.show()
 ```
 
