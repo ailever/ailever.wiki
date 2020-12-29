@@ -616,52 +616,6 @@ if __name__ == '__main__':
 </details>
 
 
-<details><summary>Dash Template - Raw : Card Grid</summary>
-
-```python
-import dash
-import dash_bootstrap_components as dbc
-import dash_core_components as dcc
-import dash_html_components as html
-
-app = dash.Dash(suppress_callback_exceptions=True, external_stylesheets=[dbc.themes.BOOTSTRAP])
-
-cardsets = {}
-for r in range(1,6):
-    for c in range(1,3):
-        cardsets[f"row{r}-col{c}"] = dbc.Card([dbc.CardBody(dcc.Graph(id=f'P1T2-graph-{r}-{c}')),
-                                               dbc.CardFooter(dbc.InputGroup([dbc.InputGroupAddon(dbc.Button('Submit'),
-                                                                                                  addon_type='prepend'),
-                                                                              dbc.Select(id=f'P1T2-s_name-{r}-{c}',
-                                                                                         options=[{'label':x, 'value': x} for x in range(10)])]))])
-
-app.layout = html.Div([dbc.Row([dbc.Col(cardsets['row1-col1'], width=6),
-                                dbc.Col(cardsets['row1-col2'], width=6)]),
-                       html.Br(),
-                       dbc.Row([dbc.Col(cardsets['row2-col1'], width=6),
-                                dbc.Col(cardsets['row2-col2'], width=6)]),
-                       html.Br(),
-                       dbc.Row([dbc.Col(cardsets['row3-col1'], width=6),
-                                dbc.Col(cardsets['row3-col2'], width=6)]),
-                       html.Br(),
-                       dbc.Row([dbc.Col(cardsets['row4-col1'], width=6),
-                                dbc.Col(cardsets['row4-col2'], width=6)]),
-                       html.Br(),
-                       dbc.Row([dbc.Col(cardsets['row5-col1'], width=6),
-                                dbc.Col(cardsets['row5-col2'], width=6)])])
-
-
-if __name__ == '__main__':
-    app.run_server(host="127.0.0.1", port='8050', debug=True)
-```
-
-</details>
-
-
-
-
-
-
 <details><summary>Dash Template - structure : simple project</summary>
 
 ```python
@@ -1485,6 +1439,49 @@ def display_value(value):
 
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [visualization]
+
+
+<details><summary>dash : Card Grid</summary>
+
+```python
+import dash
+import dash_bootstrap_components as dbc
+import dash_core_components as dcc
+import dash_html_components as html
+
+app = dash.Dash(suppress_callback_exceptions=True, external_stylesheets=[dbc.themes.BOOTSTRAP])
+
+cardsets = {}
+for r in range(1,6):
+    for c in range(1,3):
+        cardsets[f"row{r}-col{c}"] = dbc.Card([dbc.CardBody(dcc.Graph(id=f'P1T2-graph-{r}-{c}')),
+                                               dbc.CardFooter(dbc.InputGroup([dbc.InputGroupAddon(dbc.Button('Submit'),
+                                                                                                  addon_type='prepend'),
+                                                                              dbc.Select(id=f'P1T2-s_name-{r}-{c}',
+                                                                                         options=[{'label':x, 'value': x} for x in range(10)])]))])
+
+app.layout = html.Div([dbc.Row([dbc.Col(cardsets['row1-col1'], width=6),
+                                dbc.Col(cardsets['row1-col2'], width=6)]),
+                       html.Br(),
+                       dbc.Row([dbc.Col(cardsets['row2-col1'], width=6),
+                                dbc.Col(cardsets['row2-col2'], width=6)]),
+                       html.Br(),
+                       dbc.Row([dbc.Col(cardsets['row3-col1'], width=6),
+                                dbc.Col(cardsets['row3-col2'], width=6)]),
+                       html.Br(),
+                       dbc.Row([dbc.Col(cardsets['row4-col1'], width=6),
+                                dbc.Col(cardsets['row4-col2'], width=6)]),
+                       html.Br(),
+                       dbc.Row([dbc.Col(cardsets['row5-col1'], width=6),
+                                dbc.Col(cardsets['row5-col2'], width=6)])])
+
+
+if __name__ == '__main__':
+    app.run_server(host="127.0.0.1", port='8050', debug=True)
+```
+
+</details>
+
 
 
 <details><summary>plotly : subplots</summary>
