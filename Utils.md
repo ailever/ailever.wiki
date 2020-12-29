@@ -5,6 +5,7 @@
 [css-selector](https://www.w3schools.com/cssref/css_selectors.asp)|
 [dash-urls](https://dash.plotly.com/urls)|
 [plotly community](https://community.plotly.com/top)|
+[bootstrap theme](https://themes.getbootstrap.com/)|
 
 <details><summary>Utils</summary>
 
