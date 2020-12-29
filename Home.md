@@ -31,9 +31,9 @@ from ailever.utils import source
 source('FI-0000')
 ```
 - [finance] [Korean Stock Item Dataset : From KRX API](https://github.com/ailever/ailever/wiki/Financial-Engineering)
-- [FI-0001◇finance] [Korean Stock Real-Time Price : From KRX API](https://github.com/ailever/ailever/wiki/Financial-Engineering)
-- [FI-0002◆finance] [Korean Stock Real-Time Price (with saving .csv file) : From KRX API](https://github.com/ailever/ailever/wiki/Financial-Engineering)
-- [FI-0000◇finance] [Korean Stock Dataset : From FinanceDataReader](https://github.com/ailever/ailever/wiki/Financial-Engineering)
+- [finance◇FI-0001] [Korean Stock Real-Time Price : From KRX API](https://github.com/ailever/ailever/wiki/Financial-Engineering)
+- [finance◆FI-0002] [Korean Stock Real-Time Price (with saving .csv file) : From KRX API](https://github.com/ailever/ailever/wiki/Financial-Engineering)
+- [finance◇FI-0000] [Korean Stock Dataset : From FinanceDataReader](https://github.com/ailever/ailever/wiki/Financial-Engineering)
 - [finance] [Time Series Analysis For Stock Price](https://github.com/ailever/ailever/wiki/Financial-Engineering)
 - [finance] Momentum investing
 - [finance] Bollinger Bands
@@ -86,9 +86,9 @@ source('RL-0000')
 from ailever.utils import source
 source('DL-0000')
 ```
-- [DL-0000◇computational resource] [Directed Acyclic Graph](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
-- [DL-0001◇computational resource] [Information for Network Structure](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
-- [DL-0002◆computational resource] [Checkpoints](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
+- [computational resource◇DL-0000] [Directed Acyclic Graph](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
+- [computational resource◇DL-0001] [Information for Network Structure](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
+- [computational resource◆DL-0002] [Checkpoints](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [methodology] Normalization
   - [Batch Normalization](https://github.com/ailever/ailever/wiki/Deep-Learning#methodology)
   - Layer Normalization
@@ -197,7 +197,7 @@ source('ST-0000')
 - [correlation] [Pearson’s Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Spearman’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Kendall’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
-- [ST-0003◆correlation] [Auto-Correlation Function](https://github.com/ailever/ailever/wiki/Statistics#correlation)
+- [correlation◆ST-0003] [Auto-Correlation Function](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [time series] White Noise
   - [RP-WN Gaussian White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [RP-WN Bernoulli White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
@@ -429,17 +429,17 @@ source('UT-0000')
 - [automation] [Control : Mouse & Keyboard & Messagebox](https://github.com/ailever/ailever/wiki/Utils#automation)
 - [automation] [Email](https://github.com/ailever/ailever/wiki/Utils#automation)
 - [dataset] [Dataset Links](https://github.com/ailever/ailever/wiki/Utils#dataset)
-- [UT-0003◇dataset] [Downloader](https://github.com/ailever/ailever/wiki/Utils#dataset)
-- [UT-0002◇dataset] [Crawler : urllib](https://github.com/ailever/ailever/wiki/Utils#dataset)
-- [UT-0001◇dataset] [Crawler : requests](https://github.com/ailever/ailever/wiki/Utils#dataset)
-- [UT-0000◇dataset] [Crawler : selenium](https://github.com/ailever/ailever/wiki/Utils#dataset)
+- [dataset◇UT-0003] [Downloader](https://github.com/ailever/ailever/wiki/Utils#dataset)
+- [dataset◇UT-0002] [Crawler : urllib](https://github.com/ailever/ailever/wiki/Utils#dataset)
+- [dataset◇UT-0001] [Crawler : requests](https://github.com/ailever/ailever/wiki/Utils#dataset)
+- [dataset◇UT-0000] [Crawler : selenium](https://github.com/ailever/ailever/wiki/Utils#dataset)
 - [dataset] Crawler : scrapy
 - [container] [Query : python](https://github.com/ailever/ailever/wiki/Utils#container)
 - [container] [Query : numpy](https://github.com/ailever/ailever/wiki/Utils#container)
 - [container] [Query : pandas](https://github.com/ailever/ailever/wiki/Utils#container)
 - [container] [Query : pytorch](https://github.com/ailever/ailever/wiki/Utils#container)
 - [documentation] [Dash Template - structure : raw](https://github.com/ailever/ailever/wiki/Utils#documentation)
-- [UT-0004◆documentation] [Dash Template - structure : simple project](https://github.com/ailever/ailever/wiki/Utils#documentation)
+- [documentation◆UT-0004] [Dash Template - structure : simple project](https://github.com/ailever/ailever/wiki/Utils#documentation)
 - [visualization] [plotly : subplots](https://github.com/ailever/ailever/wiki/Utils#visualization)
 
 
