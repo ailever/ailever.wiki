@@ -369,11 +369,11 @@ source('NM-0000')
 - [linear algebra] [Eigen Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
 - [linear algebra] [Singular Value Decomposition](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
 - [linear algebra] [Eigen-Value Problems](https://github.com/ailever/ailever/wiki/Numerical-Method#linear-algebra)
-- [ODE] [Euler method](https://github.com/ailever/ailever/wiki/Numerical-Method#Numerical-Methods-for-Ordinary-Differential-Equations)
-- [ODE] [Runge–Kutta](https://github.com/ailever/ailever/wiki/Numerical-Method#Numerical-Methods-for-Ordinary-Differential-Equations)
-- [PDE] Finite difference method
-- [PDE] Finite element method
-- [PDE] Finite volume method
+- [ordinary differential equation] [Euler method](https://github.com/ailever/ailever/wiki/Numerical-Method#ordinary-differential-equations)
+- [ordinary differential equation] [Runge–Kutta](https://github.com/ailever/ailever/wiki/Numerical-Method#ordinary-differential-equations)
+- [partial differential equation] Finite difference method
+- [partial differential equation] Finite element method
+- [partial differential equation] Finite volume method
 - [symbolic computing] [Mathematical Formula Expression](https://github.com/ailever/ailever/wiki/Numerical-Method#symbolic-computing)
 - [symbolic computing] [Matrix](https://github.com/ailever/ailever/wiki/Numerical-Method#symbolic-computing)
 - [symbolic computing] [Polynomial](https://github.com/ailever/ailever/wiki/Numerical-Method#symbolic-computing)
