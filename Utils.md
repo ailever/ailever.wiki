@@ -950,16 +950,16 @@ CONTENT_STYLE["margin-left"] = "18rem"
 CONTENT_STYLE["margin-right"] = "2rem"
 CONTENT_STYLE["padding"] = "2rem 1rem"
 
-sidebar = {}
-sidebar['main'] = html.Div([html.H2(html.A("Ailever", href="/"), className="display-4"),
-                            html.Hr(),
-                            html.P("Promulgate values for a better tomorrow", className="lead"),
-                            dbc.Nav([dbc.NavLink("Page 1", href="/page-1", id="page-1-link"),
-                                     dbc.NavLink("Page 2", href="/page-2", id="page-2-link"),
-                                     dbc.NavLink("Page 3", href="/page-3", id="page-3-link")], vertical=True, pills=True)],
-                           style=SIDEBAR_STYLE)
-sidebar['content'] = html.Div(id="page-content", style=CONTENT_STYLE)
-app.layout = html.Div([dcc.Location(id="url"), sidebar['main'], sidebar['content']])
+
+sidebar = html.Div([html.H2(html.A("Ailever", href="/"), className="display-4"),
+                    html.Hr(),
+                    html.P("Promulgate values for a better tomorrow", className="lead"),
+                    dbc.Nav([dbc.NavLink("Page 1", href="/page-1", id="page-1-link"),
+                             dbc.NavLink("Page 2", href="/page-2", id="page-2-link"),
+                             dbc.NavLink("Page 3", href="/page-3", id="page-3-link")], vertical=True, pills=True)],
+                    style=SIDEBAR_STYLE)
+content = html.Div(id="page-content", style=CONTENT_STYLE)
+app.layout = html.Div([dcc.Location(id="url"), sidebar, content])
 
 navbar = {}
 navbar['page1'] = dbc.Nav([dbc.NavItem(dbc.NavLink("Page1 Menu1", id='P1M1', active=True, href="/page-1/menu-1")),
