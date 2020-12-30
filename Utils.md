@@ -914,7 +914,7 @@ layout3 = html.Div(
 
 </details>
 
-<details><summary>Dash Template - Sidebar + Navbar</summary>
+<details><summary>Dash Template - Sidebar + Topbar</summary>
 
 ```bash
 $ python app.py
@@ -961,16 +961,16 @@ sidebar = html.Div([html.H2(html.A("Ailever", href="/"), className="display-4"),
 content = html.Div(id="page-content", style=CONTENT_STYLE)
 app.layout = html.Div([dcc.Location(id="url"), sidebar, content])
 
-navbar = {}
-navbar['page1'] = dbc.Nav([dbc.NavItem(dbc.NavLink("Page1 Menu1", id='P1M1', active=True, href="/page-1/menu-1")),
+topbar = {}
+topbar['page1'] = dbc.Nav([dbc.NavItem(dbc.NavLink("Page1 Menu1", id='P1M1', active=True, href="/page-1/menu-1")),
                            dbc.NavItem(dbc.NavLink("Page1 Menu2", id='P1M2', href="/page-1/menu-2")),
                            dbc.NavItem(dbc.NavLink("Page1 Menu3", id='P1M3', disabled=True, href="/page-1/menu-3")),
                            dbc.DropdownMenu([dbc.DropdownMenuItem("Item 1"), dbc.DropdownMenuItem("Item 2")], label="Dropdown", nav=True)])
-navbar['page2'] = dbc.Nav([dbc.NavItem(dbc.NavLink("Page2 Menu1", id='P2M1', active=True, href="/page-2/menu-1")),
+topbar['page2'] = dbc.Nav([dbc.NavItem(dbc.NavLink("Page2 Menu1", id='P2M1', active=True, href="/page-2/menu-1")),
                            dbc.NavItem(dbc.NavLink("Page2 Menu2", id='P2M2', href="/page-2/menu-2")),
                            dbc.NavItem(dbc.NavLink("Page2 Menu3", id='P2M3', disabled=True, href="/page-2/menu-3")),
                            dbc.DropdownMenu([dbc.DropdownMenuItem("Item 1"), dbc.DropdownMenuItem("Item 2")], label="Dropdown", nav=True)])
-navbar['page3'] = dbc.Nav([dbc.NavItem(dbc.NavLink("Page3 Menu1", id='P3M1', active=True, href="/page-3/menu-1")),
+topbar['page3'] = dbc.Nav([dbc.NavItem(dbc.NavLink("Page3 Menu1", id='P3M1', active=True, href="/page-3/menu-1")),
                            dbc.NavItem(dbc.NavLink("Page3 Menu2", id='P3M2', href="/page-3/menu-2")),
                            dbc.NavItem(dbc.NavLink("Page3 Menu3", id='P3M3', disabled=True, href="/page-3/menu-3")),
                            dbc.DropdownMenu([dbc.DropdownMenuItem("Item 1"), dbc.DropdownMenuItem("Item 2")], label="Dropdown", nav=True)])
@@ -1006,17 +1006,17 @@ def toggle_active_links(pathname):
 def render_page_content(pathname):
     if pathname == "/" : return [contents['root']]
     elif pathname == "/page-1" : return [navbar['page1'], contents['page1-main']]
-    elif pathname == "/page-1/menu-1" : return [navbar['page1'], contents['page1-menu1']]
-    elif pathname == "/page-1/menu-2" : return [navbar['page1'], contents['page1-menu2']]
-    elif pathname == "/page-1/menu-3" : return [navbar['page1'], contents['page1-menu3']]
+    elif pathname == "/page-1/menu-1" : return [topbar['page1'], contents['page1-menu1']]
+    elif pathname == "/page-1/menu-2" : return [topbar['page1'], contents['page1-menu2']]
+    elif pathname == "/page-1/menu-3" : return [topbar['page1'], contents['page1-menu3']]
     elif pathname == "/page-2" : return [navbar['page2'], contents['page2-main']]
-    elif pathname == "/page-2/menu-1" : return [navbar['page2'], contents['page2-menu1']]
-    elif pathname == "/page-2/menu-2" : return [navbar['page2'], contents['page2-menu2']]
-    elif pathname == "/page-2/menu-3" : return [navbar['page2'], contents['page2-menu3']]
+    elif pathname == "/page-2/menu-1" : return [topbar['page2'], contents['page2-menu1']]
+    elif pathname == "/page-2/menu-2" : return [topbar['page2'], contents['page2-menu2']]
+    elif pathname == "/page-2/menu-3" : return [topbar['page2'], contents['page2-menu3']]
     elif pathname == "/page-3" : return [navbar['page3'], contents['page3-main']]
-    elif pathname == "/page-3/menu-1" : return [navbar['page3'], contents['page3-menu1']]
-    elif pathname == "/page-3/menu-2" : return [navbar['page3'], contents['page3-menu2']]
-    elif pathname == "/page-3/menu-3" : return [navbar['page3'], contents['page3-menu3']]
+    elif pathname == "/page-3/menu-1" : return [topbar['page3'], contents['page3-menu1']]
+    elif pathname == "/page-3/menu-2" : return [topbar['page3'], contents['page3-menu2']]
+    elif pathname == "/page-3/menu-3" : return [topbar['page3'], contents['page3-menu3']]
     return dbc.Jumbotron([html.H1("404: Not found", className="text-danger"),
                           html.Hr(),
                           html.P(f"The pathname {pathname} was not recognised...")])
