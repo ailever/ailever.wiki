@@ -915,7 +915,7 @@ layout3 = html.Div(
 </details>
 
 
-<details><summary>Sidebar</summary>
+<details><summary>Dash Template - Sidebar</summary>
 
 ```python
 import dash
@@ -980,11 +980,13 @@ import dash_html_components as html
 from dash.dependencies import Input, Output
 
 app = dash.Dash(suppress_callback_exceptions=True, external_stylesheets=[dbc.themes.BOOTSTRAP])
-main = html.H2(html.A("Ailever", href="/"))
+main = html.Div([html.H2(html.A("Ailever", href="/")),
+                 html.H6('Promulgate values for a better tomorrow'),
+                 html.Hr()])
 topbar = dbc.Nav([dbc.NavItem(dbc.NavLink("Page1", id='page1', active=True, disabled=False, href="/page1")),
                   dbc.NavItem(dbc.NavLink("Page2", id='page2', active=False, disabled=False, href="/page2")),
                   dbc.NavItem(dbc.NavLink("Page3", id='page3', active=False, disabled=False, href="/page3")),
-                  dbc.DropdownMenu([dbc.DropdownMenuItem("Item 1"), dbc.DropdownMenuItem("Item 2")], label="Dropdown", nav=True)])
+                  dbc.DropdownMenu([dbc.DropdownMenuItem("Item 1"), dbc.DropdownMenuItem("Item 2")], label="Dropdown", nav=True)], pills=True)
 content = html.Div(id="page-content")
 app.layout = html.Div([dcc.Location(id="url"), main, topbar, content])
 
