@@ -915,7 +915,7 @@ layout3 = html.Div(
 </details>
 
 
-<details><summary>Topbar</summary>
+<details><summary>Dash Template - Topbar</summary>
 
 ```python
 import dash
