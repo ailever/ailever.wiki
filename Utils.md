@@ -287,8 +287,8 @@ smtp.sendmail(id, to, msg.as_string())
 
 `Image`
 ```python
-from PIL import ImageGrab
-img = ImageGrab.grabclipboard()
+from PIL.ImageGrab import grabclipboard
+img = grabclipboard()
 img.save('fig.png', 'PNG')
 ```
 `Text`
