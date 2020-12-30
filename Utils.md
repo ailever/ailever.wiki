@@ -1005,15 +1005,15 @@ def toggle_active_links(pathname):
               Input("url", "pathname"))
 def render_page_content(pathname):
     if pathname == "/" : return [contents['root']]
-    elif pathname == "/page-1" : return [navbar['page1'], contents['page1-main']]
+    elif pathname == "/page-1" : return [topbar['page1'], contents['page1-main']]
     elif pathname == "/page-1/menu-1" : return [topbar['page1'], contents['page1-menu1']]
     elif pathname == "/page-1/menu-2" : return [topbar['page1'], contents['page1-menu2']]
     elif pathname == "/page-1/menu-3" : return [topbar['page1'], contents['page1-menu3']]
-    elif pathname == "/page-2" : return [navbar['page2'], contents['page2-main']]
+    elif pathname == "/page-2" : return [topbar['page2'], contents['page2-main']]
     elif pathname == "/page-2/menu-1" : return [topbar['page2'], contents['page2-menu1']]
     elif pathname == "/page-2/menu-2" : return [topbar['page2'], contents['page2-menu2']]
     elif pathname == "/page-2/menu-3" : return [topbar['page2'], contents['page2-menu3']]
-    elif pathname == "/page-3" : return [navbar['page3'], contents['page3-main']]
+    elif pathname == "/page-3" : return [topbar['page3'], contents['page3-main']]
     elif pathname == "/page-3/menu-1" : return [topbar['page3'], contents['page3-menu1']]
     elif pathname == "/page-3/menu-2" : return [topbar['page3'], contents['page3-menu2']]
     elif pathname == "/page-3/menu-3" : return [topbar['page3'], contents['page3-menu3']]
