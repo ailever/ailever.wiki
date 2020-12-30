@@ -283,6 +283,24 @@ smtp.sendmail(id, to, msg.as_string())
 </details>
 
 
+<details><summary>Clipboard Control</summary>
+
+`Image`
+```python
+from PIL import ImageGrab
+img = ImageGrab.grabclipboard()
+img.save('fig.png', 'PNG')
+```
+`Text`
+```python
+import clipboard
+clipboard.paste()
+```
+
+
+</details>
+
+
 <br><br><br>
 
 ***
