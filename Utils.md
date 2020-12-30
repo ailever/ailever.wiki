@@ -603,7 +603,7 @@ container[boolean_index]
 # [documentation]
 
 
-<details><summary>Dash Template - Structure : Raw</summary>
+<details><summary>Dash Template - Raw</summary>
 
 ![image](https://user-images.githubusercontent.com/52376448/103349477-3fe47a80-4ae0-11eb-9133-58129c0cf490.png)
 ```python
@@ -629,7 +629,7 @@ if __name__ == '__main__':
 </details>
 
 
-<details><summary>Dash Template - structure : simple project</summary>
+<details><summary>Dash Template - Simple Project</summary>
 
 ```python
 # Libraries
@@ -667,175 +667,7 @@ if __name__ == '__main__':
 
 
 
-
-<details><summary>Dash Template - structure2(interactive)</summary>
-
-```bash
-$ python app.py
-```
-```
-- app.py
-- assets
-```
-<br><br><br>
-`app.py`
-```python
-# -*- coding: utf-8 -*-
-
-# Run this app with `python app.py` and
-# visit http://127.0.0.1:8050/ in your web browser.
-
-import dash
-import dash_core_components as dcc
-import dash_html_components as html
-from dash.dependencies import Input, Output
-from datetime import date
-
-external_stylesheets = ['https://codepen.io/chriddyp/pen/bWLwgP.css']
-app = dash.Dash(__name__, suppress_callback_exceptions=True, external_stylesheets=external_stylesheets)
-
-
-app.layout = html.Div(children=[
-    dbc.Row([dbc.Col('1', md=4),
-             dbc.Col('2', md=4),
-             dbc.Col('3', md=4)]),
-    dbc.Row([dbc.Col('4', md=4),
-             dbc.Col('5', md=4),
-             dbc.Col('6', md=4)]),
-    dbc.Row([dbc.Col('7', md=4),
-             dbc.Col('8', md=4),
-             dbc.Col('9', md=4)]),
-    html.Br(),
-
-    html.Video(src='assets/video.mp4', controls=True, loop=True),
-    html.Br(),
-
-    html.Audio(src='assets/audio.mp3', controls=True, loop=True),
-    html.Br(),
-
-    html.Embed(src='assets/paper.pdf', style={'width': '100%', 'height': '100%'}),
-    html.Br(),
-
-    html.H1(children='Hello Dash'),
-    html.Br(),
-
-    html.Div(children='''
-        Dash: A web application framework for Python.
-    '''), html.Br(),
-
-    dcc.Markdown('''
-    ## Ailever!
-    '''), html.Br(),
-
-    dcc.Dropdown(
-        options=[
-            {'label': 'New York City', 'value': 'NYC'},
-            {'label': 'Montréal', 'value': 'MTL'},
-            {'label': 'San Francisco', 'value': 'SF'}
-        ],
-        multi=False,
-        value='MTL'
-    ), html.Br(),
-
-    dcc.Slider(
-        min=-5,
-        max=10,
-        step=0.5,
-        value=-3
-    ), html.Br(),
-
-    dcc.RangeSlider(
-        count=1,
-        min=-5,
-        max=10,
-        step=0.5,
-        value=[-3, 7]
-    ), html.Br(),
-
-    dcc.Input(
-        placeholder='Enter a value...',
-        type='text',
-        value=''
-    ), html.Br(),
-
-    dcc.Textarea(
-        placeholder='Enter a value...',
-        value='This is a TextArea component',
-        style={'width': '100%'}
-    ), html.Br(),
-
-    dcc.Checklist(
-        options=[
-            {'label': 'New York City', 'value': 'NYC'},
-            {'label': 'Montréal', 'value': 'MTL'},
-            {'label': 'San Francisco', 'value': 'SF'}
-        ],
-        value=['MTL', 'SF']
-    ), html.Br(),
-
-    dcc.RadioItems(
-        options=[
-            {'label': 'New York City', 'value': 'NYC'},
-            {'label': 'Montréal', 'value': 'MTL'},
-            {'label': 'San Francisco', 'value': 'SF'}
-        ],
-        value='MTL'
-    ), html.Br(),
-    
-    html.Button('Submit', id='button', n_clicks=0),
-    html.Br(),
-    
-    dcc.DatePickerSingle(
-        id='date-picker-single',
-        date=date(1997, 5, 10)
-    ), html.Br(),
-
-    dcc.DatePickerRange(
-        id='date-picker-range',
-        start_date=date(1997, 5, 3),
-        end_date_placeholder_text='Select a date!'
-    ), html.Br(),
-
-    dcc.Tabs(id="tabs", value='tab-1', children=[
-        dcc.Tab(label='Tab one', value='tab-1'),
-        dcc.Tab(label='Tab two', value='tab-2'),
-    ]),
-    html.Div('tab', id='tabs-content'),
-    html.Br(),
-
-    dcc.ConfirmDialogProvider(
-        children=html.Button(
-            'Click Me',
-        ),
-        id='danger-danger',
-        message='Danger danger! Are you sure you want to continue?'
-    )
-
-])
-
-
-@app.callback(
-    Output('tabs-content', 'children'),
-    Input('tabs', 'value'))
-def update_output(tab):
-    if tab == 'tab-1':
-        return dcc.Markdown('''
-        ## tab 1
-        ''')
-    elif tab == 'tab-2':
-        return dcc.Markdown('''
-        ## tab 2
-        ''')
-
-
-if __name__ == '__main__':
-    app.run_server(host="127.0.0.1", port='8050', debug=True)
-```
-
-</details>
-
-
-<details><summary>Dash Template - structure3(sidebar [1])</summary>
+<details><summary>Dash Template - Sidebar [1]</summary>
 
 ```bash
 $ python app.py
@@ -946,7 +778,7 @@ if __name__ == '__main__':
 
 
 
-<details><summary>Dash Template - structure4(sidebar [2])</summary>
+<details><summary>Dash Template - Sidebar [2]</summary>
 
 ```bash
 $ python index.py
@@ -1082,10 +914,122 @@ layout3 = html.Div(
 
 </details>
 
+<details><summary>Dash Template - Sidebar + Navbar</summary>
+
+```bash
+$ python app.py
+```
+```
+- app.py
+- assets
+```
+<br><br><br>
+```python
+import dash
+import dash_bootstrap_components as dbc
+import dash_core_components as dcc
+import dash_html_components as html
+from dash.dependencies import Input, Output
+
+app = dash.Dash(suppress_callback_exceptions=True, external_stylesheets=[dbc.themes.BOOTSTRAP])
+
+# the style arguments for the sidebar. We use position:fixed and a fixed width
+SIDEBAR_STYLE = {}
+SIDEBAR_STYLE["position"] = "fixed"
+SIDEBAR_STYLE["top"] = 0
+SIDEBAR_STYLE["left"] = 0
+SIDEBAR_STYLE["bottom"] = 0
+SIDEBAR_STYLE["width"] = "16rem"
+SIDEBAR_STYLE["padding"] = "2rem 1rem"
+SIDEBAR_STYLE["background-color"] = "#f8f9fa"
+
+# the styles for the main content position it to the right of the sidebar and
+# add some padding.
+CONTENT_STYLE = {}
+CONTENT_STYLE["margin-left"] = "18rem"
+CONTENT_STYLE["margin-right"] = "2rem"
+CONTENT_STYLE["padding"] = "2rem 1rem"
+
+sidebar = {}
+sidebar['main'] = html.Div([html.H2(html.A("Ailever", href="/"), className="display-4"),
+                            html.Hr(),
+                            html.P("Promulgate values for a better tomorrow", className="lead"),
+                            dbc.Nav([dbc.NavLink("Page 1", href="/page-1", id="page-1-link"),
+                                     dbc.NavLink("Page 2", href="/page-2", id="page-2-link"),
+                                     dbc.NavLink("Page 3", href="/page-3", id="page-3-link")], vertical=True, pills=True)],
+                           style=SIDEBAR_STYLE)
+sidebar['content'] = html.Div(id="page-content", style=CONTENT_STYLE)
+app.layout = html.Div([dcc.Location(id="url"), sidebar['main'], sidebar['content']])
+
+navbar = {}
+navbar['page1'] = dbc.Nav([dbc.NavItem(dbc.NavLink("Page1 Menu1", id='P1M1', active=True, href="/page-1/menu-1")),
+                           dbc.NavItem(dbc.NavLink("Page1 Menu2", id='P1M2', href="/page-1/menu-2")),
+                           dbc.NavItem(dbc.NavLink("Page1 Menu3", id='P1M3', disabled=True, href="/page-1/menu-3")),
+                           dbc.DropdownMenu([dbc.DropdownMenuItem("Item 1"), dbc.DropdownMenuItem("Item 2")], label="Dropdown", nav=True)])
+navbar['page2'] = dbc.Nav([dbc.NavItem(dbc.NavLink("Page2 Menu1", id='P2M1', active=True, href="/page-2/menu-1")),
+                           dbc.NavItem(dbc.NavLink("Page2 Menu2", id='P2M2', href="/page-2/menu-2")),
+                           dbc.NavItem(dbc.NavLink("Page2 Menu3", id='P2M3', disabled=True, href="/page-2/menu-3")),
+                           dbc.DropdownMenu([dbc.DropdownMenuItem("Item 1"), dbc.DropdownMenuItem("Item 2")], label="Dropdown", nav=True)])
+navbar['page3'] = dbc.Nav([dbc.NavItem(dbc.NavLink("Page3 Menu1", id='P3M1', active=True, href="/page-3/menu-1")),
+                           dbc.NavItem(dbc.NavLink("Page3 Menu2", id='P3M2', href="/page-3/menu-2")),
+                           dbc.NavItem(dbc.NavLink("Page3 Menu3", id='P3M3', disabled=True, href="/page-3/menu-3")),
+                           dbc.DropdownMenu([dbc.DropdownMenuItem("Item 1"), dbc.DropdownMenuItem("Item 2")], label="Dropdown", nav=True)])
+
+contents = {}
+contents['root'] = html.Div('root')
+contents['page1-main'] = html.Div('page1')
+contents['page1-menu1'] = html.Div('page1-menu1')
+contents['page1-menu2'] = html.Div('page1-menu2')
+contents['page1-menu3'] = html.Div('page1-menu3')
+contents['page2-main'] = html.Div('page2')
+contents['page2-menu1'] = html.Div('page2-menu1')
+contents['page2-menu2'] = html.Div('page2-menu2')
+contents['page2-menu3'] = html.Div('page2-menu3')
+contents['page3-main'] = html.Div('page3')
+contents['page3-menu1'] = html.Div('page3-menu1')
+contents['page3-menu2'] = html.Div('page3-menu2')
+contents['page3-menu3'] = html.Div('page3-menu3')
 
 
+# this callback uses the current pathname to set the active state of the
+# corresponding nav link to true, allowing users to tell see page they are on
+@app.callback([Output(f"page-{i}-link", "active") for i in range(1, 4)],
+              Input("url", "pathname"))
+def toggle_active_links(pathname):
+    if pathname == "/":
+        # Treat page 1 as the homepage / index
+        return True, False, False
+    return [pathname == f"/page-{i}" for i in range(1, 4)]
 
-<details><summary>Dash Template - structure4(sidebar + tabbar)</summary>
+@app.callback(Output("page-content", "children"),
+              Input("url", "pathname"))
+def render_page_content(pathname):
+    if pathname == "/" : return [contents['root']]
+    elif pathname == "/page-1" : return [navbar['page1'], contents['page1-main']]
+    elif pathname == "/page-1/menu-1" : return [navbar['page1'], contents['page1-menu1']]
+    elif pathname == "/page-1/menu-2" : return [navbar['page1'], contents['page1-menu2']]
+    elif pathname == "/page-1/menu-3" : return [navbar['page1'], contents['page1-menu3']]
+    elif pathname == "/page-2" : return [navbar['page2'], contents['page2-main']]
+    elif pathname == "/page-2/menu-1" : return [navbar['page2'], contents['page2-menu1']]
+    elif pathname == "/page-2/menu-2" : return [navbar['page2'], contents['page2-menu2']]
+    elif pathname == "/page-2/menu-3" : return [navbar['page2'], contents['page2-menu3']]
+    elif pathname == "/page-3" : return [navbar['page3'], contents['page3-main']]
+    elif pathname == "/page-3/menu-1" : return [navbar['page3'], contents['page3-menu1']]
+    elif pathname == "/page-3/menu-2" : return [navbar['page3'], contents['page3-menu2']]
+    elif pathname == "/page-3/menu-3" : return [navbar['page3'], contents['page3-menu3']]
+    return dbc.Jumbotron([html.H1("404: Not found", className="text-danger"),
+                          html.Hr(),
+                          html.P(f"The pathname {pathname} was not recognised...")])
+
+
+if __name__ == '__main__':
+    app.run_server(host="127.0.0.1", port='8050', debug=True)
+```
+
+</details>
+
+
+<details><summary>Dash Template - Sidebar + Tabbar</summary>
 
 ```bash
 $ python app.py
