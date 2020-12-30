@@ -605,6 +605,7 @@ container[boolean_index]
 
 <details><summary>Dash Template - Structure : Raw</summary>
 
+![image](https://user-images.githubusercontent.com/52376448/103349477-3fe47a80-4ae0-11eb-9133-58129c0cf490.png)
 ```python
 import dash
 import dash_core_components as dcc
