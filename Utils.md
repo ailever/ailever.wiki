@@ -649,55 +649,56 @@ if __name__ == '__main__':
 <details><summary>Dash Template - Simple Project</summary>
 
 ```python
-# Libraries
+################################## CONFIG ##################################
 import dash
 import dash_html_components as html
 import dash_core_components as dcc
 import dash_bootstrap_components as dbc
 from plotly.subplots import make_subplots
 import plotly.graph_objs as go
+config = {}
+config['dash-server'] = '127.0.0.1'
+config['dash-port'] = '8050'
+app = dash.Dash(suppress_callback_exceptions=True, external_stylesheets=[dbc.themes.BOOTSTRAP])
+################################## CONFIG ##################################
+################################## CODEBLOCK ##################################
 
-# Project Details
-project_title = 'PROJECT TITLE'
 
-# Figure
+
+
+
+# O[T,0,0] : Figure
 fig = make_subplots(rows=1, cols=1, subplot_titles=['TITLE'])
 fig.add_trace(go.Scatter(x=[1,2,3], y=[3,2,1], mode='lines+markers'), row=1, col=1)
 
-
-#%%
-# Description
-description = """
-Describe your project.
-- content1
-- content2
-- content3
-"""
+# O[T,0,1] : Description
+description = "Description"
 
 
 
-#%%
-# Python Objects > Dash Objects
+
+
+################################## CODEBLOCK ##################################
+################################## DASHBOARD ##################################
 O = {}
 O['T,0,0'] = dcc.Graph(figure=fig)
 O['T,0,1'] = dcc.Markdown(description)
 O['T,1,0'] = None
 O['T,1,1'] = None
-
-# Layout
+################################## DASHBOARD ##################################
 contents = {}; contents['page'] = {}; page_layouts = {}
-app = dash.Dash(suppress_callback_exceptions=True, external_stylesheets=[dbc.themes.BOOTSTRAP])
-main = html.Div([html.H2(html.A(project_title, href="/")), html.H6('Promulgate values for a better tomorrow'), html.Br()])
-contents['page']['tab'] = [
-    dbc.Row([dbc.Col(O['T,0,0'], width=6), dbc.Col(O['T,0,1'], width=6)]),
-    dbc.Row([dbc.Col(O['T,1,0'], width=6), dbc.Col(O['T,1,1'], width=6)]),
-]
-page_layouts['page'] = dbc.Tabs([
-    dbc.Tab(dbc.Card(dbc.CardBody(contents['page']['tab'])), label="AILEVER1", disabled=False),
-])
+contents['page']['tab'] = [dbc.Row([dbc.Col(O['T,0,0'], width=6), dbc.Col(O['T,0,1'], width=6)]),
+                           dbc.Row([dbc.Col(O['T,1,0'], width=6), dbc.Col(O['T,1,1'], width=6)]),
+                           html.Br()]
+page_layouts['page'] = dbc.Tabs([dbc.Tab(dbc.Card(dbc.CardBody(contents['page']['tab'])), label="AILEVER1", disabled=False)])
+main = html.Div([html.H2(html.A('PROJECT TITLE', href="/")),
+                 html.H6('Promulgate values for a better tomorrow'),
+                 html.Div([dbc.Button("Ailever", color="secondary", href='https://github.com/ailever/ailever/wiki')]),
+                 html.Br()])
 app.layout = html.Div([main, page_layouts['page']])
 if __name__ == '__main__':
-    app.run_server(host="127.0.0.1", port='8050', debug=True) 
+    app.run_server(host=config['dash-server'], port=config['dash-port'], debug=True) 
+################################## DASHBOARD ##################################
 ```
 
 </details>
@@ -721,17 +722,18 @@ import plotly.graph_objs as go
 config = {}
 config['visdom-server'] = 'http://localhost'
 config['visdom-port'] = '8097'
-config['dash-port'] = 'http://localhost'
+config['dash-server'] = '127.0.0.1'
 config['dash-port'] = '8050'
 vis = Visdom(server=config['visdom-server'], port=config['visdom-port'], env='main') # python -m visdom.sever
 vis.close(env='main')
 app = dash.Dash(suppress_callback_exceptions=True, external_stylesheets=[dbc.themes.BOOTSTRAP])
 ################################## CONFIG ##################################
-
-
-
-
 ################################## CODEBLOCK ##################################
+
+
+
+
+
 # O[T,0,0] : Figure
 fig = make_subplots(rows=1, cols=1, subplot_titles=['TITLE'])
 fig.add_trace(go.Scatter(x=[1,2,3], y=[3,2,1], mode='lines+markers'), row=1, col=1)
@@ -751,12 +753,12 @@ def real_time_analysis(click):
         time_series[t] = time_series[t-1] + noise
         vis.line(X=torch.tensor([t]), Y=torch.tensor([time_series[t]]), win=window, update='append')
     return 'Real-Time Analysis is over.'
+
+
+
+
+
 ################################## CODEBLOCK ##################################
-
-
-
-
-
 ################################## DASHBOARD ##################################
 O = {}
 O['T,0,0'] = dcc.Graph(figure=fig)
@@ -772,14 +774,13 @@ page_layouts['page'] = dbc.Tabs([dbc.Tab(dbc.Card(dbc.CardBody(contents['page'][
 main = html.Div([html.H2(html.A('PROJECT TITLE', href="/")),
                  html.H6('Promulgate values for a better tomorrow'),
                  html.Div([dbc.Button("Ailever", color="secondary", href='https://github.com/ailever/ailever/wiki'),
-                           dbc.Button("Real-Time Analysis", id='real-time', color="secondary", href='http://localhost:8097')]),
+                           dbc.Button("Real-Time Analysis", id='real-time', color="secondary", href=cinfig['visdom-server']+':'+config['visdom-port'])]),
                  html.P(id='visdom-server'),
                  html.Br()])
 app.layout = html.Div([main, page_layouts['page']])
 if __name__ == '__main__':
     app.run_server(host=config['dash-server'], port=config['dash-port'], debug=True) 
 ################################## DASHBOARD ##################################
-
 ```
 
 </details>
