@@ -703,6 +703,16 @@ if __name__ == '__main__':
 </details>
 
 
+
+<details><summary>Dash Template - Real Time Analysis</summary>
+
+```python
+
+```
+
+</details>
+
+
 <details><summary>Dash Template - Sidebar</summary>
 
 ```python
