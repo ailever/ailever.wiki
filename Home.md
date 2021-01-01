@@ -12,7 +12,6 @@ Fill in the wiki form with an order based on methodologies or topics
 ***
 
 ## [Society Issue](https://github.com/ailever/ailever/wiki/Society-Issue)
-[ipaddress](https://lite.ip2location.com/ip-address-ranges-by-country)|
 ```python
 from ailever.utils import source
 source('SI-0000')
@@ -383,6 +382,7 @@ source('NM-0000')
 
 
 ## [Programming Language](https://github.com/ailever/ailever/wiki/Programming-Language)
+[ipaddress](https://lite.ip2location.com/ip-address-ranges-by-country)|
 [repl](https://repl.it/languages/)|
 [w3schools](https://www.w3schools.com/)|
 [devkuma](http://www.devkuma.com/books)|
@@ -396,7 +396,7 @@ from ailever.utils import source
 source('PL-0000')
 ```
 
-
+- [security]
 
 
 
