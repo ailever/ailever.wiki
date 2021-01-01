@@ -12,6 +12,7 @@ Fill in the wiki form with an order based on methodologies or topics
 ***
 
 ## [Society Issue](https://github.com/ailever/ailever/wiki/Society-Issue)
+[ipaddress](https://lite.ip2location.com/ip-address-ranges-by-country)|
 ```python
 from ailever.utils import source
 source('SI-0000')
