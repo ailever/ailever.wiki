@@ -17,7 +17,7 @@ from ailever.utils import source
 source('SI-0000')
 ```
 - [health] [COVID-19 : Global Dataset](https://github.com/ailever/ailever/wiki/Society-Issue#COVID-19)
-- [health◆SI-0000] [COVID-19 : Domestic Dataset (Korea)](https://github.com/ailever/ailever/wiki/Society-Issue#COVID-19)
+- [health◆[SI-0000](https://github.com/ailever/openapi/blob/master/source/SI-0000.py)] [COVID-19 : Domestic Dataset (Korea)](https://github.com/ailever/ailever/wiki/Society-Issue#COVID-19)
 
 
 
