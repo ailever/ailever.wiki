@@ -261,7 +261,7 @@ source('ST-0000')
   - Forecasting Gray Noise : VAR(Vector AutoRegression)
   - [ST-0015](https://github.com/ailever/openapi/blob/master/source/ST-0015.py)◇[IRP(Impulse Response Precursor) through VAR](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [ST-0016](https://github.com/ailever/openapi/blob/master/source/ST-0016.py)◇[Granger Causality](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [ST-0017](https://github.com/ailever/openapi/blob/master/source/ST-0017.py)◆[Cointegration](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ST-0017](https://github.com/ailever/openapi/blob/master/source/ST-0017.py)◇[Cointegration](https://github.com/ailever/ailever/wiki/Statistics#time-series)
 - [time series] Exponential Smoothing
   - [ST-0004](https://github.com/ailever/openapi/blob/master/source/ST-0004.py)◇[FDC : TS( N,N) - Simple Exponential Smoothing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [ST-0005](https://github.com/ailever/openapi/blob/master/source/ST-0005.py)◇[FDC : TS( A,N) - Holt Linear Method](https://github.com/ailever/ailever/wiki/Statistics#time-series)
@@ -297,10 +297,10 @@ source('ST-0000')
   - ADF-GLS test
   - PP(Phillips–Perron) test
   - KPSS(Kwiatkowski Phillips Schmidt Shin) test
-  - [Detrending : with Differencing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [Detrending : with Modeling](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [Deseasonalizing : with Differencing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [Deseasonalizing : with Modeling](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ST-0018](https://github.com/ailever/openapi/blob/master/source/ST-0018.py)◇[Detrending : with Differencing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ST-0019](https://github.com/ailever/openapi/blob/master/source/ST-0019.py)◇[Detrending : with Modeling](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ST-0020](https://github.com/ailever/openapi/blob/master/source/ST-0020.py)◇[Deseasonalizing : with Differencing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ST-0021](https://github.com/ailever/openapi/blob/master/source/ST-0021.py)◆[Deseasonalizing : with Modeling](https://github.com/ailever/ailever/wiki/Statistics#time-series)
 - [regression] Linear Regression
   - [Analytic solution : statsmodels](https://github.com/ailever/ailever/wiki/Statistics#regression)
   - [Analytic solution : numpy](https://github.com/ailever/ailever/wiki/Statistics#regression)
