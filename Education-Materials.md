@@ -1,4 +1,4 @@
-<details><summary>Education</summary>
+<details><summary>Education Materials</summary>
 
 ```python
 ```
