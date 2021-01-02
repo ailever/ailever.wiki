@@ -448,4 +448,4 @@ source('UT-0000')
 
 
 ## [Materials](https://github.com/ailever/openapi/tree/master/source)
-- [analysis] [SARIMA](https://github.com/ailever/openapi/blob/master/source/MA-0000.py)
+- [analysis◇MA-0000] [SARIMA](https://github.com/ailever/openapi/blob/master/source/MA-0000.py)
