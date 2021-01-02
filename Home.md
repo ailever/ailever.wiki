@@ -112,9 +112,9 @@ source('DL-0000')
 - [convolutional] SqueezeNet
 - [convolutional] MobileNet
 - [convolutional] ShuffleNet
-- [recurrent◇[DL-0003](https://github.com/ailever/openapi/blob/master/source/DL-0003.py)] Hopfield Network
+- [recurrent] Hopfield Network
 - [recurrent] Vanilla RNN
-- [recurrent] [LSTM](https://github.com/ailever/ailever/wiki/Deep-Learning#recurrent)
+- [recurrent◇[DL-0003](https://github.com/ailever/openapi/blob/master/source/DL-0003.py)] [LSTM](https://github.com/ailever/ailever/wiki/Deep-Learning#recurrent)
 - [recurrent] bi-LSTM
 - [recurrent] GRU
 - [recurrent◆[DL-0004](https://github.com/ailever/openapi/blob/master/source/DL-0004.py)] [Attention](https://github.com/ailever/ailever/wiki/Deep-Learning#recurrent)
