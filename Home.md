@@ -88,7 +88,7 @@ source('DL-0000')
 ```
 - [computational resource◇[DL-0000](https://github.com/ailever/openapi/blob/master/source/DL-0000.py)] [Directed Acyclic Graph](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [computational resource◇[DL-0001](https://github.com/ailever/openapi/blob/master/source/DL-0001.py)] [Information for Network Structure](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
-- [computational resource◆[DL-0002](https://github.com/ailever/openapi/blob/master/source/DL-0002.py)] [Checkpoints](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
+- [computational resource◇[DL-0002](https://github.com/ailever/openapi/blob/master/source/DL-0002.py)] [Checkpoints](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [methodology] Normalization
   - [Batch Normalization](https://github.com/ailever/ailever/wiki/Deep-Learning#methodology)
   - Layer Normalization
@@ -112,12 +112,12 @@ source('DL-0000')
 - [convolutional] SqueezeNet
 - [convolutional] MobileNet
 - [convolutional] ShuffleNet
-- [recurrent] Hopfield Network
+- [recurrent◇[DL-0003](https://github.com/ailever/openapi/blob/master/source/DL-0003.py)] Hopfield Network
 - [recurrent] Vanilla RNN
 - [recurrent] [LSTM](https://github.com/ailever/ailever/wiki/Deep-Learning#recurrent)
 - [recurrent] bi-LSTM
 - [recurrent] GRU
-- [recurrent] [Attention](https://github.com/ailever/ailever/wiki/Deep-Learning#recurrent)
+- [recurrent◆[DL-0004](https://github.com/ailever/openapi/blob/master/source/DL-0004.py)] [Attention](https://github.com/ailever/ailever/wiki/Deep-Learning#recurrent)
 - [recurrent] Transformer
 - [recurrent] BERT
 - [recurrent] GPT
