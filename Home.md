@@ -447,5 +447,5 @@ source('UT-0000')
 
 
 
-## [Education Materials](https://github.com/ailever/ailever/wiki/Education-Materials)
-- [statistics] [SARIMA](https://github.com/ailever/ailever/wiki/Education-Materials)
+## [Materials](https://github.com/ailever/ailever/wiki/Materials)
+- [analysis] [SARIMA](https://github.com/ailever/ailever/wiki/Materials)
