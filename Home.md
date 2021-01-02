@@ -257,11 +257,11 @@ source('ST-0000')
   - [ST-0002](https://github.com/ailever/openapi/blob/master/source/ST-0002.py)◇[SARIMA(Seasonal ARIMA) Equation](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - Forecasting : SARIMAX(SARIMA with exogenous variables)
 - [time series] Multi-variate Random Process
-  - [RP : VAR(Vector AutoRegression)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ST-0014](https://github.com/ailever/openapi/blob/master/source/ST-0014.py)◇[RP : VAR(Vector AutoRegression)](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - Forecasting Gray Noise : VAR(Vector AutoRegression)
-  - [IRP(Impulse Response Precursor) through VAR](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [Granger Causality](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [Cointegration](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ST-0015](https://github.com/ailever/openapi/blob/master/source/ST-0015.py)◇[IRP(Impulse Response Precursor) through VAR](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ST-0016](https://github.com/ailever/openapi/blob/master/source/ST-0016.py)◇[Granger Causality](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ST-0017](https://github.com/ailever/openapi/blob/master/source/ST-0017.py)◆[Cointegration](https://github.com/ailever/ailever/wiki/Statistics#time-series)
 - [time series] Exponential Smoothing
   - [ST-0004](https://github.com/ailever/openapi/blob/master/source/ST-0004.py)◇[FDC : TS( N,N) - Simple Exponential Smoothing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [ST-0005](https://github.com/ailever/openapi/blob/master/source/ST-0005.py)◇[FDC : TS( A,N) - Holt Linear Method](https://github.com/ailever/ailever/wiki/Statistics#time-series)
@@ -272,7 +272,7 @@ source('ST-0000')
   - [ST-0010](https://github.com/ailever/openapi/blob/master/source/ST-0010.py)◇[FDC : ETS(A,N,N) - Simple Exponential Smoothing with Additive Errors](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [ST-0011](https://github.com/ailever/openapi/blob/master/source/ST-0011.py)◇[FDC : ETS(M,N,N) - Simple Exponential Smoothing with Multiplicative Errors](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [ST-0012](https://github.com/ailever/openapi/blob/master/source/ST-0012.py)◇[FDC : ETS(A,A,N) - Holt’s Linear Method with Additive Errors](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [ST-0013](https://github.com/ailever/openapi/blob/master/source/ST-0013.py)◆[FDC : ETS(M,A,N) - Holt’s Linear Method with Multiplicative Errors](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ST-0013](https://github.com/ailever/openapi/blob/master/source/ST-0013.py)◇[FDC : ETS(M,A,N) - Holt’s Linear Method with Multiplicative Errors](https://github.com/ailever/ailever/wiki/Statistics#time-series)
 - [time series] Non-Linear Random Process
   - Dynamics Linear Model
   - Local Level Model
