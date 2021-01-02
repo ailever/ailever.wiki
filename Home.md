@@ -86,9 +86,9 @@ source('RL-0000')
 from ailever.utils import source
 source('DL-0000')
 ```
-- [computational resource◇DL-0000] [Directed Acyclic Graph](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
-- [computational resource◇DL-0001] [Information for Network Structure](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
-- [computational resource◆DL-0002] [Checkpoints](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
+- [computational resource◇[DL-0000](https://github.com/ailever/openapi/blob/master/source/DL-0000.py)] [Directed Acyclic Graph](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
+- [computational resource◇[DL-0001](https://github.com/ailever/openapi/blob/master/source/DL-0000.py)] [Information for Network Structure](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
+- [computational resource◆[DL-0002](https://github.com/ailever/openapi/blob/master/source/DL-0000.py)] [Checkpoints](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [methodology] Normalization
   - [Batch Normalization](https://github.com/ailever/ailever/wiki/Deep-Learning#methodology)
   - Layer Normalization
