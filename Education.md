@@ -1,4 +1,4 @@
-<details><summary>Society Issue</summary>
+<details><summary>Education</summary>
 
 ```python
 ```
@@ -7,5 +7,12 @@
 
 
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
-# [health]
+# [statistics]
 
+<details><summary>SARIMA</summary>
+
+```python
+
+```
+
+</details>
