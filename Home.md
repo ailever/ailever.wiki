@@ -197,7 +197,7 @@ source('ST-0000')
 - [correlation] [Pearson’s Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Spearman’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [correlation] [Kendall’s Rank Correlation](https://github.com/ailever/ailever/wiki/Statistics#correlation)
-- [correlation◆[ST-0003](https://github.com/ailever/openapi/blob/master/source/ST-0003.py)] [Auto-Correlation Function](https://github.com/ailever/ailever/wiki/Statistics#correlation)
+- [correlation◇[ST-0003](https://github.com/ailever/openapi/blob/master/source/ST-0003.py)] [Auto-Correlation Function](https://github.com/ailever/ailever/wiki/Statistics#correlation)
 - [time series] White Noise
   - [RP-WN Gaussian White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [RP-WN Bernoulli White Noise](https://github.com/ailever/ailever/wiki/Statistics#time-series)
@@ -272,7 +272,7 @@ source('ST-0000')
   - [ST-0010](https://github.com/ailever/openapi/blob/master/source/ST-0010.py)◇[FDC : ETS(A,N,N) - Simple Exponential Smoothing with Additive Errors](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [ST-0011](https://github.com/ailever/openapi/blob/master/source/ST-0011.py)◇[FDC : ETS(M,N,N) - Simple Exponential Smoothing with Multiplicative Errors](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [ST-0012](https://github.com/ailever/openapi/blob/master/source/ST-0012.py)◇[FDC : ETS(A,A,N) - Holt’s Linear Method with Additive Errors](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [ST-0013](https://github.com/ailever/openapi/blob/master/source/ST-0013.py)◇[FDC : ETS(M,A,N) - Holt’s Linear Method with Multiplicative Errors](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ST-0013](https://github.com/ailever/openapi/blob/master/source/ST-0013.py)◆[FDC : ETS(M,A,N) - Holt’s Linear Method with Multiplicative Errors](https://github.com/ailever/ailever/wiki/Statistics#time-series)
 - [time series] Non-Linear Random Process
   - Dynamics Linear Model
   - Local Level Model
