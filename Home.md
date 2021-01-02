@@ -16,8 +16,8 @@ Fill in the wiki form with an order based on methodologies or topics
 from ailever.utils import source
 source('SI-0000')
 ```
-- [health] [COVID-19 : Global Dataset](https://github.com/ailever/ailever/wiki/Society-Issue#COVID-19)
-- [health] [COVID-19 : Domestic Dataset (Korea)](https://github.com/ailever/ailever/wiki/Society-Issue#COVID-19)
+- [health◇SI-0000] [COVID-19 : Global Dataset](https://github.com/ailever/ailever/wiki/Society-Issue#COVID-19)
+- [health◇SI-0001] [COVID-19 : Domestic Dataset (Korea)](https://github.com/ailever/ailever/wiki/Society-Issue#COVID-19)
 
 
 
