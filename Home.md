@@ -81,7 +81,7 @@ source('AI-0000')
 from ailever.utils import source
 source('RL-0000')
 ```
-- [Theory◆[RL-theory](https://github.com/ailever/openapi/blob/master/source/RL-theory.md)] Reinforcement Learning Theory
+- [theory◆[RL-theory](https://github.com/ailever/openapi/blob/master/source/RL-theory.md)] Reinforcement Learning Theory
 - [Markov Decision Process](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
 
 
@@ -97,6 +97,7 @@ source('RL-0000')
 from ailever.utils import source
 source('DL-0000')
 ```
+- [theory◇[DL-theory](https://github.com/ailever/openapi/blob/master/source/DL-theory.md)] Deep Learning Theory
 - [computational resource◇[DL-0000](https://github.com/ailever/openapi/blob/master/source/DL-0000.py)] [Directed Acyclic Graph](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [computational resource◇[DL-0001](https://github.com/ailever/openapi/blob/master/source/DL-0001.py)] [Information for Network Structure](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
 - [computational resource◇[DL-0002](https://github.com/ailever/openapi/blob/master/source/DL-0002.py)] [Checkpoints](https://github.com/ailever/ailever/wiki/Deep-Learning#computational-resource)
@@ -155,6 +156,7 @@ source('DL-0000')
 from ailever.utils import source
 source('ML-0000')
 ```
+- [theory◇[ML-theory](https://github.com/ailever/openapi/blob/master/source/ML-theory.md)] Machine Learning Theory
 - [preprocessing] Scaling
 - [classifier] [Decision Tree](https://github.com/ailever/ailever/wiki/Machine-Learning#classifier)
 - [classifier] Naive Bayes
@@ -340,6 +342,7 @@ source('ST-0000')
   - [Wilcoxon Signed-Rank Test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test) : nonparametric version of the paired Student’s t-test
   - [Kruskal-Wallis H Test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test) : nonparametric version of the one-way analysis of variance test or ANOVA
   - [Friedman Test](https://github.com/ailever/ailever/wiki/Statistics#hypothesis-test) : nonparametric version of the repeated measures analysis of variance test, or repeated measures ANOVA
+- [theory◇[ST-theory](https://github.com/ailever/openapi/blob/master/source/ST-theory.md)] Statistics Theory
 - [theory] Normality
   - [Shapiro–Wilk test](https://github.com/ailever/ailever/wiki/Statistics#theory)
   - Kolmogorov–Smirnov test
@@ -370,6 +373,7 @@ source('ST-0000')
 from ailever.utils import source
 source('NM-0000')
 ```
+- [theory◇[NM-theory](https://github.com/ailever/openapi/blob/master/source/NM-theory.md)] Numerical Methods Theory
 - [fitting] [Fourier Series Fitting](https://github.com/ailever/ailever/wiki/Numerical-Method#fitting)
 - [fitting] [Taylor Series Fitting](https://github.com/ailever/ailever/wiki/Numerical-Method#fitting)
 - [Optimize]
