@@ -409,6 +409,7 @@ source('PL-0000')
 [selenium](https://www.selenium.dev/selenium/docs/api/py/api.html)|
 [scrapy](https://docs.scrapy.org/en/latest/topics/api.html)|
 [pandas](https://pandas.pydata.org/pandas-docs/stable/reference/index.html)|
+[visdom](https://github.com/facebookresearch/visdom/blob/master/py/visdom/__init__.py)|
 [plotly](https://plotly.com/python/)|
 [plotly-figure](https://plotly.com/python/reference/index/)|
 [plotly-api](https://plotly.com/python-api-reference/)|
