@@ -300,7 +300,7 @@ source('ST-0000')
   - [ST-0018](https://github.com/ailever/openapi/blob/master/source/ST-0018.py)◇[Detrending : with Differencing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [ST-0019](https://github.com/ailever/openapi/blob/master/source/ST-0019.py)◇[Detrending : with Modeling](https://github.com/ailever/ailever/wiki/Statistics#time-series)
   - [ST-0020](https://github.com/ailever/openapi/blob/master/source/ST-0020.py)◇[Deseasonalizing : with Differencing](https://github.com/ailever/ailever/wiki/Statistics#time-series)
-  - [ST-0021](https://github.com/ailever/openapi/blob/master/source/ST-0021.py)◆[Deseasonalizing : with Modeling](https://github.com/ailever/ailever/wiki/Statistics#time-series)
+  - [ST-0021](https://github.com/ailever/openapi/blob/master/source/ST-0021.py)◇[Deseasonalizing : with Modeling](https://github.com/ailever/ailever/wiki/Statistics#time-series)
 - [regression] Linear Regression
   - [Analytic solution : statsmodels](https://github.com/ailever/ailever/wiki/Statistics#regression)
   - [Analytic solution : numpy](https://github.com/ailever/ailever/wiki/Statistics#regression)
@@ -344,7 +344,7 @@ source('ST-0000')
 - [estimation] [Density Estimation](https://github.com/ailever/ailever/wiki/Statistics#estimation)
 - [stochastic process] Hidden Markov model
 - [stochastic process] Markov process
-- [stochastic process] [Gaussian process](https://github.com/ailever/ailever/wiki/Statistics#stochastics-process)
+- [stochastic process◆[ST-0021](https://github.com/ailever/openapi/blob/master/source/ST-0021.py)] [Gaussian process](https://github.com/ailever/ailever/wiki/Statistics#stochastics-process)
 
 
 
