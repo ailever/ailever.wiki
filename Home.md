@@ -467,3 +467,4 @@ source('MA-0000')
 ```
 - [analysis◇[MA-0000](https://github.com/ailever/openapi/blob/master/source/MA-0000.py)] SARIMA
 - [analysis◇[MA-0001](https://github.com/ailever/openapi/blob/master/source/MA-0001.py)] COVID-19
+- [analysis◇[MA-0002](https://github.com/ailever/openapi/blob/master/source/MA-0002.py)] Reinforcement Learning
