@@ -342,9 +342,9 @@ source('ST-0000')
   - [Confidence intervals](https://github.com/ailever/ailever/wiki/Statistics#estimation)
   - [Prediction intervals](https://github.com/ailever/ailever/wiki/Statistics#estimation)
 - [estimation] [Density Estimation](https://github.com/ailever/ailever/wiki/Statistics#estimation)
-- [stochastic processes] Hidden Markov model
-- [stochastic processes] Markov process
-- [stochastic processes] Gaussian process
+- [stochastic process] Hidden Markov model
+- [stochastic process] Markov process
+- [stochastic process] [Gaussian process](https://github.com/ailever/ailever/wiki/Statistics#stochastics-process)
 
 
 
