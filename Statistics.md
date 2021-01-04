@@ -2605,7 +2605,7 @@ plt.grid()
 
 
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
-# [stochastic processes]
+# [stochastic process]
 
 <details><summary>Gaussian Process</summary>
 
