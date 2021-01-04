@@ -1,6 +1,15 @@
 Welcome to the ailever wiki!  
 Fill in the wiki form with an order based on methodologies or topics  
-[ailever-openapi](https://github.com/ailever/openapi/tree/master/source)|
+[AIL-main](https://github.com/ailever/ailever.github.io)|
+[AIL-programming-language](https://github.com/ailever/programming-language)|
+[AIL-numerical-method](https://github.com/ailever/numerical-method)|
+[AIL-statistics](https://github.com/ailever/statistics)|
+[AIL-machine-learning](https://github.com/ailever/machine-learning)|
+[AIL-deep-learning](https://github.com/ailever/deep-learning)|
+[AIL-reinforcement-learning](https://github.com/ailever/reinforcement-learning)|
+[AIL-applications](https://github.com/ailever/applications)|
+[AIL-security](https://github.com/ailever/security)|
+[AIL-openapi](https://github.com/ailever/openapi)|
 [datascienceschool](https://datascienceschool.net/intro.html)|
 [paperswithcode](https://paperswithcode.com/sota)|
 [sololearn](https://www.sololearn.com/Courses/)|
