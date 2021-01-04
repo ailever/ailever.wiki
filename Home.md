@@ -460,6 +460,7 @@ source('UT-0000')
 
 ## [Materials](https://github.com/ailever/openapi/tree/master/source)
 [latex](https://en.wikipedia.org/wiki/Help:Displaying_a_formula)|
+[katex](https://katex.org/docs/supported.html)|
 ```python
 from ailever.utils import source
 source('MA-0000')
