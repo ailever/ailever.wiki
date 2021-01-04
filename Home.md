@@ -449,3 +449,4 @@ source('UT-0000')
 
 ## [Materials](https://github.com/ailever/openapi/tree/master/source)
 - [analysis◇[MA-0000](https://github.com/ailever/openapi/blob/master/source/MA-0000.py)] SARIMA
+- [analysis◇[MA-0001](https://github.com/ailever/openapi/blob/master/source/MA-0001.py)] COVID-19
