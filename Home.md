@@ -1,6 +1,7 @@
 Welcome to the ailever wiki!  
 Fill in the wiki form with an order based on methodologies or topics  
-- [AIL-main](https://github.com/ailever/ailever.github.io)
+- [AIL-homepage](https://github.com/ailever/ailever.github.io)
+- [AIL-main](https://github.com/ailever/ailever)
 - [AIL-programming-language](https://github.com/ailever/programming-language)
 - [AIL-numerical-method](https://github.com/ailever/numerical-method)
 - [AIL-statistics](https://github.com/ailever/statistics)
