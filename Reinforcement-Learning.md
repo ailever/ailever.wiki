@@ -105,6 +105,8 @@ mdp = MDP(actions, observation['grid'])
 print(f'Initial State : {mdp.s}')
 print(f'Observation Space : {mdp.observation_space}')
 print(f'Action Space : {mdp.action_space}')
+print(f'Transition Probability : \n{mdp.PTensor}')
+print(f'Reward : \n{mdp.RTensor}')
 
 mdp.reset()
 step = 0
