@@ -42,7 +42,7 @@ class MDP(discrete.DiscreteEnv):
     def __init__(self, actions, grid):
         nA = len(actions)
         nS = np.prod(grid)
-        isd = np.ones(nS) / nS # Initial state distribution is uniform
+        isd = np.ones(nS) / nS                      # Initial state distribution is uniform
 
         self.A = np.arange(nA)                      # self.A : Action Space
         self.S = np.arange(nS)                      # self.S : State Space
