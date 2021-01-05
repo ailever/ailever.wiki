@@ -22,6 +22,20 @@ class MDP(discrete.DiscreteEnv):
     P : Transition Probability
     R : Reward
     """
+    """
+        >>> import numpy as np
+            from gym.envs.toy_text import discrete
+
+            class MDP(discrete.DiscreteEnv):~
+
+            mdp = MDP(actions, grid)
+            step = 0
+            while:
+                action = np.random.randint(low=0, high=4)
+                mdp.render(step)
+                next_state, reward, done, info = mdp.step(action); step += 1
+                if done : break
+    """
 
     metadata = {'render.modes': ['human', 'ansi']}
 
@@ -34,23 +48,9 @@ class MDP(discrete.DiscreteEnv):
         self.S = np.arange(nS)                      # self.S : State Space
         self.PTensor = np.zeros(shape=(nA, nS, nS)) # self.PTensor : Transition Probability
         self.RTensor = np.zeros(shape=(nS, nA))     # self.RTensor : Reward
-        
+
+        # P[state][action] = [(probabilty, state_change(state, action), reward(state, action), termination_query(state_change(state, action)))]
         P = self.update(actions, grid, nS)
-        """
-        P[state][action] = [(probabilty, state_change(state, action), reward(state, action), termination_query(state_change(state, action)))]
-
-        >>> import numpy as np
-            from gym.envs.toy_text import discrete
-
-            class MDP(discrete.DiscreteEnv):~
-
-            mdp = MDP(actions, grid)
-            while:
-                action = np.random.randint(low=0, high=4)
-                mdp.render()
-                next_state, reward, done, info = mdp.step(action)
-                if done : break
-        """
         super(MDP, self).__init__(nS, nA, P, isd)
 
     def update(self, actions, grid, nS):
