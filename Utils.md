@@ -531,6 +531,21 @@ container = np.array([[[1,1,1],
 boolean_index = container == 1
 container[boolean_index]
 ```
+```python
+import numpy as np
+
+container = np.array([[[1,1,1],
+                       [2,2,2]],
+
+                      [[3,3,3], 
+                       [4,4,4]],
+
+                      [[5,5,5],
+                       [6,6,6]]])
+it = np.nditer(container, flags=['multi_index'])
+while not it.finished:
+    print(it.iterindex, it.multi_index, it.value); it.iternext()
+```
 
 </details>
 
