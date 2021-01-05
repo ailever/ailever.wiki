@@ -37,6 +37,9 @@ source('SI-0000')
 ## [Financial Engineering](https://github.com/ailever/ailever/wiki/Financial-Engineering)
 [pandas-datareader](https://pydata.github.io/pandas-datareader/index.html)|
 [quant-c-library](https://www.marketcalls.in/algo-trading/top-quant-c-library-quantitative-finance.html)|
+```bash
+$ curl -O https://raw.githubusercontent.com/ailever/openapi/master/source/FI-theory.md
+```
 ```python
 from ailever.utils import source
 source('FI-0000')
@@ -56,6 +59,9 @@ source('FI-0000')
 
 ## [Artificial Intelligence](https://github.com/ailever/ailever/wiki/Artificial-Intelligence)
 [librosa](https://librosa.org/doc/latest/index.html)|
+```bash
+$ curl -O https://raw.githubusercontent.com/ailever/openapi/master/source/AI-theory.md
+```
 ```python
 from ailever.utils import source
 source('AI-0000')
@@ -78,6 +84,9 @@ source('AI-0000')
 [rl-baselines-zoo](https://github.com/araffin/rl-baselines-zoo)|
 [policy gradient](https://lilianweng.github.io/lil-log/2018/04/08/policy-gradient-algorithms.html)|
 [openai spinningup](https://spinningup.openai.com/en/latest/index.html)|
+```bash
+$ curl -O https://raw.githubusercontent.com/ailever/openapi/master/source/RL-theory.md
+```
 ```python
 from ailever.utils import source
 source('RL-0000')
@@ -94,6 +103,9 @@ source('RL-0000')
 [transformers](https://huggingface.co/transformers/index.html)|
 [open-mmlab](https://github.com/open-mmlab)|
 [gan](https://github.com/eriklindernoren/PyTorch-GAN/tree/master/implementations)|
+```bash
+$ curl -O https://raw.githubusercontent.com/ailever/openapi/master/source/DL-theory.md
+```
 ```python
 from ailever.utils import source
 source('DL-0000')
@@ -153,6 +165,9 @@ source('DL-0000')
 ## [Machine Learning](https://github.com/ailever/ailever/wiki/Machine-Learning)
 [scikit-learn](https://scikit-learn.org/stable/modules/classes.html)|
 [mlxtend](http://rasbt.github.io/mlxtend/)|
+```bash
+$ curl -O https://raw.githubusercontent.com/ailever/openapi/master/source/ML-theory.md
+```
 ```python
 from ailever.utils import source
 source('ML-0000')
@@ -204,6 +219,9 @@ source('ML-0000')
 [quantecon](https://quantecon.org/)|
 [hmmlearn](https://hmmlearn.readthedocs.io/en/latest/tutorial.html)|
 [pymc3](https://docs.pymc.io/api.html)|
+```bash
+$ curl -O https://raw.githubusercontent.com/ailever/openapi/master/source/ST-theory.md
+```
 ```python
 from ailever.utils import source
 source('ST-0000')
@@ -370,6 +388,9 @@ source('ST-0000')
 [scipy](https://docs.scipy.org/doc/scipy/reference/)|
 [sympy](https://docs.sympy.org/latest/py-modindex.html)|
 [symfit](https://symfit.readthedocs.io/en/stable/index.html)|
+```bash
+$ curl -O https://raw.githubusercontent.com/ailever/openapi/master/source/NM-theory.md
+```
 ```python
 from ailever.utils import source
 source('NM-0000')
