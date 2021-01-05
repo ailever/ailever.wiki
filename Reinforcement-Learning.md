@@ -49,7 +49,7 @@ class MDP(discrete.DiscreteEnv):
         self.PTensor = np.zeros(shape=(nA, nS, nS)) # self.PTensor : Transition Probability
         self.RTensor = np.zeros(shape=(nS, nA))     # self.RTensor : Reward
 
-        # P[state][action] = [(probabilty, state_change(state, action), reward(state, action), termination_query(state_change(state, action)))]
+        # P[state][action] = [(probabilty, MDProcess(state, action), reward(state, action), termination_query(MDProcess(state, action)))]
         P = self.update(actions, grid, nS)
         super(MDP, self).__init__(nS, nA, P, isd)
 
@@ -57,17 +57,19 @@ class MDP(discrete.DiscreteEnv):
         def termination_query(state):
             return state == 0 or state == (nS - 1)
 
-        def state_change(state, action=None):
-            if state == nS-1:
-                return state
+        def MDProcess(state, action=None):
+            new_state = state + action
+            if new_state < nS-1:
+                return new_state
             else:
-                return state + 1
+                new_state = nS-1
+                return new_state
 
         def reward(state, action=None):
             if termination_query(state) : return 0.0 
             else : return -1.0
 
-        # P[s][a] = (prob, next_state, reward, is_done)
+        # P[state][action] = (prob, next_state, reward, is_done)
         P = {}
         grid_array = np.empty(grid)
         it = np.nditer(grid_array, flags=['multi_index'])
@@ -75,7 +77,7 @@ class MDP(discrete.DiscreteEnv):
             state = it.iterindex
             P[state] = {} 
             for action in self.A:
-                new_state = state_change(state, action)
+                new_state = MDProcess(state, action)
                 P[state][action] = [(1.0, new_state, reward(state, action), termination_query(new_state))]
             it.iternext()
 
@@ -100,7 +102,7 @@ actions['c'] = 2
 actions['d'] = 3
 
 observation = {}
-observation['grid'] = (3, 8)
+observation['grid'] = (3, 3)
 mdp = MDP(actions, observation['grid'])
 print(f'Initial State : {mdp.s}')
 print(f'Observation Space : {mdp.observation_space}')
