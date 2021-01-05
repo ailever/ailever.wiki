@@ -23,7 +23,7 @@ Fill in the wiki form with an order based on methodologies or topics
 ***
 
 
-<br><br><br>
+<br>
 ## [Society Issue](https://github.com/ailever/ailever/wiki/Society-Issue)
 ```python
 from ailever.utils import source
