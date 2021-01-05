@@ -49,21 +49,21 @@ class MDP(discrete.DiscreteEnv):
         self.PTensor = np.zeros(shape=(nA, nS, nS)) # self.PTensor : Transition Probability
         self.RTensor = np.zeros(shape=(nS, nA))     # self.RTensor : Reward
 
-        # P[state][action] = [(probabilty, MDProcess(state, action), reward(state, action), termination_query(MDProcess(state, action)))]
+        # P[state][action] = [(probabilty, ProcessCore(state, action), reward(state, action), termination_query(ProcessCore(state, action)))]
         P = self.update(actions, grid, nS)
         super(MDP, self).__init__(nS, nA, P, isd)
 
     def update(self, actions, grid, nS):
-        def termination_query(state):
-            return state == 0 or state == (nS - 1)
-
-        def MDProcess(state, action=None):
+        def ProcessCore(state, action=None):
             new_state = state + action
             if new_state < nS-1:
                 return new_state
             else:
                 new_state = nS-1
                 return new_state
+
+        def termination_query(state):
+            return state == 0 or state == (nS - 1)
 
         def reward(state, action=None):
             if termination_query(state) : return 0.0 
@@ -77,7 +77,7 @@ class MDP(discrete.DiscreteEnv):
             state = it.iterindex
             P[state] = {} 
             for action in self.A:
-                new_state = MDProcess(state, action)
+                new_state = ProcessCore(state, action)
                 P[state][action] = [(1.0, new_state, reward(state, action), termination_query(new_state))]
             it.iternext()
 
