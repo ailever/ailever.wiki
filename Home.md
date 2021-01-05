@@ -93,6 +93,7 @@ source('RL-0000')
 ```
 - [theory◆[RL-theory](https://github.com/ailever/openapi/blob/master/source/RL-theory.md)] Reinforcement Learning Theory
 - [value-based] Grid World Environment
+  - P : Transition Matrix
 - [value-based] Synchronous Dynamic Programming
 - [value-based] Asynchronous Dynamic Programming
   - In-Place DP (Full Sweeping)
