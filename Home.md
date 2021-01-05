@@ -92,8 +92,7 @@ from ailever.utils import source
 source('RL-0000')
 ```
 - [theory◆[RL-theory](https://github.com/ailever/openapi/blob/master/source/RL-theory.md)] Reinforcement Learning Theory
-- [value-based] Grid World Environment
-  - P : Transition Matrix
+- [value-based] [Markov Decision Process](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
 - [value-based] Synchronous Dynamic Programming
 - [value-based] Asynchronous Dynamic Programming
   - In-Place DP (Full Sweeping)
@@ -102,7 +101,6 @@ source('RL-0000')
 - [value-based] Policy Evaluation
   - Monte-Carlo Policy Evaluation : Non-Bootstrap, Unbiased estimator of Value function
   - Temporal-Difference Policy Evaluation : Bootstrap, Biased estimator of Value function
-- [value-based] [Markov Decision Process](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
 
 
 
