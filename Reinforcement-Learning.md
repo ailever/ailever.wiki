@@ -6,3 +6,121 @@
 </details>
 
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
+## [value-based]
+
+<details><summary>Reinforcement Learning</summary>
+
+```python
+import numpy as np
+from gym.envs.toy_text import discrete
+
+class MDP(discrete.DiscreteEnv):
+    """
+    MDP = <S,A,P,R>
+    S : State Space
+    A : Action Space
+    P : Transition Probability
+    R : Reward
+    """
+
+    metadata = {'render.modes': ['human', 'ansi']}
+
+    def __init__(self, actions, grid):
+        nA = len(actions)
+        nS = np.prod(grid)
+        isd = np.ones(nS) / nS # Initial state distribution is uniform
+
+        self.A = np.arange(nA)                      # self.A : Action Space
+        self.S = np.arange(nS)                      # self.S : State Space
+        self.PTensor = np.zeros(shape=(nA, nS, nS)) # self.PTensor : Transition Probability
+        self.RTensor = np.zeros(shape=(nS, nA))     # self.RTensor : Reward
+        
+        P = self.update(actions, grid, nS)
+        """
+        P[state][action] = [(probabilty, state_change(state, action), reward(state, action), termination_query(state_change(state, action)))]
+
+        >>> import numpy as np
+            from gym.envs.toy_text import discrete
+
+            class MDP(discrete.DiscreteEnv):~
+
+            mdp = MDP(actions, grid)
+            while:
+                action = np.random.randint(low=0, high=4)
+                mdp.render()
+                next_state, reward, done, info = mdp.step(action)
+                if done : break
+        """
+        super(MDP, self).__init__(nS, nA, P, isd)
+
+    def update(self, actions, grid, nS):
+        def termination_query(state):
+            return state == 0 or state == (nS - 1)
+
+        def state_change(state, action=None):
+            if state == nS-1:
+                return state
+            else:
+                return state + 1
+
+        def reward(state, action=None):
+            if termination_query(state) : return 0.0 
+            else : return -1.0
+
+        # P[s][a] = (prob, next_state, reward, is_done)
+        P = {}
+        grid_array = np.empty(grid)
+        it = np.nditer(grid_array, flags=['multi_index'])
+        while not it.finished:
+            state = it.iterindex
+            P[state] = {} 
+            for action in self.A:
+                new_state = state_change(state, action)
+                P[state][action] = [(1.0, new_state, reward(state, action), termination_query(new_state))]
+            it.iternext()
+
+        for state in P.keys():
+            for action in P[state].keys():
+                prob, new_state, reward, done = P[state][action][0]
+                self.PTensor[action, state, new_state] = prob
+                self.RTensor[state, action] = reward
+
+        return P
+
+    def render(self, info, mode='human', verbose=False):
+        if verbose : return
+        print(f'\n[ STEP : {step} ]')
+        print(f'- Current State : {self.s}')
+
+
+actions = {}
+actions['UP'] = 0
+actions['RIGHT'] = 1
+actions['DOWN'] = 2
+actions['LEFT'] = 3
+
+observation = {}
+observation['grid'] = (4, 4)
+mdp = MDP(actions, observation['grid'])
+print(f'Initial State : {mdp.s}')
+print(f'Observation Space : {mdp.observation_space}')
+print(f'Action Space : {mdp.action_space}')
+
+mdp.reset()
+step = 0
+while True:
+    seed = np.random.randint(low=0, high=4)
+    index_ = tuple(actions.values()).index(seed)
+    index = tuple(actions.keys())[index_]
+    action = actions[index]
+    
+    mdp.render(step)
+    next_state, reward, done, info = mdp.step(action); step += 1
+    print(f'- Next State : {next_state}')
+    print(f'- Reward : {reward}')
+    print(f'- Termination : {done}')
+
+    if done : break
+```
+
+</details>
