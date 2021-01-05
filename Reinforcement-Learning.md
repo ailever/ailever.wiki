@@ -87,7 +87,7 @@ class MDP(discrete.DiscreteEnv):
 
         return P
 
-    def render(self, info, mode='human', verbose=False):
+    def render(self, step, mode='human', verbose=False):
         if verbose : return
         print(f'\n[ STEP : {step} ]')
         print(f'- Current State : {self.s}')
