@@ -94,13 +94,13 @@ class MDP(discrete.DiscreteEnv):
 
 
 actions = {}
-actions['UP'] = 0
-actions['RIGHT'] = 1
-actions['DOWN'] = 2
-actions['LEFT'] = 3
+actions['a'] = 0
+actions['b'] = 1
+actions['c'] = 2
+actions['d'] = 3
 
 observation = {}
-observation['grid'] = (4, 4)
+observation['grid'] = (3, 8)
 mdp = MDP(actions, observation['grid'])
 print(f'Initial State : {mdp.s}')
 print(f'Observation Space : {mdp.observation_space}')
@@ -118,6 +118,7 @@ while True:
     
     mdp.render(step)
     next_state, reward, done, info = mdp.step(action); step += 1
+    print(f'- Action : {index}')
     print(f'- Next State : {next_state}')
     print(f'- Reward : {reward}')
     print(f'- Termination : {done}')
