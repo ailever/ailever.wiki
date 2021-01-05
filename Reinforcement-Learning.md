@@ -8,7 +8,7 @@
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [value-based]
 
-<details><summary>Reinforcement Learning</summary>
+<details><summary>Markov Decision Process</summary>
 
 ```python
 import numpy as np
