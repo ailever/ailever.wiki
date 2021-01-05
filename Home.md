@@ -22,6 +22,8 @@ Fill in the wiki form with an order based on methodologies or topics
 
 ***
 
+
+<br><br><br>
 ## [Society Issue](https://github.com/ailever/ailever/wiki/Society-Issue)
 ```python
 from ailever.utils import source
@@ -34,6 +36,7 @@ source('SI-0000')
 
 
 
+<br><br><br>
 ## [Financial Engineering](https://github.com/ailever/ailever/wiki/Financial-Engineering)
 [pandas-datareader](https://pydata.github.io/pandas-datareader/index.html)|
 [quant-c-library](https://www.marketcalls.in/algo-trading/top-quant-c-library-quantitative-finance.html)|
@@ -56,7 +59,7 @@ source('FI-0000')
 
 
 
-
+<br><br><br>
 ## [Artificial Intelligence](https://github.com/ailever/ailever/wiki/Artificial-Intelligence)
 [librosa](https://librosa.org/doc/latest/index.html)|
 ```bash
@@ -76,7 +79,7 @@ source('AI-0000')
 
 
 
-
+<br><br><br>
 ## [Reinforcement Learning](https://github.com/ailever/ailever/wiki/Reinforcement-Learning)
 [gym](https://github.com/openai/gym)|[rlcard](http://rlcard.org/)|
 [Softlearning](https://github.com/rail-berkeley/softlearning)|
@@ -103,7 +106,7 @@ source('RL-0000')
   - Temporal-Difference Policy Evaluation : Bootstrap, Biased estimator of Value function
 
 
-
+<br><br><br>
 ## [Deep Learning](https://github.com/ailever/ailever/wiki/Deep-Learning)
 [pytorch](https://pytorch.org/docs/stable/index.html)|
 [torch-summary](https://github.com/tyleryep/torch-summary)|
@@ -169,7 +172,7 @@ source('DL-0000')
 
 
 
-
+<br><br><br>
 ## [Machine Learning](https://github.com/ailever/ailever/wiki/Machine-Learning)
 [scikit-learn](https://scikit-learn.org/stable/modules/classes.html)|
 [mlxtend](http://rasbt.github.io/mlxtend/)|
@@ -217,7 +220,7 @@ source('ML-0000')
 
 
 
-
+<br><br><br>
 ## [Statistics](https://github.com/ailever/ailever/wiki/Statistics)
 [numpy](https://numpy.org/doc/stable/contents.html)|
 [scipy](https://docs.scipy.org/doc/scipy/reference/)|
@@ -390,7 +393,7 @@ source('ST-0000')
 
 
 
-
+<br><br><br>
 ## [Numerical Method](https://github.com/ailever/ailever/wiki/Numerical-Method)
 [FEniCS](https://fenicsproject.org/)|
 [scipy](https://docs.scipy.org/doc/scipy/reference/)|
@@ -425,7 +428,7 @@ source('NM-0000')
 
 
 
-
+<br><br><br>
 ## [Programming Language](https://github.com/ailever/ailever/wiki/Programming-Language)
 [ipaddress](https://lite.ip2location.com/ip-address-ranges-by-country)|
 [repl](https://repl.it/languages/)|
@@ -445,7 +448,7 @@ source('PL-0000')
 
 
 
-
+<br><br><br>
 ## [Utils](https://github.com/ailever/ailever/wiki/Utils)
 [pyautogui](https://pyautogui.readthedocs.io/en/latest/keyboard.html)|
 [urllib](https://docs.python.org/3/library/urllib.html)|
@@ -492,7 +495,7 @@ source('UT-0000')
 - [visualization] [plotly : subplots](https://github.com/ailever/ailever/wiki/Utils#visualization)
 
 
-
+<br><br><br>
 ## [Materials](https://github.com/ailever/openapi/tree/master/source)
 [latex](https://en.wikipedia.org/wiki/Help:Displaying_a_formula)|
 [katex](https://katex.org/docs/supported.html)|
