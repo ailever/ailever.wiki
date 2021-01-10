@@ -1525,10 +1525,9 @@ fig.show()
 </details>
 
 
-<details><summary>Utils</summary>
+<details><summary>Parallel Coordinates Chart</summary>
 
 ```python
-import plotly.express as px
 import plotly.graph_objects as go
 
 p = {'values':[0,1,2,3,4]}
