@@ -1525,6 +1525,24 @@ fig.show()
 </details>
 
 
+<details><summary>Utils</summary>
+
+```python
+import plotly.express as px
+import plotly.graph_objects as go
+
+p = {'values':[0,1,2,3,4]}
+q = {'values':[5,6,5,6,7]}
+r = {'values':[3,3,4,6,5]}
+s = {'values':[5,1,2,3,4]}
+fig = go.Figure(data=go.Parcoords(dimensions=[p,q,r,s]))
+fig.show()
+```
+
+</details>
+
+
+
 <br><br><br>
 
 ***
