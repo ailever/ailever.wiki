@@ -1526,7 +1526,7 @@ fig.show()
 </details>
 
 
-<details><summary>Parallel Coordinates Chart</summary>
+<details><summary>plotly : Parallel Coordinates Chart</summary>
 
 ```python
 import plotly.graph_objects as go
