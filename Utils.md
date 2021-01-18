@@ -1449,6 +1449,24 @@ def display_value(value):
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [visualization]
 
+<details><summary>matplotlib : multiple axes</summary>
+
+```python
+import statsmodels.api as sm
+import matplotlib.pyplot as plt
+
+data = sm.datasets.macrodata.load_pandas().data.set_index('year')
+_, axes = plt.subplots(len(data.columns), figsize=(10,20))
+
+for i, ax in enumerate(axes.flatten()):
+    ax.plot(data[data.columns[i]])
+    ax.set_title(data.columns[i])
+plt.tight_layout()
+```
+
+</details>
+
+
 
 <details><summary>dash : Card Grid</summary>
 
