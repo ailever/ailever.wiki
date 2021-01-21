@@ -317,6 +317,31 @@ import statsmodels.api as sm
 
 sm.datasets.macrodata.load_pandas().data
 sm.datasets.sunspots.load_pandas().data
+sm.datasets.anes96.load_pandas().data
+sm.datasets.cancer.load_pandas().data
+sm.datasets.ccard.load_pandas().data
+sm.datasets.china_smoking.load_pandas().data
+sm.datasets.co2.load_pandas().data
+sm.datasets.committee.load_pandas().data
+sm.datasets.copper.load_pandas().data
+sm.datasets.cpunish.load_pandas().data
+sm.datasets.elnino.load_pandas().data
+sm.datasets.engel.load_pandas().data
+sm.datasets.fair.load_pandas().data
+sm.datasets.fertility.load_pandas().data
+sm.datasets.grunfeld.load_pandas().data
+sm.datasets.heart.load_pandas().data
+sm.datasets.interest_inflation.load_pandas().data
+sm.datasets.longley.load_pandas().data
+sm.datasets.modechoice.load_pandas().data
+sm.datasets.nile.load_pandas().data
+sm.datasets.randhie.load_pandas().data
+sm.datasets.scotland.load_pandas().data
+sm.datasets.spector.load_pandas().data
+sm.datasets.stackloss.load_pandas().data
+sm.datasets.star98.load_pandas().data
+sm.datasets.statecrime.load_pandas().data
+sm.datasets.strikes.load_pandas().data
 ```
 - [scikit-learn datasets](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.datasets)
 ```python
