@@ -30,7 +30,7 @@ coef = np.polyfit(xdata, ydata, degree); print(f'Coefficients: {coef}')
 
 # Plot the result
 plt.plot(xdata, ydata)
-plt.plot(xdata, polynomial(xdata, coef), ':')
+plt.plot(xdata, taylor_series(xdata, coef), ':')
 plt.xlabel('x')
 plt.ylabel('y')
 plt.show()
