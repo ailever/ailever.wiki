@@ -1,6 +1,7 @@
 [arima1](https://people.duke.edu/~rnau/411arim.htm)|
 [arima2](http://matthieustigler.github.io/Lectures/Lect2ARMA.pdf)|
-[otexts](https://otexts.com/fppkr/)|
+[otexts(kr)](https://otexts.com/fppkr/)|
+[otexts(en)](https://otexts.com/fpp3/)|
 
 <details><summary>Statistics</summary>
 
