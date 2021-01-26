@@ -2,6 +2,7 @@
 [arima2](http://matthieustigler.github.io/Lectures/Lect2ARMA.pdf)|
 [otexts(kr)](https://otexts.com/fppkr/)|
 [otexts(en)](https://otexts.com/fpp3/)|
+[statsmodels-example](https://www.statsmodels.org/stable/examples/index.html)|
 
 <details><summary>Statistics</summary>
 
