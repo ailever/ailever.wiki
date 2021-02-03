@@ -71,8 +71,8 @@ from ailever.utils import source
 source('AI-0000')
 ```
 - [sound]
-- [vision]
-- [language] [Word Cloud](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#language)
+- [computer vision]
+- [natural language processing] [Word Cloud](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#language)
 
 
 
