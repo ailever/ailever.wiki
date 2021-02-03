@@ -72,7 +72,7 @@ source('AI-0000')
 ```
 - [sound]
 - [computer vision]
-- [natural language processing] [Word Cloud](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#language)
+- [natural language processing] [Word Cloud](https://github.com/ailever/ailever/wiki/Artificial-Intelligence#natural-language-processing)
 
 
 
