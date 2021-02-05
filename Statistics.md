@@ -3,6 +3,7 @@
 [otexts(kr)](https://otexts.com/fppkr/)|
 [otexts(en)](https://otexts.com/fpp3/)|
 [statsmodels-api](https://www.statsmodels.org/devel/api.html)|
+[statsmodels-userguide](https://www.statsmodels.org/stable/user-guide.html)|
 [statsmodels-example](https://www.statsmodels.org/stable/examples/index.html)|
 
 <details><summary>Statistics</summary>
