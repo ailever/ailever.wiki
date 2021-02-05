@@ -1,6 +1,11 @@
 [statsmodels-api](https://www.statsmodels.org/devel/api.html)|
 [statsmodels-userguide](https://www.statsmodels.org/stable/user-guide.html)|
 [statsmodels-example](https://www.statsmodels.org/stable/examples/index.html)|
+[Financial Econometrics1](http://statmath.wu.ac.at/~hauser/LVs/FinEtricsQF/FEtrics_Chp1.pdf)|
+[Financial Econometrics1](http://statmath.wu.ac.at/~hauser/LVs/FinEtricsQF/FEtrics_Chp2.pdf)|
+[Financial Econometrics1](http://statmath.wu.ac.at/~hauser/LVs/FinEtricsQF/FEtrics_Chp3.pdf)|
+[Financial Econometrics1](http://statmath.wu.ac.at/~hauser/LVs/FinEtricsQF/FEtrics_Chp4.pdf)|
+[Financial Econometrics1](http://statmath.wu.ac.at/~hauser/LVs/FinEtricsQF/FEtrics_Chp5.pdf)|
 [arima1](https://people.duke.edu/~rnau/411arim.htm)|
 [arima2](http://matthieustigler.github.io/Lectures/Lect2ARMA.pdf)|
 [otexts(kr)](https://otexts.com/fppkr/)|
