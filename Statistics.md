@@ -13,6 +13,7 @@
 [blog](http://blog.naver.com/PostList.nhn?blogId=yonxman&from=postList&categoryNo=1)|
 [VAR](http://w.databaser.net/moniwiki/pds/TimeSeries/%EB%B2%A1%ED%84%B0%EC%9E%90%EA%B8%B0%ED%9A%8C%EA%B7%80_VAR_%EB%AA%A8%ED%98%95%EC%9D%98_%EC%9D%B4%ED%95%B4PDF.pdf)|
 [VECM](https://gist.github.com/yogabonito/b532e20b64587c19198f1aacb5ddfca2)|
+[VECM Example](http://www.kahps.org/data/_research/201612/15052240386714.pdf)|
 
 <details><summary>Statistics</summary>
 
