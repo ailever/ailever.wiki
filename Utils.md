@@ -513,7 +513,7 @@ $ scrapy startproject "[CRAWLER]"
 `cmd`:`./CRAWLER/`
 ```bash
 $ scrapy genspider "[SPIDER]" "[URL]"
-$ scrapy crawl "[SPIDER]" -o "[OUTFILE]" -t "[json|jsonlines|jl|csv|xml|marshal|pickle]"
+$ scrapy crawl "[SPIDER]" -o "[OUTFILE]" -t "[json|jsonlines|jl|csv|xml|marshal|pickle]" --nolog
 ```
 `cmd`:`./CRAWLER/CRAWLER/spiders/`
 ```bash
