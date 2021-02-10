@@ -475,8 +475,14 @@ response.url
 response.urljoin('[SUB_URL]')
 response.text
 response.body
+response.css('[CSS_SELECTOR]').get()
 response.css('[CSS_SELECTOR]').getall()
+response.css('[CSS_SELECTOR]').extract_first()
+response.css('[CSS_SELECTOR]').extract()
+response.xpath('[XPATH]').get()
 response.xpath('[XPATH]').getall()
+response.xpath('[XPATH]').extract_first()
+response.xpath('[XPATH]').extract()
 ```
 
 </details>
