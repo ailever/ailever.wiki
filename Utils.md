@@ -465,13 +465,14 @@ driver.quit()
 <details><summary>Crawler : scrapy(shell)</summary>
 
 ```bash
-$ scrapy shell 'URL'
+$ scrapy shell '[URL]'
 ```
 ```python
-fetch
+view(response)
+fetch('[URL]')
 
-response
 response.url
+response.urljoin('[SUB_URL]')
 response.text
 response.body
 response.css
