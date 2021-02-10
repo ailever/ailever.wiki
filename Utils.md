@@ -492,6 +492,45 @@ response.xpath('[XPATH]').extract()
 
 <details><summary>Crawler : scrapy(spider)</summary>
 
+`DIR STRUCTURE`
+```
+CRAWLER
+-- CRAWLER
+---- __init__.py
+---- items.py
+---- middlewares.py
+---- pipelines.py
+---- settings.py
+---- spiders
+------ __init__.py
+------ SPIDER.py
+--scrapy.cfg
+```
+`./`
+```bash
+$ scrapy startproject "[CRAWLER]"
+```
+`./CRAWLER/`
+```bash
+$ scrapy genspider "[SPIDER]" "[URL]"
+```
+`./CRAWLER/CRAWLER/spiders/SPIDER.py`
+```python
+
+```
+`./CRAWLER/CRAWLER/settings.py`
+```python
+
+```
+`./CRAWLER/CRAWLER/items.py`
+```python
+
+```
+`./CRAWLER/CRAWLER/pipelines.py`
+```python
+
+```
+`./CRAWLER/CRAWLER/middlewares.py`
 ```python
 
 ```
