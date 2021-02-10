@@ -465,7 +465,7 @@ driver.quit()
 <details><summary>Crawler : scrapy(shell)</summary>
 
 ```bash
-$ scrapy shell '[URL]'
+$ scrapy shell '[URL]' --set="ROBOTSTXT_OBEY=False"
 ```
 ```python
 view(response)
@@ -473,6 +473,8 @@ fetch('[URL]')
 
 response.url
 response.urljoin('[SUB_URL]')
+response.status
+response.meta
 response.text
 response.body
 response.css('[CSS_SELECTOR]').get()
