@@ -517,7 +517,7 @@ $ scrapy crawler "[SPIDER]" -o "[OUTFILE]" -t "[json|jsonlines|jl|csv|xml|marsha
 ```
 `cmd`:`./CRAWLER/CRAWLER/spiders/`
 ```bash
-$ scrapy runspider SPIDER.py
+$ scrapy runspider SPIDER.py --nolog
 ```
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
 ```python
