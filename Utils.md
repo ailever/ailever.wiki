@@ -495,16 +495,16 @@ response.xpath('[XPATH]').extract()
 `DIR STRUCTURE`
 ```
 CRAWLER
--- CRAWLER
----- __init__.py
----- items.py
----- middlewares.py
----- pipelines.py
----- settings.py
----- spiders
------- __init__.py
------- SPIDER.py
---scrapy.cfg
+|-- CRAWLER
+|---- __init__.py
+|---- items.py
+|---- middlewares.py
+|---- pipelines.py
+|---- settings.py
+|---- spiders
+|------ __init__.py
+|------ SPIDER.py
+|-- scrapy.cfg
 ```
 `./`
 ```bash
