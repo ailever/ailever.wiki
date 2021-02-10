@@ -475,8 +475,8 @@ response.url
 response.urljoin('[SUB_URL]')
 response.text
 response.body
-response.css
-response.xpath
+response.css('[CSS_SELECTOR]').getall()
+response.xpath('[XPATH]').getall()
 ```
 
 </details>
