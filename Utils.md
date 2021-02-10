@@ -516,19 +516,38 @@ $ scrapy genspider "[SPIDER]" "[URL]"
 ```
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
 ```python
+import scrapy
 
+class CrawlerSpiderSpider(scrapy.Spider):
+    name = 'SPIDER'
+    allowed_domains = ['naver.com']
+    start_urls = ['https://naver.com/']
+    
+    def parse(self, response):
+        pass
 ```
 `./CRAWLER/CRAWLER/settings.py`
 ```python
-
+BOT_NAME = 'CRAWLER'
+ROBOTSTXT_OBEY = True
+DOWNLOAD_DELAY = 1
 ```
 `./CRAWLER/CRAWLER/items.py`
 ```python
+import scrapy
 
+class CrawlerItem(scrapy.Item):
+    # define the fields for your item here like:
+    # name = scrapy.Field()
+    pass
 ```
 `./CRAWLER/CRAWLER/pipelines.py`
 ```python
+from itemadapter import ItemAdapter
 
+class CrawlerPipeline:
+    def process_item(self, item, spider):
+        return item
 ```
 `./CRAWLER/CRAWLER/middlewares.py`
 ```python
