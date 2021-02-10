@@ -462,7 +462,26 @@ driver.quit()
 </details>
 
 
-<details><summary>Crawler : scrapy</summary>
+<details><summary>Crawler : scrapy(shell)</summary>
+
+```bash
+$ scrapy shell 'URL'
+```
+```python
+fetch
+
+response
+response.url
+response.text
+response.body
+response.css
+response.xpath
+```
+
+</details>
+
+
+<details><summary>Crawler : scrapy(spider)</summary>
 
 ```python
 
