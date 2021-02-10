@@ -506,13 +506,18 @@ CRAWLER
 |------ SPIDER.py
 |-- scrapy.cfg
 ```
-`./`
+`cmd`:`./`
 ```bash
 $ scrapy startproject "[CRAWLER]"
 ```
-`./CRAWLER/`
+`cmd`:`./CRAWLER/`
 ```bash
 $ scrapy genspider "[SPIDER]" "[URL]"
+$ scrapy crawler "[SPIDER]" -o "[OUTFILE]" -t "[json|jsonlines|jl|csv|xml|marshal|pickle]"
+```
+`cmd`:`./CRAWLER/CRAWLER/spiders/`
+```bash
+$ scrapy runspider SPIDER.py
 ```
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
 ```python
