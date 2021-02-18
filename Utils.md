@@ -605,7 +605,7 @@ DEFAULT_REQUEST_HEADERS = {
 
 </details>
 
-<details><summary>Crawler : scrapy | https://en.wikipedia.org/wiki/Special:PrefixIndex/List </summary>
+<details><summary>Crawler : scrapy | Special pages - All pages with prefix </summary>
 
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
 ```python
@@ -649,7 +649,7 @@ DEFAULT_REQUEST_HEADERS = {
 </details>
 
 
-<details><summary>Crawler : scrapy | https://en.wikipedia.org/w/index.php?title=Special:Search&limit=500&offset=0&profile=default&search=korea&advancedSearch-current=%7B%7D&ns0=1 </summary>
+<details><summary>Crawler : scrapy | Special pages - Search </summary>
 
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
 ```python
