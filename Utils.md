@@ -649,6 +649,52 @@ DEFAULT_REQUEST_HEADERS = {
 </details>
 
 
+<details><summary>Crawler : scrapy | https://en.wikipedia.org/w/index.php?title=Special:Search&limit=500&offset=0&profile=default&search=korea&advancedSearch-current=%7B%7D&ns0=1 </summary>
+
+`./CRAWLER/CRAWLER/spiders/SPIDER.py`
+```python
+import scrapy
+import json
+
+class SpiderSpider(scrapy.Spider):
+    name = 'spider'
+    allowed_domains = ['en.wikipedia.org']
+    start_urls = ['https://en.wikipedia.org/w/index.php?title=Special:Search&limit=500&offset=0&profile=default&search=korea&advancedSearch-current=%7B%7D&ns0=1']
+
+    def parse(self, response):
+        if not hasattr(self, 'section'):
+            self.section = 0
+            self.materials = dict()
+        else:
+            self.section += 1
+
+        contents = response.css('#mw-content-text > div.searchresults.mw-searchresults-has-iw > ul a::attr("title")').getall()
+        if not contents:
+            return None
+        self.materials[self.section] = contents
+
+        with open('wiki-search-korea.json', 'w') as f:
+            json.dump(self.materials, f, indent=4)
+            for content in contents:
+                print(content)
+
+        url = f'https://en.wikipedia.org/w/index.php?title=Special:Search&limit=500&offset={int((self.section+1)*500)}&profile=default&search=korea&advancedSearch-current=%7B%7D&ns0=1'
+        yield scrapy.Request(response.urljoin(url))
+```
+`./CRAWLER/CRAWLER/settings.py`
+```python
+BOT_NAME = 'CRAWLER'
+ROBOTSTXT_OBEY = False
+DOWNLOAD_DELAY = 1
+USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) ~ '
+DEFAULT_REQUEST_HEADERS = {
+    'referer':'https://en.wikipedia.org/'
+}
+```
+
+</details>
+
+
 <details><summary>Crawler : scrapy | ... </summary>
 
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
