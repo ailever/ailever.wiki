@@ -620,7 +620,7 @@ DEFAULT_REQUEST_HEADERS = {
 `command`
 ```bash
 $ scrapy startproject CRAWLER # cd CRAWLER
-$ scrapy genspider SPIDER
+$ scrapy genspider SPIDER en.wikipedia.org
 $ scrapy crawl SPIDER --nolog
 ```
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
@@ -670,7 +670,7 @@ DEFAULT_REQUEST_HEADERS = {
 `command`
 ```bash
 $ scrapy startproject CRAWLER
-$ scrapy genspider SPIDER
+$ scrapy genspider SPIDER en.wikipedia.org
 $ scrapy crawl SPIDER --nolog
 ```
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
@@ -722,7 +722,7 @@ DEFAULT_REQUEST_HEADERS = {
 `command`
 ```bash
 $ scrapy startproject CRAWLER
-$ scrapy genspider SPIDER
+$ scrapy genspider SPIDER ['URL']
 $ scrapy crawl SPIDER --nolog
 ```
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
