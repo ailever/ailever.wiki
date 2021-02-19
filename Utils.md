@@ -522,11 +522,13 @@ $ scrapy runspider SPIDER.py --nolog
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
 ```python
 import scrapy
+from urllib.parse import urlencode, parse_qs
 
-class CrawlerSpiderSpider(scrapy.Spider):
-    name = 'crawler_spider'
+class SpiderSpider(scrapy.Spider):
+    name = 'SPIDER'
     allowed_domains = ['search.naver.com']
-    start_urls = ['https://search.naver.com/search.naver?where=news&sm=tab_jum&query=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD']
+    query_string = urlencode(parse_qs('query=대한민국'), doseq=True)
+    start_urls = [f'https://search.naver.com/search.naver?where=news&sm=tab_jum&{query_string}']
     
     def parse(self, response):
         for url in response.css('#main_pack > div.api_sc_page_wrap > div > div > a::attr("href")').getall():
@@ -574,6 +576,10 @@ class CrawlerPipeline:
 
 <details><summary>Crawler : scrapy | search.naver.com </summary>
 
+```bash
+$ scrapy startproject crawler # cd crawler
+$ scrapy genspider SPIDER search.naver.com
+```
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
 ```python
 import scrapy
@@ -609,6 +615,10 @@ DEFAULT_REQUEST_HEADERS = {
 
 <details><summary>Crawler : scrapy | Special pages - All pages with prefix </summary>
 
+```bash
+$ scrapy startproject crawler # cd crawler
+$ scrapy genspider SPIDER
+```
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
 ```python
 import scrapy
@@ -653,6 +663,10 @@ DEFAULT_REQUEST_HEADERS = {
 
 <details><summary>Crawler : scrapy | Special pages - Search </summary>
 
+```bash
+$ scrapy startproject crawler
+$ scrapy genspider SPIDER
+```
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
 ```python
 import scrapy
