@@ -624,7 +624,7 @@ DEFAULT_REQUEST_HEADERS = {
 
 </details>
 
-<details><summary>Crawler : scrapy | Special pages - All pages with prefix </summary>
+<details><summary>Crawler : scrapy | en.wikipedia.org | Special pages - All pages with prefix </summary>
 
 `command`
 ```bash
@@ -674,7 +674,7 @@ DEFAULT_REQUEST_HEADERS = {
 </details>
 
 
-<details><summary>Crawler : scrapy | Special pages - Search </summary>
+<details><summary>Crawler : scrapy | en.wikipedia.org | Special pages - Search </summary>
 
 `command`
 ```bash
