@@ -19,6 +19,15 @@
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [automation]
 
+<details><summary>Encode : percentage encoder</summary>
+
+```python
+from urllib.parse import urlencode, parse_qs
+urlencode(parse_qs('query=대한민국'), doseq=True)
+```
+
+</details>
+
 <details><summary>Time Object : python</summary>
 
 ```python
