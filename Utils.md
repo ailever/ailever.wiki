@@ -576,9 +576,11 @@ class CrawlerPipeline:
 
 <details><summary>Crawler : scrapy | search.naver.com </summary>
 
+`command`
 ```bash
-$ scrapy startproject crawler # cd crawler
+$ scrapy startproject CRAWLER # cd CRAWLER
 $ scrapy genspider SPIDER search.naver.com
+$ scrapy crawl SPIDER --nolog
 ```
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
 ```python
@@ -615,9 +617,11 @@ DEFAULT_REQUEST_HEADERS = {
 
 <details><summary>Crawler : scrapy | Special pages - All pages with prefix </summary>
 
+`command`
 ```bash
-$ scrapy startproject crawler # cd crawler
+$ scrapy startproject CRAWLER # cd CRAWLER
 $ scrapy genspider SPIDER
+$ scrapy crawl SPIDER --nolog
 ```
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
 ```python
@@ -625,7 +629,7 @@ import scrapy
 import json
 
 class SpiderSpider(scrapy.Spider):
-    name = 'spider'
+    name = 'SPIDER'
     allowed_domains = ['en.wikipedia.org']
     start_urls = ['https://en.wikipedia.org/wiki/Special:PrefixIndex/List']
 
@@ -663,9 +667,11 @@ DEFAULT_REQUEST_HEADERS = {
 
 <details><summary>Crawler : scrapy | Special pages - Search </summary>
 
+`command`
 ```bash
-$ scrapy startproject crawler
+$ scrapy startproject CRAWLER
 $ scrapy genspider SPIDER
+$ scrapy crawl SPIDER --nolog
 ```
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
 ```python
@@ -673,7 +679,7 @@ import scrapy
 import json
 
 class SpiderSpider(scrapy.Spider):
-    name = 'spider'
+    name = 'SPIDER'
     allowed_domains = ['en.wikipedia.org']
     start_urls = ['https://en.wikipedia.org/w/index.php?title=Special:Search&limit=500&offset=0&profile=default&search=korea&advancedSearch-current=%7B%7D&ns0=1']
 
@@ -713,6 +719,12 @@ DEFAULT_REQUEST_HEADERS = {
 
 <details><summary>Crawler : scrapy | ... </summary>
 
+`command`
+```bash
+$ scrapy startproject CRAWLER
+$ scrapy genspider SPIDER
+$ scrapy crawl SPIDER --nolog
+```
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
 ```python
 ```
