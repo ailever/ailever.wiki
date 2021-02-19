@@ -219,6 +219,13 @@ source('ML-0000')
 - [ensemble] Stacking
 
 
+<br><br><br>
+## [Factor Analysis](https://github.com/ailever/ailever/wiki/Factor-Analysis)
+[semopy](https://semopy.com/)|
+```python
+from ailever.utils import source
+source('FA-0000')
+```
 
 
 <br><br><br>
