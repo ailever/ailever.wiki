@@ -608,7 +608,9 @@ class SpiderSpider(scrapy.Spider):
     
     def subparse(self, response):
         contents = response.css('#main_pack > section > div > div.group_news > ul a::attr("title")').getall()
-        print(contents)
+        dates = response.css('#main_pack > section > div > div.group_news > ul span::text').getall()
+        for content, date in zip(contents, dates):
+            print(date,content)
         yield contents
 ```
 `./CRAWLER/CRAWLER/settings.py`
