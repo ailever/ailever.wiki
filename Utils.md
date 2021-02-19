@@ -577,11 +577,13 @@ class CrawlerPipeline:
 `./CRAWLER/CRAWLER/spiders/SPIDER.py`
 ```python
 import scrapy
+from urllib.parse import urlencode, parse_qs
 
 class SpiderSpider(scrapy.Spider):
     name = 'SPIDER'
     allowed_domains = ['search.naver.com']
-    start_urls = ['https://search.naver.com/search.naver?where=news&sm=tab_jum&query=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD']
+    query_string = urlencode(parse_qs('query=대한민국'), doseq=True)
+    start_urls = [f'https://search.naver.com/search.naver?where=news&sm=tab_jum&{query_string}']
     
     def parse(self, response):
         for url in response.css('#main_pack > div.api_sc_page_wrap > div > div > a::attr("href")').getall():
