@@ -221,6 +221,7 @@ source('ML-0000')
 
 <br><br><br>
 ## [Factor Analysis](https://github.com/ailever/ailever/wiki/Factor-Analysis)
+[factor-analyzer](https://factor-analyzer.readthedocs.io/en/latest/index.html)|
 [semopy](https://semopy.com/)|
 ```python
 from ailever.utils import source
