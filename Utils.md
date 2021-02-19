@@ -614,7 +614,7 @@ class SpiderSpider(scrapy.Spider):
 `./CRAWLER/CRAWLER/settings.py`
 ```python
 BOT_NAME = 'CRAWLER'
-ROBOTSTXT_OBEY = True
+ROBOTSTXT_OBEY = False
 DOWNLOAD_DELAY = 1
 USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) ~ '
 DEFAULT_REQUEST_HEADERS = {
