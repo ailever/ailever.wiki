@@ -748,6 +748,27 @@ $ scrapy crawl SPIDER --nolog
 
 <br><br><br>
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
+# [programming]
+<details><summary>MetaClass</summary>
+
+```python
+class MetaClass(type):
+    def __new__(cls, clsname, bases, dct):
+        return type.__new__(cls, clsname, bases, dct)
+
+class State(metaclass=MetaClass):
+    def __init__(self):
+        self.values = None
+
+    def __str__(self):
+        return str(self.values)
+```
+
+</details>
+
+
+<br><br><br>
+<!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [container]
 
 <details><summary>Query : python</summary>
