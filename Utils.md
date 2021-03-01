@@ -750,7 +750,30 @@ $ scrapy crawl SPIDER --nolog
 <!-- ---------------------------------------------------------------------------------------------------------------------------- -->
 # [programming]
 
-<details><summary>MetaClass</summary>
+
+<details><summary>MetaClass(1)</summary>
+
+```python
+State = type('State', (dict,), {})
+state = State()
+```
+
+</details>
+
+<details><summary>MetaClass(2)</summary>
+
+```python
+class MetaClass(type):
+    def __new__(cls, clsname, bases, dct):
+        return type.__new__(cls, clsname, bases, dct)
+
+State = MetaClass('State', (dict,), {})
+state = State()
+```
+
+</details>
+
+<details><summary>MetaClass(3)</summary>
 
 ```python
 class MetaClass(type):
