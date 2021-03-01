@@ -765,9 +765,10 @@ state = State()
 ```python
 class MetaClass(type):
     def __new__(cls, clsname, bases, namespace):
+        namespace['__str__'] = lambda self: str(self.values)
         return type.__new__(cls, clsname, bases, namespace)
 
-State = MetaClass('State', (dict,), {})
+State = MetaClass('State', (dict,), {'values':None})
 state = State()
 ```
 
