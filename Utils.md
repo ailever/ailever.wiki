@@ -764,8 +764,8 @@ state = State()
 
 ```python
 class MetaClass(type):
-    def __new__(cls, clsname, bases, dct):
-        return type.__new__(cls, clsname, bases, dct)
+    def __new__(cls, clsname, bases, namespace):
+        return type.__new__(cls, clsname, bases, namespace)
 
 State = MetaClass('State', (dict,), {})
 state = State()
@@ -777,8 +777,8 @@ state = State()
 
 ```python
 class MetaClass(type):
-    def __new__(cls, clsname, bases, dct):
-        return type.__new__(cls, clsname, bases, dct)
+    def __new__(cls, clsname, bases, namespace):
+        return type.__new__(cls, clsname, bases, namespace)
 
 class State(metaclass=MetaClass):
     def __init__(self):
