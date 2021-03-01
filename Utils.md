@@ -754,7 +754,7 @@ $ scrapy crawl SPIDER --nolog
 <details><summary>MetaClass(1)</summary>
 
 ```python
-State = type('State', (dict,), {})
+State = type('State', (dict,), {'values':None})
 state = State()
 ```
 
@@ -766,9 +766,10 @@ state = State()
 class MetaClass(type):
     def __new__(cls, clsname, bases, namespace):
         namespace['__str__'] = lambda self: str(self.values)
+        namespace['values'] = None
         return type.__new__(cls, clsname, bases, namespace)
 
-State = MetaClass('State', (dict,), {'values':None})
+State = MetaClass('State', (dict,))
 state = State()
 ```
 
@@ -787,6 +788,8 @@ class State(metaclass=MetaClass):
 
     def __str__(self):
         return str(self.values)
+
+state = State()
 ```
 
 </details>
