@@ -769,7 +769,7 @@ class MetaClass(type):
         namespace['values'] = None
         return type.__new__(cls, clsname, bases, namespace)
 
-State = MetaClass('State', (dict,))
+State = MetaClass('State', (dict,), {})
 state = State()
 ```
 
