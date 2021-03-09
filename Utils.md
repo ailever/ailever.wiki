@@ -309,6 +309,20 @@ clipboard.paste()
 
 </details>
 
+<details><summary>PDF</summary>
+
+`create`
+```python
+pdfkit.from_url('https://google.com', 'google.pdf')
+```
+
+`merge`
+```bash
+pdfunite A.pdf B.pdf merge.pdf
+```
+
+
+</details>
 
 <br><br><br>
 
