@@ -2635,8 +2635,8 @@ plt.errorbar(x[0], yhat[0], yerr=interval, color='black', fmt='o')
 import numpy as np
 import matplotlib.pyplot as plt
 
-RV = np.linspace(-3,3,1000)
-samples = np.random.normal(size=100)
+RV = np.linspace(10-3,10+3,1000)
+samples = np.random.normal(10,size=100)
 sigma = 1
 f = lambda x,y : np.exp(-(x-y)**2/sigma**2)
 
@@ -2648,7 +2648,7 @@ for rv in RV: # 1000
         y_.append(y)
     Y.append(np.sum(y_))
 
-plt.plot(X,Y/sum(Y))
+plt.plot(RV,Y/sum(Y))
 plt.grid()
 ```
 
