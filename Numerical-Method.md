@@ -80,7 +80,7 @@ plt.show()
 </details>
 
 
-<details><summary>Curve Fit</summary>
+<details><summary>Curve Fitting</summary>
 
 ```python
 import numpy as np
