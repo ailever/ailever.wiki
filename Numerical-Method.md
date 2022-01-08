@@ -80,6 +80,26 @@ plt.show()
 </details>
 
 
+<details><summary>Curve Fit</summary>
+
+```python
+import numpy as np
+from scipy.optimize import curve_fit
+import matplotlib.pyplot as plt
+
+def func(x, a, b, c):
+    return a * np.exp(-b * x) + c
+
+xdata = np.linspace(0, 4, 50)
+y = func(xdata, 2.5, 1.3, 0.5)
+
+popt, pcov = curve_fit(func, xdata, y)
+plt.plot(xdata, func(xdata, 2.5, 1.3, 0.5))
+plt.plot(xdata, func(xdata, *popt), lw=0, marker='o')
+```
+
+</details>
+
 
 <br><br><br>
 
