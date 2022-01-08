@@ -101,6 +101,28 @@ plt.plot(xdata, func(xdata, *popt), lw=0, marker='o')
 </details>
 
 
+<details><summary>Distribution Fitting</summary>
+
+```python
+from scipy.stats import norm
+import matplotlib.pyplot as plt
+
+param1 = 1.
+param2 = 2.
+data = norm.rvs(param1, param2, size=1000, random_state=123)
+params = norm.fit(data)
+
+axes = plt.subplots(2,1)[1]
+stats.probplot(data, dist=stats.norm, fit=True, plot=axes[1])
+axes[0].plot(norm.pdf(np.linspace(-1, 3, 1000), param1, param2))
+axes[0].plot(norm.pdf(np.linspace(-1, 3, 1000), *params))
+plt.tight_layout()
+```
+
+</details>
+
+
+
 <br><br><br>
 
 ***
